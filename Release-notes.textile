@@ -2,7 +2,7 @@ p. *PLEASE NOTE - These release notes still need to be reviewed.*
 
 h1. Version: @elasticsearch-0.9.1-SNAPSHOT@
 
-p. Changes made to @HEAD@ since the release of version 0.9.0, updated up to *2010-08-02* "commits":http://github.com/elasticsearch/elasticsearch/commits/master (including).
+p. Changes made to @HEAD@ since the release of version 0.9.0, updated up to *2010-08-04* "commits":http://github.com/elasticsearch/elasticsearch/commits/master (including).
 
 h2. Incompatible changes:
 
@@ -11,18 +11,26 @@ h3. Query DSL:
 
 h2. Enhancements:
 * Geo support:
-** Support `geo_point` type. ("#278":http://github.com/elasticsearch/elasticsearch/issues/issue/278)
-** Filter by distance based on location. ("#279":http://github.com/elasticsearch/elasticsearch/issues/issue/279)
-** @geo_distance@ facet. ("#286":http://github.com/elasticsearch/elasticsearch/issues/issue/286)
-** Bounding box filter. ("#290":http://github.com/elasticsearch/elasticsearch/issues/issue/290)
+** Support @geo_point@ type. ("#278":http://github.com/elasticsearch/elasticsearch/issues/issue/278)
+** Filters:
+*** @geo_distance@ filter. ("#279":http://github.com/elasticsearch/elasticsearch/issues/issue/279)
+*** @geo_bounding_box@ filter. ("#290":http://github.com/elasticsearch/elasticsearch/issues/issue/290)
+*** @geo_polygon@ filter. ("#294":http://github.com/elasticsearch/elasticsearch/issues/issue/294)
+** Facets:
+*** @geo_distance@ facet. ("#286":http://github.com/elasticsearch/elasticsearch/issues/issue/286)
 * Range Facet. ("#287":http://github.com/elasticsearch/elasticsearch/issues/issue/287)
 * Support dates in range facet. ("commit":http://github.com/elasticsearch/elasticsearch/commit/76cfbe6a442f2a4366b319767ec720e810108e71)
 * Add an option to provide the array of ranges "on" the field name itself. ("commit":http://github.com/elasticsearch/elasticsearch/commit/99af6df0ea9083495d1620ef588cc0b655c0812d, "commit":http://github.com/elasticsearch/elasticsearch/commit/7719dcd79054332b6e7e9d5116769d62503f9319)
 * Facets: Filter based facet. ("#289":http://github.com/elasticsearch/elasticsearch/issues/issue/289)
+* Support for custom script based sorting. ("commit":http://github.com/elasticsearch/elasticsearch/commit/91c256361ec587a950d499f24306a37a07c513df)
+* Add the ability to store the index name in the doc. ("#292":http://github.com/elasticsearch/elasticsearch/issues/issue/292)
+* Ability to return all stored fields with a @*@. ("#296":http://github.com/elasticsearch/elasticsearch/issues/issue/296)
+* Rename jmx settings to conform with casing (old casing also works). ("commit":http://github.com/elasticsearch/elasticsearch/commit/860d8058b6156ec8608b53ec97d688b9ac1a9e81), ("docs":http://www.elasticsearch.com/docs/elasticsearch/modules/jmx/ needs to be updated)
 
 h2. Bug fixes:
 * Put Mapping: When using a single node and updating a mapping, it is not marked as `acknowledged`. ("#280":http://github.com/elasticsearch/elasticsearch/issues/issue/280)
 * Search fails when sorting on a field that has no values in the hits returned. ("#285":http://github.com/elasticsearch/elasticsearch/issues/issue/285)
+* After gateway recovery, mappings keep being applied on each cluster change. ("#295":http://github.com/elasticsearch/elasticsearch/issues/issue/295)
 
 h2. Internal:
 * upgrade to jackson 1.5.5
