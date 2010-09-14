@@ -1,6 +1,7 @@
 h3. Elastic Search Clients
 
-* Perl client: "ElasticSearch.pm":http://github.com/clintongormley/ElasticSearch.pm
+* Perl: "ElasticSearch.pm":http://github.com/clintongormley/ElasticSearch.pm
+* Erlang: "erlastic_search":http://github.com/kungfooguru/erlastic_search/tree/master
 * _...list other clients here..._
 
 h3. Integrated With
@@ -8,10 +9,8 @@ h3. Integrated With
 The following is a list of projects which had been reported to be integrated with Elastic Search:
 
 * "Terrastore Search integration":http://code.google.com/p/terrastore/wiki/Search_Integration
-* _...coming soon..._ :-)
+* _...comming soon..._ :-)
 
-h3. Sites using ElasticSearch
+Read blog post "NoSQL, Yes Search":http://www.elasticsearch.com/blog/2010/02/25/nosql_yessearch.html about why integration of Elastic Search makes sense.
 
-* "iAnnounce.co.uk":http://www.iannounce.co.uk
-
-Missing project in this list? Feel free to add new entries.
+Missing client or project in list? Feel free to add new entries.
