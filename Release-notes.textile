@@ -2,7 +2,7 @@ h1. Version: @elasticsearch-0.9.0-SNAPSHOT@
 
 p. *PLEASE NOTE - These release notes still need to be reviewed.* 
 
-p. Changes made to @HEAD@ since the release of version 0.8.0, updated up to *2010-07-20* "commits":http://github.com/elasticsearch/elasticsearch/commits/master (including).
+p. Changes made to @HEAD@ since the release of version 0.8.0, updated up to *2010-07-23* "commits":http://github.com/elasticsearch/elasticsearch/commits/master (including).
 
 h2. Incompatible changes:
 * Gateway: Internal refactoring, *requires manual upgrade* when using @fs@ gateway. ("#232":http://github.com/elasticsearch/elasticsearch/issues/232)
@@ -13,7 +13,7 @@ h2. Incompatible changes:
 * The @search.facets@ API has changed (see below)
 * The shard level @index.store.memory@ settings have been replaced with a node level memory store. ("#235":http://github.com/elasticsearch/elasticsearch/issues/235)
 * REST API: Cluster state (where possible) now returns the mappings as JSON, rather than as a string containing JSON.
-
+* REST Search API: Change @score@ to @_score@ to denote sorting by hit score. ("#271":http://github.com/elasticsearch/elasticsearch/issues/issue/271)
 
 
 h2. Enhancements:
@@ -59,6 +59,7 @@ h3. Other
 * Translog: Implement a file system based translog and make it the default. ("#260":http://github.com/elasticsearch/elasticsearch/issues/260)
 * If there isn't a valid score for result hits then return @null@ for @max_score@ value. ("#263":http://github.com/elasticsearch/elasticsearch/issues/issue/263). The same logic applies also to @_score@ values of individual documents.
 * Support Cross-Origin resource in http/rest module. ("#218":http://github.com/elasticsearch/elasticsearch/issues/issue/218)
+* Cluster Health API: Add `wait_for_nodes` (accepts "N", "<N", ">N", "<=N", and ">=N"). ("#269":http://github.com/elasticsearch/elasticsearch/issues/issue/269)
 
 h2. Bug fixes:
 * Zen Discovery: 
@@ -79,6 +80,7 @@ h2. Bug fixes:
 * Facet results vary depending on size. ("#259":http://github.com/elasticsearch/elasticsearch/issues/259)
 * Querying mapping on a non-master throws an error. ("#261":http://github.com/elasticsearch/elasticsearch/issues/issue/261)
 * Put Mapping: When updating existing mappings, the request returns with acknowledged `false`. ("#262":http://github.com/elasticsearch/elasticsearch/issues/issue/262)
+* Search: Sending a request that fails to parse can cause file leaks. ("#270":http://github.com/elasticsearch/elasticsearch/issues/issue/270)
 
 h2. Internal:
 * Library upgrades:
