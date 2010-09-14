@@ -43,7 +43,7 @@ h3. Query DSL
 h3. Other
 * Memory management much improved
 * Make replication type for @index@, @delete@, and @delete_by_query@ operations configurable: @async@ or @sync@ ("#196":http://github.com/elasticsearch/elasticsearch/issues/196).
-* "Java API":http://www.elasticsearch.com/docs/elasticsearch/java_api/ has been improved
+* "Java API":http://www.elasticsearch.com/docs/elasticsearch/java_api/ has been improved ("#199":http://github.com/elasticsearch/elasticsearch/issues/199)
 * FS Gateway: Added @index.gateway.fs.native_copy@ to control where native file copying will be used. ("#202":http://github.com/elasticsearch/elasticsearch/issues/202)
 * Plugins: Easier to plugin a custom DSL query/filter parsers. ("#208":http://github.com/elasticsearch/elasticsearch/issues/208)
 * Flush API: Added the @full@ parameter for a complete clean. ("#210":http://github.com/elasticsearch/elasticsearch/issues/210)
