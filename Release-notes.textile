@@ -11,7 +11,7 @@ h2. Incompatible changes:
 * Jgroups has been removed - now uses zen instead
 * The @terms@ API  has been replaced by @facets@ in search. ("#242":http://github.com/elasticsearch/elasticsearch/issues/242)
 * The shard level @index.store.memory@ settings have been replaced with a node level memory store. ("#235":http://github.com/elasticsearch/elasticsearch/issues/235)
-* Cluster state (where possible) now returns the mappings as JSON, rather than as a string containing JSON.
+* REST API: Cluster state (where possible) now returns the mappings as JSON, rather than as a string containing JSON.
 
 
 
