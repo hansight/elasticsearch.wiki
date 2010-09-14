@@ -55,7 +55,7 @@ h2. New and enhancements in API:
 * Query DSL: custom score script, allow to use @_score@ as well as @score@ as the underlying query score. ("#316":http://github.com/elasticsearch/elasticsearch/issues/316)
 * Transport: add global compression support (@transport.tcp.compress@) compressing all internal transport communication (using lzf). ("#321":http://github.com/elasticsearch/elasticsearch/issues/issue/321)
 * Recovery: Using transport compression explicitly when recovering an index from a peer shard. ("#322":http://github.com/elasticsearch/elasticsearch/issues/issue/322)
-* Support compression of the @_source@ field. ("commit":http://github.com/elasticsearch/elasticsearch/commit/14237317fce4e365aa2e0a88ef59bafd43e73e4e)
+* Support compression of the @_source@ field. ("docs":http://www.elasticsearch.com/docs/elasticsearch/mapping/source_field/)
 * Indices status API:
 ** add peer recovery status exposing both on going and summary when recovering from a peer shard ("commit":http://github.com/elasticsearch/elasticsearch/commit/5fb80c391ba8f4bce294d549199b44a7105bcb64, "commit":http://github.com/elasticsearch/elasticsearch/commit/311520d14682a1f3096dc9307da3e5fcb82936ab)
 ** add gateway recovery status exposing both on going and summary when recovering from a gateway ("commit":http://github.com/elasticsearch/elasticsearch/commit/3f9034b41cae5874d86265dfe311cc3a7d6b10e9)
