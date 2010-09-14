@@ -14,8 +14,4 @@ The following is a list of projects which had been reported to be integrated wit
 
 Read blog post "NoSQL, Yes Search":http://www.elasticsearch.com/blog/2010/02/25/nosql_yessearch.html about why integration of Elastic Search makes sense.
 
-h3. Sites using ElasticSearch
-
-* "iAnnounce.co.uk":http://www.iannounce.co.uk
-
 Missing client or project in list? Feel free to add new entries.
