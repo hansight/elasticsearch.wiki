@@ -16,7 +16,7 @@ To run ElasticSearch on as a non-root user (eg <code>elasticsearch</code>), you 
 * Edit <code>/etc/security/limits.conf</code> and add this line (this increases the number of files that the <code>elasticsearch</code> user can open):
 <pre>    elasticsearch     soft    nofile    20000</pre>
 * Install the service wrapper to <code>/etc/rc.d</code> (or <code>/etc/rc.d/init.d</code> depending on your distribution):
-<pre>   $ES_HOME/bin/service/elasticsearch install</pre>
+<pre>   $ES_HOME/bin/service/elasticsearch -install</pre>
 * ElasticSearch is now set up to run as a service on startup, running under the user <code>elasticsearch</code>.  You can start and stop ElasticSearch using:
 ** <code>/etc/rc.d/elasticsearch start</code>
 ** <code>/etc/rc.d/elasticsearch stop</code>
