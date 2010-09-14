@@ -6,7 +6,7 @@ p. Changes made to @HEAD@ since the release of version 0.8.0, updated up to *201
 
 h2. Incompatible changes:
 * Gateway: Internal refactoring, *requires manual upgrade* when using @fs@ gateway. ("#232":http://github.com/elasticsearch/elasticsearch/issues/232)
-* This release allows a newly started node to reuse up-to-date files in the working directory, without having to pull them from the gateway/master every time.  Makes restarting a node much faster. This feature *requires complete data re-indexing*.
+* This release allows a newly started node to reuse up-to-date files in the working directory, without having to pull them from the gateway/master every time.  Makes restarting a node much faster. This feature *requires complete data re-indexing*. __(Note that when re-indexing data the metadata is automatically re-created too.)__
 * The service wrapper has been moved to its own repo: "http://github.com/elasticsearch/elasticsearch-servicewrapper":http://github.com/elasticsearch/elasticsearch-servicewrapper. ("#243":http://github.com/elasticsearch/elasticsearch/issues/243)
 * Jgroups has been removed - now uses zen instead
 * The @terms@ API  has been replaced by @facets@ in search. ("#242":http://github.com/elasticsearch/elasticsearch/issues/242)
