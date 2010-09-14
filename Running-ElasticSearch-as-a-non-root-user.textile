@@ -6,10 +6,8 @@ To run ElasticSearch on as a non-root user (eg <code>elasticsearch</code>), you 
 <pre>    useradd -d $ES_HOME elasticsearch</pre>
 * Open the service wrapper script in a text editor:
 <pre>    vi $ES_HOME/bin/service/elasticsearch</pre>
-** uncomment the line starting <code>RUN_AS_USER</code> and change it to:
-<pre>    RUN_AS_USER=elasticsearch</pre>
-** change the line starting <code>LOCKDIR</code> to:
-<pre>    LOCKDIR=$ES_HOME/lock</pre>
+** uncomment the line starting <code>RUN_AS_USER</code> and change it to: <code>  RUN_AS_USER=elasticsearch</code>
+** change the line starting <code>LOCKDIR</code> to: <code>  LOCKDIR=$ES_HOME/lock</code>
 * Create the lock dir:
 <pre>    mkdir $ES_HOME/lock</pre>
 * Change permissions on the ElasticSearch install dir: (Your gateway dir also needs to be writable by the <code>elasticsearch</code> user)
