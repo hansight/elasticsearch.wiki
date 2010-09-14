@@ -1,13 +1,14 @@
 h1. Welcome to the elasticsearch wiki!
 
-* [[Getting started with the source code]]
-
 * [[Elastic Search clients and integrations]]
 
-* [[Running ElasticSearch as a non-root user]]
+* [[Release notes]]
+
+* Tutorials
+** [[Setting up ElasticSearch as a non-root user]]
+** [[Getting started with the source code]]
 
 * [[Powered by]]
 
-* [[Release notes]]
 
 The full documentation can be found at "http://www.elasticsearch.com/docs/elasticsearch/":http://www.elasticsearch.com/docs/elasticsearch/
