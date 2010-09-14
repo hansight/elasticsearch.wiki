@@ -51,7 +51,10 @@ h3. Other
 * Better behaviour when the whole cluster is shut down.  ("#250":http://github.com/elasticsearch/elasticsearch/issues/250)
 * Time values (eg durations) now support days as well, eg "2d"
 * Zen Discovery: Configure which nodes are or are not allowed to become master with @discovery.zen.master@. ("#248":http://github.com/elasticsearch/elasticsearch/issues/248)
-
+* Analysis: 
+** Fields that are not_analyzed should automatically default to keyword analyzer. ("#229":http://github.com/elasticsearch/elasticsearch/issues/229)
+** When specifying empty array for stopwords, use an empty list for stopwords. ("#230":http://github.com/elasticsearch/elasticsearch/issues/230)
+* Make merging mappings smarter. ("#253":http://github.com/elasticsearch/elasticsearch/issues/253)
 
 h2. Bug fixes:
 * Zen Discovery: 
@@ -67,11 +70,9 @@ h2. Bug fixes:
 * Don't fail when a flush cannot be completed
 * Cluster state is now refreshed on restart, clearing out old information.
 * Block operations performed on a cluster until it has recovered from the gateway. ("#239":http://github.com/elasticsearch/elasticsearch/issues/239)
-
-* Analysis: 
-** Fields that are not_analyzed should automatically default to keyword analyzer. ("#229":http://github.com/elasticsearch/elasticsearch/issues/229)
-** When specifying empty array for stopwords, use an empty list for stopwords. ("#230":http://github.com/elasticsearch/elasticsearch/issues/230)
-
+* Put Mapping fails when an analyzer is specified that was not configured. ("#252":http://github.com/elasticsearch/elasticsearch/issues/252)
+* Sorting breaks when sorting on a field that has no value in some documents.
+* Facet results vary depending on size. ("#259":http://github.com/elasticsearch/elasticsearch/issues/259)
 
 h2. Internal:
 * Library upgrades:
