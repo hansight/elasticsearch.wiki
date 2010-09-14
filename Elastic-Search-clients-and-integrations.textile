@@ -1,11 +1,10 @@
 h3. Elastic Search Clients
 
-* Java and REST: Elastic Search built in
+* Java, Groovy and REST: Elastic Search built in
 * Perl: "ElasticSearch.pm":http://github.com/clintongormley/ElasticSearch.pm
 * Erlang: "erlastic_search":http://github.com/kungfooguru/erlastic_search
 * Ruby: "ruby_elasticsearch":http://github.com/adrpac/elasticsearch
 * Python: "pyelasticsearch":http://github.com/rhec/pyelasticsearch
-* _...list other clients here..._
 
 h3. Integrated With
 
