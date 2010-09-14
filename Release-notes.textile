@@ -42,6 +42,7 @@ h2. Bug fixes:
 h2. Internal:
 * upgrade to jackson 1.5.5
 * upgrade to guava r06
+* upgrade to gradle 0.9-rc-1
 
 h1. Version: @elasticsearch-0.9.0@
 
