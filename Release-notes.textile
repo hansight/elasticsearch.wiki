@@ -2,16 +2,23 @@ p. *PLEASE NOTE - These release notes still need to be reviewed.*
 
 h1. Version: @elasticsearch-0.9.1-SNAPSHOT@
 
-p. Changes made to @HEAD@ since the release of version 0.9.0, updated up to *2010-08-01* "commits":http://github.com/elasticsearch/elasticsearch/commits/master (including).
+p. Changes made to @HEAD@ since the release of version 0.9.0, updated up to *2010-08-02* "commits":http://github.com/elasticsearch/elasticsearch/commits/master (including).
 
 h2. Incompatible changes:
+
+h3. Query DSL:
+* Facet @filter@ renamed to @facet_filter@. (See commit for "#289":http://github.com/elasticsearch/elasticsearch/issues/issue/289)
 
 h2. Enhancements:
 * Geo support:
 ** Support `geo_point` type. ("#278":http://github.com/elasticsearch/elasticsearch/issues/issue/278)
 ** Filter by distance based on location. ("#279":http://github.com/elasticsearch/elasticsearch/issues/issue/279)
-** `geo_distance` facet. ("#286":http://github.com/elasticsearch/elasticsearch/issues/issue/286)
+** @geo_distance@ facet. ("#286":http://github.com/elasticsearch/elasticsearch/issues/issue/286)
+** Bounding box filter. ("#290":http://github.com/elasticsearch/elasticsearch/issues/issue/290)
 * Range Facet. ("#287":http://github.com/elasticsearch/elasticsearch/issues/issue/287)
+* Support dates in range facet. ("commit":http://github.com/elasticsearch/elasticsearch/commit/76cfbe6a442f2a4366b319767ec720e810108e71)
+* Add an option to provide the array of ranges "on" the field name itself. ("commit":http://github.com/elasticsearch/elasticsearch/commit/99af6df0ea9083495d1620ef588cc0b655c0812d, "commit":http://github.com/elasticsearch/elasticsearch/commit/7719dcd79054332b6e7e9d5116769d62503f9319)
+* Facets: Filter based facet. ("#289":http://github.com/elasticsearch/elasticsearch/issues/issue/289)
 
 h2. Bug fixes:
 * Put Mapping: When using a single node and updating a mapping, it is not marked as `acknowledged`. ("#280":http://github.com/elasticsearch/elasticsearch/issues/issue/280)
