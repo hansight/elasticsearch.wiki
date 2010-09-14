@@ -1,28 +1,98 @@
-This pages is a _work in progress_. A collaborative effort to document what has changed or been added into Elastic Search since the last release.
+h1. Release notes
 
-h1. 0.9-SNAPSHOT
+h2. Version: @elasticsearch-0.9.0-SNAPSHOT@
+
+p. Changes made to @HEAD@ since the release of version 0.8.0
+
+h2. Incompatible changes:
+* Gateway: Internal refactoring, *requires manual upgrade* when using @fs@ gateway. ("#232":http://github.com/elasticsearch/elasticsearch/issues/232)
+** When using the FS gateway, an upgrade to 0.9 requires a complete reindex of data stored in the gateway.
+** This release allows a newly started node to reuse up-to-date files in the working directory, without having to pull them from the gateway/master every time.  Makes restarting a node much faster.
+* The service wrapper has been moved to its own repo: "http://github.com/elasticsearch/elasticsearch-servicewrapper":http://github.com/elasticsearch/elasticsearch-servicewrapper. ("#243":http://github.com/elasticsearch/elasticsearch/issues/243)
+* Jgroups has been removed - now uses zen instead
+* The @terms@ API  has been replaced by @facets@ in search. ("#242":http://github.com/elasticsearch/elasticsearch/issues/242)
+* The shard level @index.store.memory@ settings have been replaced with a node level memory store. ("#235":http://github.com/elasticsearch/elasticsearch/issues/235)
+* Cluster state (where possible) now returns the mappings as JSON, rather than as a string containing JSON.
 
 
-h2. Bug Fixes
-* ...TBD...
 
-h2. New Features
-* Facets query support
-** Terms facets ("#207":http://github.com/elasticsearch/elasticsearch/issues/207)
-** Statistical facets on numeric fields ("#212":http://github.com/elasticsearch/elasticsearch/issues/212)
-** Histogram facets ("#215":http://github.com/elasticsearch/elasticsearch/issues/215, "#219":http://github.com/elasticsearch/elasticsearch/issues/219)
-* New `and`, `or`, and `not` filters ("#216":http://github.com/elasticsearch/elasticsearch/issues/216)
-* Custom score (scripted) query support ("#220":http://github.com/elasticsearch/elasticsearch/issues/220)
-** Script fields ("#221":http://github.com/elasticsearch/elasticsearch/issues/221)
-** Script filters ("#226":http://github.com/elasticsearch/elasticsearch/issues/226)
-** Script facets ("#228":http://github.com/elasticsearch/elasticsearch/issues/228)
-* New simplified Java API ("#199":http://github.com/elasticsearch/elasticsearch/issues/199)
-* Allow to control replication type (sync / async) for relevant operations ("#196":http://github.com/elasticsearch/elasticsearch/issues/196)
-* Expose the mappings of a given index or index/type via REST API ("#222":http://github.com/elasticsearch/elasticsearch/issues/222)
-* ...TBD
+h2. Enhancements:
 
-h2. Breaking Changes
-* JGroups plugin was dropped
-* Terms API was removed as its functionality is covered with the new facets support executing a search with 0 size ("#242":http://github.com/elasticsearch/elasticsearch/issues/242)
-* Service wrapper was removed and added to its own "repo":http://github.com/elasticsearch/elasticsearch-servicewrapper ("#243":http://github.com/elasticsearch/elasticsearch/issues/243)
-* ... TBD
+h3. Query DSL
+* Term Facets:  A lot of work has been done to improve facet support:     
+** Specify term facets that return the N most frequent terms that a field has, either globally, or bound by the search query. ("#207":http://github.com/elasticsearch/elasticsearch/issues/207)     
+** Facets can be filtered, by the same filters used in queries. ("#217":http://github.com/elasticsearch/elasticsearch/issues/217)
+** A list of terms can be excluded from the results ("#246":http://github.com/elasticsearch/elasticsearch/issues/246)
+** Statistical facets: @min@, @max@, @total@, @count@, @sum_of_squares@, @variance@ and @std_deviation@ for numeric fields. ("#212":http://github.com/elasticsearch/elasticsearch/issues/212)
+** Scripted statistical facets: define a script to be evaluated with statistical facets. ("#227":http://github.com/elasticsearch/elasticsearch/issues/227)
+** Histogram facets: Create buckets from the values of one field (eg @timestamp@) and query @total@ and @count@ for another field in the same doc. ("#219":http://github.com/elasticsearch/elasticsearch/issues/219)
+* Custom scripts:
+** Custom score (scripted) query. ("#220":http://github.com/elasticsearch/elasticsearch/issues/220)
+*** The @custom_score@ query uses the "mvel":http://mvel.codehaus.org/ scripting language to provide custom scoring for searches. For instance, you could use this to make documents with a more recent @last_modified@ date more relevant than older documents. These mini-scripts can also accept parameters.
+** Script fields - searches can use the "mvel":http://mvel.codehaus.org/ scripting language to return calculated fields. ("#221":http://github.com/elasticsearch/elasticsearch/issues/221)
+* Fuzzy query support. ("#213":http://github.com/elasticsearch/elasticsearch/issues/213)
+* Alternate syntax for @prefix@, @term@, @wildcard@, and @span_term@ queries. ("#192":http://github.com/elasticsearch/elasticsearch/issues/192)
+* @and@, @or@ and @not@ filters. ("#216":http://github.com/elasticsearch/elasticsearch/issues/216)
+* Cluster state:
+** Added parameters to filter the state on nodes, routing_table, metadata, and indices. ("#234":http://github.com/elasticsearch/elasticsearch/issues/234)
+** Now also includes information about aliases and blocks.
+* Added @/_mapping@, @/{index}/_mapping@ and @/{index}/{type}/_mapping@ to REST interface. ("#222":http://github.com/elasticsearch/elasticsearch/issues/222)
+* Return the @maxScore@ per search and @_score@ for each search hit. ("#205":http://github.com/elasticsearch/elasticsearch/issues/205)
+
+
+h3. Other
+* Memory management much improved
+* Make replication type for @index@, @delete@, and @delete_by_query@ operations configurable: @async@ or @sync@ ("#196":http://github.com/elasticsearch/elasticsearch/issues/196).
+* "Java API":http://www.elasticsearch.com/docs/elasticsearch/java_api/ has been improved
+* FS Gateway: Added @index.gateway.fs.native_copy@ to control where native file copying will be used. ("#202":http://github.com/elasticsearch/elasticsearch/issues/202)
+* Plugins: Easier to plugin a custom DSL query/filter parsers. ("#208":http://github.com/elasticsearch/elasticsearch/issues/208)
+* Flush API: Added the @full@ parameter for a complete clean. ("#210":http://github.com/elasticsearch/elasticsearch/issues/210)
+* Gateway: Configurable @recovery_after_time@ and @recover_after_nodes@.   ("#223":http://github.com/elasticsearch/elasticsearch/issues/223)
+* Automatic (and configurable) management of indexing buffer size.   ("#241":http://github.com/elasticsearch/elasticsearch/issues/241)
+* Better behaviour when the whole cluster is shut down.  ("#250":http://github.com/elasticsearch/elasticsearch/issues/250)
+* Time values (eg durations) now support days as well, eg "2d"
+* Zen Discovery: Configure which nodes are or are not allowed to become master with @discovery.zen.master@. ("#248":http://github.com/elasticsearch/elasticsearch/issues/248)
+
+
+h2. Bug fixes:
+* Zen Discovery: 
+** Ungraceful shutdown of the master and start of replacement node might cause the cluster not to elect a new master. ("#200":http://github.com/elasticsearch/elasticsearch/issues/200)
+** When a master node is forcefully killed, other nodes might not monitor the other elected master.  ("#224":http://github.com/elasticsearch/elasticsearch/issues/224)
+** A node might get into an infinite state of trying to find a master (when client / non_master) nodes exists. ("#247":http://github.com/elasticsearch/elasticsearch/issues/247)
+* Don't create / use the work directory if not needed (for example, on client / non data) nodes. ("#249":http://github.com/elasticsearch/elasticsearch/issues/249)
+* Nodes Info API: Failed to generate REST response when node attributes are set. ("#201":http://github.com/elasticsearch/elasticsearch/issues/201)
+* REST API does not expose node-master status. ("#203":http://github.com/elasticsearch/elasticsearch/issues/203)
+* Query DSL: field query does not take into account @allow_leading_wildcards@. ("#236":http://github.com/elasticsearch/elasticsearch/issues/236)
+* Added checks to ensure survival when a cached stream is removed mid process
+* Search requests hangs when no indices exists. ("#209":http://github.com/elasticsearch/elasticsearch/issues/209)
+* Don't fail when a flush cannot be completed
+* Cluster state is now refreshed on restart, clearing out old information.
+* Block operations performed on a cluster until it has recovered from the gateway. ("#239":http://github.com/elasticsearch/elasticsearch/issues/239)
+
+* Analysis: 
+** Fields that are not_analyzed should automatically default to keyword analyzer. ("#229":http://github.com/elasticsearch/elasticsearch/issues/229)
+** When specifying empty array for stopwords, use an empty list for stopwords. ("#230":http://github.com/elasticsearch/elasticsearch/issues/230)
+
+
+h2. Internal:
+* Library upgrades:
+** Lucene: now at version 3.0.2.
+** netty: now at version 3.2.1 Final
+** async http client: now at 1.0.0
+* Use Java's @user.dir@ as the default @path.home@ location
+* cached termsSet used in dfs phase
+* Logging improvements
+* Update build files to reference hamcrest
+* Always start the unicast ping discovery, so unicast discovery will work even when using multicast
+* Rest interface now accepts HTTP OPTIONS and HEAD
+* Clean up files that are in the working directory  but not in the gateway
+* Big jarjar refactoring, guice now jarjar'ed
+* Tcp Transport: Reduce @transport.tcp.connection_per_node@ from 5 to 1. ("#225":http://github.com/elasticsearch/elasticsearch/issues/225)
+* Detect write errors early and notify transport handler
+* Connect to a node when it joins the cluster on the disco level, so if it fails, it will be propagated back and the node will not be added to the cluster state
+* Simplify netty transport to use single channel
+* Refactor builder requets into common base class
+* Groovy: 
+** Refactor util.xcontent to common.xcontent in client
+** Add prepare methods to groovy APIs
+* Gateway: HDFS gateway refactored to use the new common blobstore
