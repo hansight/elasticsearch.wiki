@@ -4,7 +4,7 @@ h1. 0.9-SNAPSHOT
 
 
 h2. Bug Fixes
-* ...TBD
+* ...TBD...
 
 h2. New Features
 * Facets query support
