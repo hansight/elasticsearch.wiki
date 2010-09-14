@@ -35,7 +35,7 @@ h3. Query DSL
 * @and@, @or@ and @not@ filters. ("#216":http://github.com/elasticsearch/elasticsearch/issues/216)
 * Cluster state:
 ** Added parameters to filter the state on nodes, routing_table, metadata, and indices. ("#234":http://github.com/elasticsearch/elasticsearch/issues/234)
-** Now also includes information about aliases and blocks.
+** Now also includes information about index @aliases@, @blocks@ and @master_node@ id.
 * Added @/_mapping@, @/{index}/_mapping@ and @/{index}/{type}/_mapping@ to REST interface, follow "docs":http://www.elasticsearch.com/docs/elasticsearch/rest_api/admin/indices/get_mapping/. ("#222":http://github.com/elasticsearch/elasticsearch/issues/222)
 * Return the @maxScore@ per search and @_score@ for each search hit. ("#205":http://github.com/elasticsearch/elasticsearch/issues/205)
 
