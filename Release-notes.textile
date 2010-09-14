@@ -2,7 +2,7 @@ h1. Version: @elasticsearch-0.9.0-SNAPSHOT@
 
 p. *PLEASE NOTE - These release notes still need to be reviewed.* 
 
-p. Changes made to @HEAD@ since the release of version 0.8.0
+p. Changes made to @HEAD@ since the release of version 0.8.0, updated up to *2010-07-14* "commits":http://github.com/elasticsearch/elasticsearch/commits/master.
 
 h2. Incompatible changes:
 * Gateway: Internal refactoring, *requires manual upgrade* when using @fs@ gateway. ("#232":http://github.com/elasticsearch/elasticsearch/issues/232)
@@ -55,6 +55,7 @@ h3. Other
 ** Fields that are not_analyzed should automatically default to keyword analyzer. ("#229":http://github.com/elasticsearch/elasticsearch/issues/229)
 ** When specifying empty array for stopwords, use an empty list for stopwords. ("#230":http://github.com/elasticsearch/elasticsearch/issues/230)
 * Make merging mappings smarter. ("#253":http://github.com/elasticsearch/elasticsearch/issues/253)
+* Translog: Implement a file system based translog and make it the default. ("#260":http://github.com/elasticsearch/elasticsearch/issues/260)
 
 h2. Bug fixes:
 * Zen Discovery: 
@@ -96,3 +97,4 @@ h2. Internal:
 ** Refactor util.xcontent to common.xcontent in client
 ** Add prepare methods to groovy APIs
 * Gateway: HDFS gateway refactored to use the new common blobstore
+* Improve join process in cluster, fetch the cluster meta-data on join and handle new meta data 
