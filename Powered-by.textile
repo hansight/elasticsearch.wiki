@@ -1,3 +1,7 @@
 h3. Sites using ElasticSearch
 
 * "iAnnounce.co.uk":http://www.iannounce.co.uk
+* "GoTime":http://www.gotime.com
+Our current analytics index has 6.5 million documents with around 25 fields 
+each.  Future plans call for multiple indices each with 4-5 million 
+complex nested documents. 
