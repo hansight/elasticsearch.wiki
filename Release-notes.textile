@@ -23,5 +23,5 @@ h2. New Features
 
 h2. Breaking Changes
 * JGroups plugin was dropped
-* Terms API was removed (its functionality is covered with the new facets support executing a search with 0 size) ("#242":http://github.com/elasticsearch/elasticsearch/issues/242)
+* Terms API was removed as its functionality is covered with the new facets support executing a search with 0 size ("#242":http://github.com/elasticsearch/elasticsearch/issues/242)
 * Service wrapper was removed and added to its own "repo":http://github.com/elasticsearch/elasticsearch-servicewrapper ("#243":http://github.com/elasticsearch/elasticsearch/issues/243)
