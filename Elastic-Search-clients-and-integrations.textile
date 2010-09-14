@@ -1,7 +1,7 @@
 h3. Elastic Search Clients
 
 * Perl: "ElasticSearch.pm":http://github.com/clintongormley/ElasticSearch.pm
-* Erlang: "erlastic_search":http://github.com/kungfooguru/erlastic_search/tree/master
+* Erlang: "erlastic_search":http://github.com/kungfooguru/erlastic_search
 * _...list other clients here..._
 
 h3. Integrated With
