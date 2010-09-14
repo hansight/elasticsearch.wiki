@@ -1,0 +1,27 @@
+This pages is a _work in progress_. A collaborative effort to document what has changed or been added into Elastic Search since the last release.
+
+h1. 0.9-SNAPSHOT
+
+
+h2. Bug Fixes
+* ...TBD
+
+h2. New Features
+* Facets query support
+** Terms facets ("#207":http://github.com/elasticsearch/elasticsearch/issues/207)
+** Statistical facets on numeric fields ("#212":http://github.com/elasticsearch/elasticsearch/issues/212)
+** Histogram facets ("#215":http://github.com/elasticsearch/elasticsearch/issues/215, "#219":http://github.com/elasticsearch/elasticsearch/issues/219)
+* New `and`, `or`, and `not` filters ("#216":http://github.com/elasticsearch/elasticsearch/issues/216)
+* Custom score (scripted) query support ("#220":http://github.com/elasticsearch/elasticsearch/issues/220)
+** Script fields ("#221":http://github.com/elasticsearch/elasticsearch/issues/221)
+** Script filters ("#226":http://github.com/elasticsearch/elasticsearch/issues/226)
+** Script facets ("#228":http://github.com/elasticsearch/elasticsearch/issues/228)
+* New simplified Java API ("#199":http://github.com/elasticsearch/elasticsearch/issues/199)
+* Allow to control replication type (sync / async) for relevant operations ("#196":http://github.com/elasticsearch/elasticsearch/issues/196)
+* Expose the mappings of a given index or index/type via REST API ("#222":http://github.com/elasticsearch/elasticsearch/issues/222)
+* ...TBD
+
+h2. Breaking Changes
+* JGroups plugin was dropped
+* Terms API was removed (_just proposal now_)
+* ...TBD
