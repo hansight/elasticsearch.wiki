@@ -1,0 +1,13 @@
+h3. Elastic Search Clients
+
+* Perl clinet: "ElasticSearch.pm":http://github.com/clintongormley/ElasticSearch.pm
+* _...list other clients here..._
+
+h3. Integrated With
+
+The following is a list of projects which had been reported to be integrated with Elastic Search:
+
+* "Terrastore Search integration":http://code.google.com/p/terrastore/wiki/Search_Integration
+* _...comming soon..._ :-)
+
+Missing project in this list? Feel free to add new entries.
