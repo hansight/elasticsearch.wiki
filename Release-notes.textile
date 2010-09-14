@@ -33,7 +33,7 @@ h3. Query DSL
 * Fuzzy query support. ("#213":http://github.com/elasticsearch/elasticsearch/issues/213)
 * Alternate syntax for @prefix@ ("docs":http://www.elasticsearch.com/docs/elasticsearch/rest_api/query_dsl/prefix_query/), @term@ ("docs":http://www.elasticsearch.com/docs/elasticsearch/rest_api/query_dsl/term_query/), @wildcard@ ("docs":http://www.elasticsearch.com/docs/elasticsearch/rest_api/query_dsl/wildcard_query/), and @span_term@ ("docs":http://www.elasticsearch.com/docs/elasticsearch/rest_api/query_dsl/span_term_query/) queries. ("#192":http://github.com/elasticsearch/elasticsearch/issues/192)
 * @and@, @or@ and @not@ filters. ("#216":http://github.com/elasticsearch/elasticsearch/issues/216)
-* Cluster state:
+* Cluster state (see "docs":http://www.elasticsearch.com/docs/elasticsearch/rest_api/admin/cluster/state/):
 ** Added parameters to filter the state on nodes, routing_table, metadata, and indices. ("#234":http://github.com/elasticsearch/elasticsearch/issues/234)
 ** Now also includes information about index @aliases@, @blocks@ and @master_node@ id.
 * Added @/_mapping@, @/{index}/_mapping@ and @/{index}/{type}/_mapping@ to REST interface, follow "docs":http://www.elasticsearch.com/docs/elasticsearch/rest_api/admin/indices/get_mapping/. ("#222":http://github.com/elasticsearch/elasticsearch/issues/222)
