@@ -8,6 +8,10 @@ h3. Integrated With
 The following is a list of projects which had been reported to be integrated with Elastic Search:
 
 * "Terrastore Search integration":http://code.google.com/p/terrastore/wiki/Search_Integration
-* _...comming soon..._ :-)
+* _...coming soon..._ :-)
+
+h3. Sites using ElasticSearch
+
+* "iAnnounce.co.uk":http://www.iannounce.co.uk
 
 Missing project in this list? Feel free to add new entries.
