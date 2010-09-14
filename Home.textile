@@ -8,4 +8,6 @@ h1. Welcome to the elasticsearch wiki!
 
 * [[Powered by]]
 
+* [[Release notes]]
+
 The full documentation can be found at "http://www.elasticsearch.com/docs/elasticsearch/":http://www.elasticsearch.com/docs/elasticsearch/
