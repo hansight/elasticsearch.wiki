@@ -5,5 +5,5 @@ h3. Sites using ElasticSearch
 Our current analytics index has 6.5 million documents with around 25 fields 
 each.  Future plans call for multiple indices each with 4-5 million 
 complex nested documents. 
-* "48Upper.com":http://www.48upper.com
+* "48Upper":http://www.48upper.com
 48Upper is the first Social Collaborative IT Management solution to fully embrace social networking and the power of the community directly within the processes that run IT. 
