@@ -1,5 +1,6 @@
 h3. Elastic Search Clients
 
+* Java and REST: Elastic Search built in
 * Perl: "ElasticSearch.pm":http://github.com/clintongormley/ElasticSearch.pm
 * Erlang: "erlastic_search":http://github.com/kungfooguru/erlastic_search
 * _...list other clients here..._
