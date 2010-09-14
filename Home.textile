@@ -5,7 +5,7 @@ h1. Welcome to the elasticsearch wiki!
 * [[Release notes]]
 
 * Tutorials
-** [[Setting up ElasticSearch as a non-root user]]
+** [[Setting up ElasticSearch]]
 ** [[Getting started with the source code]]
 
 * [[Powered by]]
