@@ -1,5 +1,11 @@
 p. *PLEASE NOTE - These release notes still need to be reviewed.* 
 
+Releases:
+* "0.9.1-SNAPSHOT":#0.9.1-SNAPSHOT
+* "0.9.0":#0.9.0
+
+<a name="0.9.1-SNAPSHOT"></a>
+
 h1. Version: @elasticsearch-0.9.1-SNAPSHOT@
 
 p. Changes made to @HEAD@ since the release of version 0.9.0, updated up to *2010-08-09* "commits":http://github.com/elasticsearch/elasticsearch/commits/master (including).
@@ -47,6 +53,8 @@ h2. Internal:
 * upgrade to joda-time 1.6.1
 * remove ning async http client
 * remove non blocking structures (Highly Scalable Java Utilities "http://sourceforge.net/projects/high-scale-lib/":http://sourceforge.net/projects/high-scale-lib/)
+
+<a name="0.9.0"></a>
 
 h1. Version: @elasticsearch-0.9.0@
 
