@@ -2,4 +2,4 @@ Welcome to the elasticsearch wiki!
 
 [[Getting started with the source code]]
 
-[[Elastic Search clients and integrations]]
+[[Elastic Search clients, integrations and powered-by]]
