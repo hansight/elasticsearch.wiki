@@ -29,18 +29,12 @@ h3. Install the service wrapper:
 wget http://github.com/elasticsearch/elasticsearch-servicewrapper/zipball/master
 unzip *servicewraper*.zip
 mv *servicewrapper*/service elasticsearch/bin/      
-rm -Rf *servicewrapper*                              # tidy up
-</pre>
+rm -Rf *servicewrapper*                  # tidy up
 
-h3. Setup ElasticSearch as a service:
+# Setup ElasticSearch as a service:
+elasticsearch/bin/service/elasticsearch install  
 
-<pre>
-./elasticsearch/bin/service/elasticsearch install  
-</pre>
-
-h3. Set up <code>rcelasticsearch</code> as a shortcut to the service wrapper:
-
-<pre>
+# Set up rcelasticsearch as a shortcut to the service wrapper:
 ln -s `readlink -f elasticsearch/bin/service/elasticsearch` /usr/local/bin/rcelasticsearch
 </pre>
 
@@ -87,7 +81,7 @@ See "Gateway Module":http://www.elasticsearch.com/docs/elasticsearch/modules/gat
 
 h2. Configuring service wrapper
 
-You can tweak the settings for the service wrapper by editing the file: <code> elasticsearch/bin/service/elasticsearch.conf</code>
+You can tweak the settings for the service wrapper by editing the file: <br /><code> elasticsearch/bin/service/elasticsearch.conf</code>
 
 Probably the only values that you might want to update are the three at the top of the file, <code>ES_HOME</code> and the minimum and maximum amounts of memory that ElasticSearch should use.  The values for <code>ES_MIN_MEM</code> and <code>ES_MAX_MEM</code> depend on how much memory you have available on your machine.
 
