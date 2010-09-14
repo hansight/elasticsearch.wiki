@@ -20,12 +20,12 @@ h2. Enhancements:
 
 h3. Query DSL
 * Term Facets:  A lot of work has been done to improve facet support:     
-** Specify term facets that return the N most frequent terms that a field has, either globally, or bound by the search query. ("#207":http://github.com/elasticsearch/elasticsearch/issues/207)     
-** Facets can be filtered, by the same filters used in queries. ("#217":http://github.com/elasticsearch/elasticsearch/issues/217)
+** Specify term facets that return the N most frequent terms that a field has, either globally, or bound by the search query ("#207":http://github.com/elasticsearch/elasticsearch/issues/207). See "docs":http://www.elasticsearch.com/docs/elasticsearch/rest_api/search/facets/terms_facet/.     
+** Facets can be filtered, by the same filters used in queries ("#217":http://github.com/elasticsearch/elasticsearch/issues/217). See "docs":http://www.elasticsearch.com/docs/elasticsearch/rest_api/search/facets/#filter.
 ** A list of terms can be excluded from the results ("#246":http://github.com/elasticsearch/elasticsearch/issues/246)
 ** Statistical facets: @min@, @max@, @total@, @count@, @sum_of_squares@, @variance@ and @std_deviation@ for numeric fields. ("#212":http://github.com/elasticsearch/elasticsearch/issues/212)
-** Scripted statistical facets: define a script to be evaluated with statistical facets. ("#227":http://github.com/elasticsearch/elasticsearch/issues/227)
-** Histogram facets: Create buckets from the values of one field (eg @timestamp@) and query @total@ and @count@ for another field in the same doc. ("#219":http://github.com/elasticsearch/elasticsearch/issues/219)
+** Scripted statistical facets: define a script to be evaluated with statistical facets ("#227":http://github.com/elasticsearch/elasticsearch/issues/227). See "docs":http://www.elasticsearch.com/docs/elasticsearch/rest_api/search/facets/statistical_facet/#Script_field.
+** Histogram facets: Create buckets from the values of one field (eg @timestamp@) and query @total@ and @count@ for another field in the same doc ("#219":http://github.com/elasticsearch/elasticsearch/issues/219). See "docs":http://www.elasticsearch.com/docs/elasticsearch/rest_api/search/facets/histogram_facet/.
 * Custom scripts:
 ** Custom score (scripted) query. ("#220":http://github.com/elasticsearch/elasticsearch/issues/220)
 *** The @custom_score@ query uses the "mvel":http://mvel.codehaus.org/ scripting language to provide custom scoring for searches. For instance, you could use this to make documents with a more recent @last_modified@ date more relevant than older documents. These mini-scripts can also accept parameters.
