@@ -31,7 +31,7 @@ h3. Query DSL
 *** The @custom_score@ query uses the "mvel":http://mvel.codehaus.org/ scripting language to provide custom scoring for searches. For instance, you could use this to make documents with a more recent @last_modified@ date more relevant than older documents. These mini-scripts can also accept parameters.
 ** Script fields - searches can use the "mvel":http://mvel.codehaus.org/ scripting language to return calculated fields. ("#221":http://github.com/elasticsearch/elasticsearch/issues/221)
 * Fuzzy query support. ("#213":http://github.com/elasticsearch/elasticsearch/issues/213)
-* Alternate syntax for @prefix@, @term@, @wildcard@, and @span_term@ queries. ("#192":http://github.com/elasticsearch/elasticsearch/issues/192)
+* Alternate syntax for @prefix@ ("docs":http://www.elasticsearch.com/docs/elasticsearch/rest_api/query_dsl/prefix_query/), @term@ ("docs":http://www.elasticsearch.com/docs/elasticsearch/rest_api/query_dsl/term_query/), @wildcard@ ("docs":http://www.elasticsearch.com/docs/elasticsearch/rest_api/query_dsl/wildcard_query/), and @span_term@ ("docs":http://www.elasticsearch.com/docs/elasticsearch/rest_api/query_dsl/span_term_query/) queries. ("#192":http://github.com/elasticsearch/elasticsearch/issues/192)
 * @and@, @or@ and @not@ filters. ("#216":http://github.com/elasticsearch/elasticsearch/issues/216)
 * Cluster state:
 ** Added parameters to filter the state on nodes, routing_table, metadata, and indices. ("#234":http://github.com/elasticsearch/elasticsearch/issues/234)
