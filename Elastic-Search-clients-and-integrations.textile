@@ -1,6 +1,6 @@
 h3. Elastic Search Clients
 
-* Perl clinet: "ElasticSearch.pm":http://github.com/clintongormley/ElasticSearch.pm
+* Perl client: "ElasticSearch.pm":http://github.com/clintongormley/ElasticSearch.pm
 * _...list other clients here..._
 
 h3. Integrated With
