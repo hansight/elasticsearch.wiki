@@ -59,7 +59,7 @@ h3. Other
 * Translog: Implement a file system based translog and make it the default. ("#260":http://github.com/elasticsearch/elasticsearch/issues/260)
 * If there isn't a valid score for result hits then return @null@ for @max_score@ value. ("#263":http://github.com/elasticsearch/elasticsearch/issues/issue/263). The same logic applies also to @_score@ values of individual documents.
 * Support Cross-Origin resource in http/rest module. ("#218":http://github.com/elasticsearch/elasticsearch/issues/issue/218)
-* Cluster Health API: Add `wait_for_nodes` (accepts "N", "<N", ">N", "<=N", and ">=N"). ("#269":http://github.com/elasticsearch/elasticsearch/issues/issue/269)
+* Cluster Health API: Add @wait_for_nodes@ (accepts "N", "<N", ">N", "<=N", and ">=N"). ("#269":http://github.com/elasticsearch/elasticsearch/issues/issue/269)
 
 h2. Bug fixes:
 * Zen Discovery: 
