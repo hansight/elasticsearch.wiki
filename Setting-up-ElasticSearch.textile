@@ -61,7 +61,7 @@ ElasticSearch tries to guess which IP address it should attach to. If you have m
 <pre>
 network:
     host:               192.168.1.10    # IP address of your server
-                    OR  _en0_              # IP address of the first ethernet interface
+                    OR  _en0_           # IP address of the first ethernet interface
 </pre>
 
 See "Node network settings":http://www.elasticsearch.com/docs/elasticsearch/modules/node/network/ for more.
