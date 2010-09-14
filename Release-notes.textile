@@ -1,14 +1,21 @@
 p. *PLEASE NOTE - These release notes still need to be reviewed.* 
 
 Releases:
-* "0.9.1-SNAPSHOT":#0.9.1-SNAPSHOT
+* "0.11.0-SNAPSHOT":#0.11.0-SNAPSHOT
+* "0.10.0":#0.10.0
 * "0.9.0":#0.9.0
 
-<a name="0.9.1-SNAPSHOT"></a>
+<a name="0.11.0"></a>
 
-h1. Version: @elasticsearch-0.9.1-SNAPSHOT@
+h1. Version: @elasticsearch-0.11.0@
 
-p. Changes made to @HEAD@ since the release of version 0.9.0, updated up to *2010-08-13* "commits":http://github.com/elasticsearch/elasticsearch/commits/master (including).
+p. Changes made to @HEAD@ since the release of version 0.10.0, updated up to *2010-08-27* "commits":http://github.com/elasticsearch/elasticsearch/commits/master (including).
+
+<a name="0.10.0"></a>
+
+h1. Version: @elasticsearch-0.10.0@
+
+p. Changes made to @HEAD@ since the release of version 0.9.0, updated up to *2010-08-15* "commits":http://github.com/elasticsearch/elasticsearch/commits/master (including).
 
 h2. Incompatible changes:
 
@@ -46,6 +53,9 @@ h2. New and enhancements in API:
 * Remove memory monitor and move translog operations threshold to shard level setting. New setting for flush on translog operations is @index.translog.flush_threshold@, and defaults to @5000@. ("#312":http://github.com/elasticsearch/elasticsearch/issues/312)
 * Analysis: Add @char_filter@ on top of @tokenizer@, @filter@, and @analyzer@. Add an @html_strip@ char filter. ("#315":http://github.com/elasticsearch/elasticsearch/issues/315)
 * Query DSL: custom score script, allow to use @_score@ as well as @score@ as the underlying query score. ("#316":http://github.com/elasticsearch/elasticsearch/issues/316)
+* Transport: add global compression support (@transport.tcp.compress@) compressing all internal transport communication (using lzf). ("#321":http://github.com/elasticsearch/elasticsearch/issues/issue/321)
+* Recovery: Using transport compression explicitly when recovering an index from a peer shard. ("#322":http://github.com/elasticsearch/elasticsearch/issues/issue/322)
+* Support compression of the @_source@ field. ("commit":http://github.com/elasticsearch/elasticsearch/commit/14237317fce4e365aa2e0a88ef59bafd43e73e4e)
 
 h2. Bug fixes:
 * Put Mapping: When using a single node and updating a mapping, it is not marked as `acknowledged`. ("#280":http://github.com/elasticsearch/elasticsearch/issues/issue/280)
@@ -62,6 +72,7 @@ h2. Internal:
 * upgrade to joda-time 1.6.1
 * remove ning async http client
 * remove non blocking structures (Highly Scalable Java Utilities "http://sourceforge.net/projects/high-scale-lib/":http://sourceforge.net/projects/high-scale-lib/)
+* Change default calibrate_size_by_deletes for merge policy to true from false (this is what upcoming lucene version will use). ("commit":http://github.com/elasticsearch/elasticsearch/commit/f6c58ff35deac0a89b243449a33823f8e64bd464)
 
 <a name="0.9.0"></a>
 
