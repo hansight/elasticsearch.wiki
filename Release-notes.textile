@@ -8,7 +8,7 @@ Releases:
 
 h1. Version: @elasticsearch-0.9.1-SNAPSHOT@
 
-p. Changes made to @HEAD@ since the release of version 0.9.0, updated up to *2010-08-09* "commits":http://github.com/elasticsearch/elasticsearch/commits/master (including).
+p. Changes made to @HEAD@ since the release of version 0.9.0, updated up to *2010-08-12* "commits":http://github.com/elasticsearch/elasticsearch/commits/master (including).
 
 h2. Incompatible changes:
 
@@ -36,14 +36,22 @@ h2. New and enhancements in API:
 * Rename jmx settings to conform with casing (old casing also works). ("commit":http://github.com/elasticsearch/elasticsearch/commit/860d8058b6156ec8608b53ec97d688b9ac1a9e81), ("docs":http://www.elasticsearch.com/docs/elasticsearch/modules/jmx/ needs to be updated)
 * Update settings API, allowing to dynamically change the @number_of_replicas@ for an index / indices. ("#302":http://github.com/elasticsearch/elasticsearch/issues/302)
 * Terms facet:
-** allow to control the ordering either by count (default) or term. ("#303":http://github.com/elasticsearch/elasticsearch/issues/303)
-** allow to control the term and its inclusion using a script. ("#304":http://github.com/elasticsearch/elasticsearch/issues/304)
+** Allow to control the ordering either by count (default) or term. ("#303":http://github.com/elasticsearch/elasticsearch/issues/303)
+** Allow to control the term and its inclusion using a script. ("#304":http://github.com/elasticsearch/elasticsearch/issues/304)
+** Add @reverse_count@ and @reverse_term@ to @order@ option. ("#314":http://github.com/elasticsearch/elasticsearch/issues/issue/314)
 * Search API: Sort values are now returned per hit. ("#305":http://github.com/elasticsearch/elasticsearch/issues/305)
+* Mappers: also use @name@ as a smart lookup for field/property on top of indexName and fullName. ("#309":http://github.com/elasticsearch/elasticsearch/issues/309)
+* Facets: Automatically filter by type for facets that use explicit field names that are prefixed by the type. ("#310":http://github.com/elasticsearch/elasticsearch/issues/310)
+* EC2 Discovery ignoring instances with more than one security group. ("#311":http://github.com/elasticsearch/elasticsearch/issues/311)
+* Remove memory monitor and move translog operations threshold to shard level setting. New setting for flush on translog operations is @index.translog.flush_threshold@, and defaults to @5000@. ("#312":http://github.com/elasticsearch/elasticsearch/issues/312)
+* Analysis: Add @char_filter@ on top of @tokenizer@, @filter@, and @analyzer@. Add an @html_strip@ char filter. ("#315":http://github.com/elasticsearch/elasticsearch/issues/315)
+* Query DSL: custom score script, allow to use @_score@ as well as @score@ as the underlying query score. ("#316":http://github.com/elasticsearch/elasticsearch/issues/316)
 
 h2. Bug fixes:
 * Put Mapping: When using a single node and updating a mapping, it is not marked as `acknowledged`. ("#280":http://github.com/elasticsearch/elasticsearch/issues/issue/280)
 * Search fails when sorting on a field that has no values in the hits returned. ("#285":http://github.com/elasticsearch/elasticsearch/issues/issue/285)
 * After gateway recovery, mappings keep being applied on each cluster change. ("#295":http://github.com/elasticsearch/elasticsearch/issues/issue/295)
+* REST API hang on a bogus call. ("#297":http://github.com/elasticsearch/elasticsearch/issues/issue/297)
 
 h2. Internal:
 * upgrade to jackson 1.5.5
