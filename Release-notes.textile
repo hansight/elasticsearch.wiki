@@ -15,7 +15,7 @@ p. Changes made to @HEAD@ since the release of version 0.10.0, updated up to *20
 
 h1. Version: @elasticsearch-0.10.0@
 
-p. Changes made to @HEAD@ since the release of version 0.9.0, updated up to *2010-08-15* "commits":http://github.com/elasticsearch/elasticsearch/commits/master (including).
+p. Changes made to @HEAD@ since the release of version 0.9.0, updated up to *2010-08-18* "commits":http://github.com/elasticsearch/elasticsearch/commits/master (including).
 
 h2. Incompatible changes:
 
@@ -56,6 +56,10 @@ h2. New and enhancements in API:
 * Transport: add global compression support (@transport.tcp.compress@) compressing all internal transport communication (using lzf). ("#321":http://github.com/elasticsearch/elasticsearch/issues/issue/321)
 * Recovery: Using transport compression explicitly when recovering an index from a peer shard. ("#322":http://github.com/elasticsearch/elasticsearch/issues/issue/322)
 * Support compression of the @_source@ field. ("commit":http://github.com/elasticsearch/elasticsearch/commit/14237317fce4e365aa2e0a88ef59bafd43e73e4e)
+* Indices status API:
+** add peer recovery status exposing both on going and summary when recovering from a peer shard ("commit":http://github.com/elasticsearch/elasticsearch/commit/5fb80c391ba8f4bce294d549199b44a7105bcb64, "commit":http://github.com/elasticsearch/elasticsearch/commit/311520d14682a1f3096dc9307da3e5fcb82936ab)
+** add gateway recovery status exposing both on going and summary when recovering from a gateway ("commit":http://github.com/elasticsearch/elasticsearch/commit/3f9034b41cae5874d86265dfe311cc3a7d6b10e9)
+** add snapshot status (either current one or the latest one executed) ("commit":http://github.com/elasticsearch/elasticsearch/commit/a3107bc5b1f0eb0a763cbda449a301bdb4860353)
 
 h2. Bug fixes:
 * Put Mapping: When using a single node and updating a mapping, it is not marked as `acknowledged`. ("#280":http://github.com/elasticsearch/elasticsearch/issues/issue/280)
@@ -63,6 +67,10 @@ h2. Bug fixes:
 * After gateway recovery, mappings keep being applied on each cluster change. ("#295":http://github.com/elasticsearch/elasticsearch/issues/issue/295)
 * REST API hang on a bogus call. ("#297":http://github.com/elasticsearch/elasticsearch/issues/issue/297)
 * Gateway: Chunk based storage broken, fails to recover from gateway. ("#318":http://github.com/elasticsearch/elasticsearch/issues/issue/318)
+* Document IDs need to be URL decoded when indexed. ("#324":http://github.com/elasticsearch/elasticsearch/issues/issue/324)
+* Gateway: Failure to read full translog from the gateway. ("#328":http://github.com/elasticsearch/elasticsearch/issues/issue/328)
+* boolean values cannot be searched with expected queries. ("#327":http://github.com/elasticsearch/elasticsearch/issues/issue/327)
+* filtered more_like_this doesn't parse correctly. ("#326":http://github.com/elasticsearch/elasticsearch/issues/issue/326)
 
 h2. Internal:
 * upgrade to jackson 1.5.5
@@ -73,6 +81,7 @@ h2. Internal:
 * remove ning async http client
 * remove non blocking structures (Highly Scalable Java Utilities "http://sourceforge.net/projects/high-scale-lib/":http://sourceforge.net/projects/high-scale-lib/)
 * Change default calibrate_size_by_deletes for merge policy to true from false (this is what upcoming lucene version will use). ("commit":http://github.com/elasticsearch/elasticsearch/commit/f6c58ff35deac0a89b243449a33823f8e64bd464)
+* Add ability to iterate over assigned shards, and add an extension point to control shard routing iteration in the broadcast based action support. ("commit":http://github.com/elasticsearch/elasticsearch/commit/96fc16dddbd8596416193fb471c43d61230f197a)
 
 <a name="0.9.0"></a>
 
