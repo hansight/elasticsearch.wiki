@@ -1,8 +1,24 @@
-h1. Version: @elasticsearch-0.9.0-SNAPSHOT@
-
 p. *PLEASE NOTE - These release notes still need to be reviewed.* 
 
-p. Changes made to @HEAD@ since the release of version 0.8.0, updated up to *2010-07-26* "commits":http://github.com/elasticsearch/elasticsearch/commits/master (including).
+h1. Version: @elasticsearch-0.9.1-SNAPSHOT@
+
+p. Changes made to @HEAD@ since the release of version 0.9.0, updated up to *2010-07-29* "commits":http://github.com/elasticsearch/elasticsearch/commits/master (including).
+
+h2. Incompatible changes:
+
+h2. Enhancements:
+* Geo support:
+** Support `geo_point` type. ("#278":http://github.com/elasticsearch/elasticsearch/issues/issue/278)
+** Filter by distance based on location. ("#279":http://github.com/elasticsearch/elasticsearch/issues/issue/279)
+
+h2. Bug fixes:
+* Put Mapping: When using a single node and updating a mapping, it is not marked as `acknowledged`. ("#280":http://github.com/elasticsearch/elasticsearch/issues/issue/280)
+
+h2. Internal:
+
+h1. Version: @elasticsearch-0.9.0@
+
+p. Changes made to @HEAD@ since the release of version 0.8.0 to release of version 0.9.0, updated up to *2010-07-26* "commits":http://github.com/elasticsearch/elasticsearch/commits/master (including).
 
 h2. Incompatible changes:
 * Gateway: Internal refactoring, *requires manual upgrade* when using @fs@ gateway. ("#232":http://github.com/elasticsearch/elasticsearch/issues/232)
