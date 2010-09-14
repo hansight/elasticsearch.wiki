@@ -8,7 +8,7 @@ Releases:
 
 h1. Version: @elasticsearch-0.9.1-SNAPSHOT@
 
-p. Changes made to @HEAD@ since the release of version 0.9.0, updated up to *2010-08-12* "commits":http://github.com/elasticsearch/elasticsearch/commits/master (including).
+p. Changes made to @HEAD@ since the release of version 0.9.0, updated up to *2010-08-13* "commits":http://github.com/elasticsearch/elasticsearch/commits/master (including).
 
 h2. Incompatible changes:
 
@@ -52,6 +52,7 @@ h2. Bug fixes:
 * Search fails when sorting on a field that has no values in the hits returned. ("#285":http://github.com/elasticsearch/elasticsearch/issues/issue/285)
 * After gateway recovery, mappings keep being applied on each cluster change. ("#295":http://github.com/elasticsearch/elasticsearch/issues/issue/295)
 * REST API hang on a bogus call. ("#297":http://github.com/elasticsearch/elasticsearch/issues/issue/297)
+* Gateway: Chunk based storage broken, fails to recover from gateway. ("#318":http://github.com/elasticsearch/elasticsearch/issues/issue/318)
 
 h2. Internal:
 * upgrade to jackson 1.5.5
