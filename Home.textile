@@ -1,1 +1,3 @@
 Welcome to the elasticsearch wiki!
+
+[[Getting started with the source code]]
