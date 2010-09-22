@@ -15,7 +15,7 @@ p. Changes made to @HEAD@ since the release of version 0.10.0, updated up to *20
 
 h1. Version: @elasticsearch-0.10.0@
 
-p. Changes made to @HEAD@ since the release of version 0.9.0, updated up to *2010-08-19* "commits":http://github.com/elasticsearch/elasticsearch/commits/master (including).
+p. Changes made to @HEAD@ since the release of version 0.9.0, updated up to *2010-08-22* "commits":http://github.com/elasticsearch/elasticsearch/commits/master (including).
 
 h2. Incompatible changes:
 
@@ -62,6 +62,7 @@ h2. New and enhancements in API:
 ** add gateway recovery status exposing both on going and summary when recovering from a gateway ("commit":http://github.com/elasticsearch/elasticsearch/commit/3f9034b41cae5874d86265dfe311cc3a7d6b10e9)
 ** add snapshot status (either current one or the latest one executed) ("commit":http://github.com/elasticsearch/elasticsearch/commit/a3107bc5b1f0eb0a763cbda449a301bdb4860353)
 ** add progress status ("commit":http://github.com/elasticsearch/elasticsearch/commit/7437acfcea49a66d938e26897af8f7b29e1654b9)
+* Cluster Health API: Add @initializing_shards@ and @unassigned_shards@ to the response. ("#330":http://github.com/elasticsearch/elasticsearch/issues/issue/330)
 
 h2. Bug fixes:
 * Put Mapping: When using a single node and updating a mapping, it is not marked as `acknowledged`. ("#280":http://github.com/elasticsearch/elasticsearch/issues/issue/280)
