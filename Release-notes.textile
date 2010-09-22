@@ -9,7 +9,20 @@ Releases:
 
 h1. Version: @elasticsearch-0.11.0-SNAPSHOT@
 
-p. Changes made to @HEAD@ since the release of version 0.10.0, updated up to *2010-08-27* "commits":http://github.com/elasticsearch/elasticsearch/commits/master (including).
+p. Changes made to @HEAD@ since the release of version 0.10.0, updated up to *2010-09-01* "commits":http://github.com/elasticsearch/elasticsearch/commits/master (including).
+
+h2. Incompatible changes:
+
+h2. New and enhancements in API:
+* Gateway: Default to @local@ gateway (replace @none@ gateway). ("#347":http://github.com/elasticsearch/elasticsearch/issues/issue/347)
+* EC2 Discovery should optionally bind to nodes who are members of all groups. ("#345":http://github.com/elasticsearch/elasticsearch/issues/issue/345)
+* Memcached transport does not support version, npe when no uri. ("#342":http://github.com/elasticsearch/elasticsearch/issues/issue/342)
+
+h2. Bug fixes:
+* Mapper: Failure to handle null valued objects ("obj1" : null). ("#341":http://github.com/elasticsearch/elasticsearch/issues/issue/341)
+
+h2. Internal:
+* upgrade to netty 3.2.2
 
 <a name="0.10.0"></a>
 
@@ -68,7 +81,6 @@ h2. New and enhancements in API:
 * Indexing Buffer Size: Refine default setting to 10% (from 40%) and add more settings. ("#334":http://github.com/elasticsearch/elasticsearch/issues/issue/334)
 * Add russian letter tokenizer. ("commit":http://github.com/elasticsearch/elasticsearch/commit/d0f5bc340367a06dba32e250816f06c01929f564)
 * Query DSL: Improve @or@ and @and@ filters to accept just array of filters. ("#336":http://github.com/elasticsearch/elasticsearch/issues/issue/336)
-
 
 h2. Bug fixes:
 * Put Mapping: When using a single node and updating a mapping, it is not marked as `acknowledged`. ("#280":http://github.com/elasticsearch/elasticsearch/issues/issue/280)
