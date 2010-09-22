@@ -15,7 +15,7 @@ p. Changes made to @HEAD@ since the release of version 0.10.0, updated up to *20
 
 h1. Version: @elasticsearch-0.10.0@
 
-p. Changes made to @HEAD@ since the release of version 0.9.0, updated up to *2010-08-22* "commits":http://github.com/elasticsearch/elasticsearch/commits/master (including).
+p. Changes made to @HEAD@ since the release of version 0.9.0, updated up to *2010-08-23* "commits":http://github.com/elasticsearch/elasticsearch/commits/master (including).
 
 h2. Incompatible changes:
 
@@ -63,6 +63,8 @@ h2. New and enhancements in API:
 ** add snapshot status (either current one or the latest one executed) ("commit":http://github.com/elasticsearch/elasticsearch/commit/a3107bc5b1f0eb0a763cbda449a301bdb4860353)
 ** add progress status ("commit":http://github.com/elasticsearch/elasticsearch/commit/7437acfcea49a66d938e26897af8f7b29e1654b9)
 * Cluster Health API: Add @initializing_shards@ and @unassigned_shards@ to the response. ("#330":http://github.com/elasticsearch/elasticsearch/issues/issue/330)
+* List remote nodest storage information with a @timeout@. ("commit":http://github.com/elasticsearch/elasticsearch/commit/5900e01a0dc0b69b04308af860b675b4e74be164)
+* Add @/_shutdown@ to the REST endpoints. ("commit":http://github.com/elasticsearch/elasticsearch/commit/0e4789890247204c11b1e32ec4891fc088829670)
 
 h2. Bug fixes:
 * Put Mapping: When using a single node and updating a mapping, it is not marked as `acknowledged`. ("#280":http://github.com/elasticsearch/elasticsearch/issues/issue/280)
@@ -75,6 +77,8 @@ h2. Bug fixes:
 * boolean values cannot be searched with expected queries. ("#327":http://github.com/elasticsearch/elasticsearch/issues/issue/327)
 * filtered more_like_this doesn't parse correctly. ("#326":http://github.com/elasticsearch/elasticsearch/issues/issue/326)
 * Can't set "no stopwords" on analyzer. ("#329":http://github.com/elasticsearch/elasticsearch/issues/issue/329)
+* Should escape \r\n in exception message. ("#332":http://github.com/elasticsearch/elasticsearch/issues/issue/332)
+* Memcach: StreamCorruptedException when loading a cluster. ("#300":http://github.com/elasticsearch/elasticsearch/issues/issue/300)
 
 h2. Internal:
 * upgrade to jackson 1.5.5
@@ -82,6 +86,7 @@ h2. Internal:
 * upgrade to gradle 0.9-rc-1
 * upgrade to memcached 2.5 (the protocol can be used for REST)
 * upgrade to joda-time 1.6.1
+* upgrade to aws-java-sdk-1.0.008
 * remove ning async http client
 * remove non blocking structures (Highly Scalable Java Utilities "http://sourceforge.net/projects/high-scale-lib/":http://sourceforge.net/projects/high-scale-lib/)
 * Change default calibrate_size_by_deletes for merge policy to true from false (this is what upcoming lucene version will use). ("commit":http://github.com/elasticsearch/elasticsearch/commit/f6c58ff35deac0a89b243449a33823f8e64bd464)
