@@ -15,7 +15,7 @@ p. Changes made to @HEAD@ since the release of version 0.10.0, updated up to *20
 
 h1. Version: @elasticsearch-0.10.0@
 
-p. Changes made to @HEAD@ since the release of version 0.9.0, updated up to *2010-08-23* "commits":http://github.com/elasticsearch/elasticsearch/commits/master (including).
+p. Changes made to @HEAD@ since the release of version 0.9.0, updated up to *2010-08-27* "commits":http://github.com/elasticsearch/elasticsearch/commits/master (including).
 
 h2. Incompatible changes:
 
@@ -65,6 +65,10 @@ h2. New and enhancements in API:
 * Cluster Health API: Add @initializing_shards@ and @unassigned_shards@ to the response. ("#330":http://github.com/elasticsearch/elasticsearch/issues/issue/330)
 * List remote nodest storage information with a @timeout@. ("commit":http://github.com/elasticsearch/elasticsearch/commit/5900e01a0dc0b69b04308af860b675b4e74be164)
 * Add @/_shutdown@ to the REST endpoints. ("commit":http://github.com/elasticsearch/elasticsearch/commit/0e4789890247204c11b1e32ec4891fc088829670)
+* Indexing Buffer Size: Refine default setting to 10% (from 40%) and add more settings. ("#334":http://github.com/elasticsearch/elasticsearch/issues/issue/334)
+* Add russian letter tokenizer. ("commit":http://github.com/elasticsearch/elasticsearch/commit/d0f5bc340367a06dba32e250816f06c01929f564)
+* Query DSL: Improve @or@ and @and@ filters to accept just array of filters. ("#336":http://github.com/elasticsearch/elasticsearch/issues/issue/336)
+
 
 h2. Bug fixes:
 * Put Mapping: When using a single node and updating a mapping, it is not marked as `acknowledged`. ("#280":http://github.com/elasticsearch/elasticsearch/issues/issue/280)
