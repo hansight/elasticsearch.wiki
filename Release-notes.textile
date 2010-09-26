@@ -50,7 +50,7 @@ h2. Bug fixes:
  ** Upgrading a simple mapping to multi_field mapping fails on merge conflicts ("#369":http://github.com/elasticsearch/elasticsearch/issues/issue/369)
  * Shared Storage Gateway (fs/s3): Wrong snapshotting of transaction log ("#375":http://github.com/elasticsearch/elasticsearch/issues/issue/375)
 
-<div id="older">Release notes for other versions:</div>
+<h2 id="older">Release notes for other versions:</h2>
 * [[0.10.0|Release notes-0.10.0]]
 * [[0.9.0|Release notes-0.9.0]]
 * [[0.8.0|Release notes-0.8.0]]
