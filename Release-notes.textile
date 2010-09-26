@@ -7,7 +7,7 @@ Releases:
 
 <a name="0.11.0-SNAPSHOT"></a>
 
-h1. Version: @elasticsearch-0.11.0@
+h1. Version: @elasticsearch-0.11.0-SNAPSHOT@
 
 p. Changes made to @HEAD@ since the release of the previous version, updated up to *2010-09-26*
 
