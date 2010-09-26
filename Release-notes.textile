@@ -2,7 +2,7 @@ h1. Release notes: @elasticsearch-0.11.0-SNAPSHOT@
 
 p. *PLEASE NOTE - These release notes still need to be reviewed.* 
 
-p. Changes made to @HEAD@ since the release of the previous version, updated up to *2010-09-26*
+p. Changes made to @HEAD@ since the release of the version 0.10.0, updated on *2010-09-26*
 
 Release notes for other versions:
 * [[0.10.0|Release notes-0.10.0]]
