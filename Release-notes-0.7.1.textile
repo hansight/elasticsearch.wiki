@@ -1,6 +1,6 @@
 h1. Release notes: @elasticsearch-0.07.1@
 
-p. Changes made to @HEAD@ since the release of the version 0.7.1.
+p. Changes made to @HEAD@ since the release of the version 0.7.0.
 
 h2. New features:
  * Throttling of recovery (both gateway recovery and peer node recovery) ("#176":http://github.com/elasticsearch/elasticsearch/issues/issue/176)
