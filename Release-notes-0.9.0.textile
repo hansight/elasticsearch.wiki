@@ -1,6 +1,6 @@
 h1. Release notes: @elasticsearch-0.9.0@
 
-p. Changes made to @HEAD@ since the release of version 0.8.0 to release of version 0.9.0, updated up to *2010-07-26* "commits":http://github.com/elasticsearch/elasticsearch/commits/master (including).
+p. Changes made to @HEAD@ since the release of version 0.8.0.
 
 [[Back to Release notes index|Release notes]]
 
