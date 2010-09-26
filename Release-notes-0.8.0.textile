@@ -1,4 +1,4 @@
-h1. Release notes: @elasticsearch-0.08.0@
+h1. Release notes: @elasticsearch-0.8.0@
 
 p. Changes made to @HEAD@ since the release of the version 0.7.1
 
