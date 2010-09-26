@@ -1,17 +1,15 @@
-p. *PLEASE NOTE - These release notes still need to be reviewed.* 
-
-Releases:
-* "0.11.0-SNAPSHOT":#0.11.0-SNAPSHOT
-* [[0.10.0|Release notes - version 0.10.0]]
-* [[0.9.0|Release notes - version 0.9.0]]
-
 h1. Version: @elasticsearch-0.11.0-SNAPSHOT@
+
+p. *PLEASE NOTE - These release notes still need to be reviewed.* 
 
 p. Changes made to @HEAD@ since the release of the previous version, updated up to *2010-09-26*
 
+Release notes for other versions:
+* [[0.10.0|Release notes - version 0.10.0]]
+* [[0.9.0|Release notes - version 0.9.0]]
+
 h2. Breaking changes:
  * XContent refactoring ("#367":http://github.com/elasticsearch/elasticsearch/issues/issue/367)
-
 
 h2. New features:
  * Bulk API ("#371":http://github.com/elasticsearch/elasticsearch/issues/issue/371)
