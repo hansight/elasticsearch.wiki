@@ -1,0 +1,11 @@
+h1. Release notes: @elasticsearch-0.05.1@
+
+p. Changes made to @HEAD@ since the release of version 0.5.0.
+
+h2. New features:
+ * Mapping - MultiField Mapping ("#51":http://github.com/elasticsearch/elasticsearch/issues/issue/51)
+
+
+h2. Bug fixes:
+ * _count requests broken as a of commit 7bf0f1ffca589df6e626d61182689bde005ce649  ("#52":http://github.com/elasticsearch/elasticsearch/issues/issue/52)
+
