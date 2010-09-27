@@ -37,7 +37,7 @@ h2. New and enhancements in API:
 * Facets: Automatically filter by type for facets that use explicit field names that are prefixed by the type. ("#310":http://github.com/elasticsearch/elasticsearch/issues/310)
 * EC2 Discovery ignoring instances with more than one security group. ("#311":http://github.com/elasticsearch/elasticsearch/issues/311)
 * Remove memory monitor and move translog operations threshold to shard level setting. New setting for flush on translog operations is @index.translog.flush_threshold@, and defaults to @5000@. ("#312":http://github.com/elasticsearch/elasticsearch/issues/312)
-* Analysis: Add @char_filter@ on top of @tokenizer@, @filter@, and @analyzer@. Add an @html_strip@ char filter. ("#315":http://github.com/elasticsearch/elasticsearch/issues/315)
+* Analysis: Add @char_filter@ on top of @tokenizer@, @filter@, and @analyzer@. Add an @html_strip@ char filter. ("#315":http://github.com/elasticsearch/elasticsearch/issues/315), ("docs":http://www.elasticsearch.com/docs/elasticsearch/index_modules/analysis/charfilter/)
 * Query DSL: custom score script, allow to use @_score@ as well as @score@ as the underlying query score. ("#316":http://github.com/elasticsearch/elasticsearch/issues/316)
 * Transport: add global compression support (@transport.tcp.compress@) compressing all internal transport communication (using lzf). ("#321":http://github.com/elasticsearch/elasticsearch/issues/issue/321)
 * Recovery: Using transport compression explicitly when recovering an index from a peer shard. ("#322":http://github.com/elasticsearch/elasticsearch/issues/issue/322)
