@@ -11,14 +11,16 @@ h2. Breaking changes:
 
 h2. New features:
  * Bulk API ("#371":http://github.com/elasticsearch/elasticsearch/issues/issue/371)
- * Gateway: a @local@ gateway ("#343":http://github.com/elasticsearch/elasticsearch/issues/issue/343)
+ * Gateway: a @local@ gateway for zero configuration persistency ("#343":http://github.com/elasticsearch/elasticsearch/issues/issue/343), ("blog":http://www.elasticsearch.com/blog/2010/09/27/zero_conf_persistency.html)
  * Mapping API: Delete Mapping (with data) ("#373":http://github.com/elasticsearch/elasticsearch/issues/issue/373)
- * River: A pluggable river (indexer like) support ("#377":http://github.com/elasticsearch/elasticsearch/issues/issue/377)
+ * River: A pluggable river (indexer like) support ("#377":http://github.com/elasticsearch/elasticsearch/issues/issue/377), ("blog":http://www.elasticsearch.com/blog/2010/09/28/the_river.html)
+ ** Twitter River Plugin: A river that index twitter sample stream ("#378":http://github.com/elasticsearch/elasticsearch/issues/issue/378)
+ ** CouchDB River Plugin: ("#382":http://github.com/elasticsearch/elasticsearch/issues/issue/382), ("blog":http://www.elasticsearch.com/blog/2010/09/28/the_river_searchable_couchdb.html)
+ ** RabbitMQ River Plugin: ("#380":http://github.com/elasticsearch/elasticsearch/issues/issue/380)
  * Search API:
  ** Allow for script fields to extract parts of the stored _@source@ ("#349":http://github.com/elasticsearch/elasticsearch/issues/issue/349)
  ** Allow to name filters and return per hit the filters it matched on ("#364":http://github.com/elasticsearch/elasticsearch/issues/issue/364)
  * Thrift Plugin: Expose REST interface using thrift ("#354":http://github.com/elasticsearch/elasticsearch/issues/issue/354)
- * Twitter River Plugin: A river that index twitter sample stream ("#378":http://github.com/elasticsearch/elasticsearch/issues/issue/378)
 
 
 h2. Enhancements:
