@@ -30,9 +30,8 @@ h2. New and enhancements in API:
 * Rename jmx settings to conform with casing (old casing also works). ("commit":http://github.com/elasticsearch/elasticsearch/commit/860d8058b6156ec8608b53ec97d688b9ac1a9e81), ("docs":http://www.elasticsearch.com/docs/elasticsearch/modules/jmx/)
 * Update settings API, allowing to dynamically change the @number_of_replicas@ for an index / indices. ("#302":http://github.com/elasticsearch/elasticsearch/issues/302), ("docs":http://www.elasticsearch.com/docs/elasticsearch/rest_api/admin/indices/update_settings/)
 * Terms facet:
-** Allow to control the ordering either by count (default) or term. ("#303":http://github.com/elasticsearch/elasticsearch/issues/303)
+** Allow to control the ordering either by @count@ (default), @term@, @reverse_count@ and @reverse_term@. ("#303":http://github.com/elasticsearch/elasticsearch/issues/303, "#314":http://github.com/elasticsearch/elasticsearch/issues/issue/314)
 ** Allow to control the term and its inclusion using a script. ("#304":http://github.com/elasticsearch/elasticsearch/issues/304)
-** Add @reverse_count@ and @reverse_term@ to @order@ option. ("#314":http://github.com/elasticsearch/elasticsearch/issues/issue/314)
 * Search API: Sort values are now returned per hit. ("#305":http://github.com/elasticsearch/elasticsearch/issues/305)
 * Mappers: also use @name@ as a smart lookup for field/property on top of indexName and fullName. ("#309":http://github.com/elasticsearch/elasticsearch/issues/309)
 * Facets: Automatically filter by type for facets that use explicit field names that are prefixed by the type. ("#310":http://github.com/elasticsearch/elasticsearch/issues/310)
