@@ -27,7 +27,7 @@ h2. New and enhancements in API:
 * Support for custom script based sorting. ("#293":http://github.com/elasticsearch/elasticsearch/issues/293, "commit":http://github.com/elasticsearch/elasticsearch/commit/91c256361ec587a950d499f24306a37a07c513df)
 * Add the ability to store the index name in the doc. ("#292":http://github.com/elasticsearch/elasticsearch/issues/issue/292)
 * Ability to return all stored fields with a @*@. ("#296":http://github.com/elasticsearch/elasticsearch/issues/issue/296)
-* Rename jmx settings to conform with casing (old casing also works). ("commit":http://github.com/elasticsearch/elasticsearch/commit/860d8058b6156ec8608b53ec97d688b9ac1a9e81), ("docs":http://www.elasticsearch.com/docs/elasticsearch/modules/jmx/ needs to be updated)
+* Rename jmx settings to conform with casing (old casing also works). ("commit":http://github.com/elasticsearch/elasticsearch/commit/860d8058b6156ec8608b53ec97d688b9ac1a9e81), ("docs":http://www.elasticsearch.com/docs/elasticsearch/modules/jmx/)
 * Update settings API, allowing to dynamically change the @number_of_replicas@ for an index / indices. ("#302":http://github.com/elasticsearch/elasticsearch/issues/302)
 * Terms facet:
 ** Allow to control the ordering either by count (default) or term. ("#303":http://github.com/elasticsearch/elasticsearch/issues/303)
