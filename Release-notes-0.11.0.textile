@@ -16,7 +16,7 @@ h2. New features:
  ** CouchDB River Plugin: ("#382":http://github.com/elasticsearch/elasticsearch/issues/issue/382), ("blog":http://www.elasticsearch.com/blog/2010/09/28/the_river_searchable_couchdb.html)
  ** RabbitMQ River Plugin: ("#380":http://github.com/elasticsearch/elasticsearch/issues/issue/380)
  * Search API:
- ** Allow for script fields to extract parts of the stored _@source@ ("#349":http://github.com/elasticsearch/elasticsearch/issues/issue/349)
+ ** Allow for script fields to extract parts of the stored @_source@ ("#349":http://github.com/elasticsearch/elasticsearch/issues/issue/349)
  ** Allow to name filters and return per hit the filters it matched on ("#364":http://github.com/elasticsearch/elasticsearch/issues/issue/364)
  * Thrift Plugin: Expose REST interface using thrift ("#354":http://github.com/elasticsearch/elasticsearch/issues/issue/354)
 
