@@ -40,6 +40,7 @@ h2. Enhancements:
  * Search API: Automatically identify "script" fields on the field elements in search ("#357":http://github.com/elasticsearch/elasticsearch/issues/issue/357)
  * Terms Facet: Allow to provide @_index@ as the field, resulting in facets on indices ("#374":http://github.com/elasticsearch/elasticsearch/issues/issue/374)
 * Admin REST API: Cluster State returns also @allocations@ ("commit":http://github.com/elasticsearch/elasticsearch/commit/69fad80b01bac67f4a232029d46e612a2be3e013)
+* Add @refresh@ option to index/create/delete opereation, REST allows for refresh parameter (defaults to false) ("commit":http://github.com/elasticsearch/elasticsearch/commit/ce2888266051475bb53a406c658b93299ab3a837)
 
 
 h2. Bug fixes:
