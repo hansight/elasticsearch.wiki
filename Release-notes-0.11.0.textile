@@ -5,7 +5,7 @@ p. Changes made to @HEAD@ since the release of version 0.10.0.
 [[Back to Release notes index|Release notes]]
 
 h2. Breaking changes:
- * XContent refactoring ("#367":http://github.com/elasticsearch/elasticsearch/issues/issue/367)
+ * XContent refactoring might imply backward changes for Java clients ("#367":http://github.com/elasticsearch/elasticsearch/issues/issue/367)
 
 h2. New features:
  * Bulk API ("#371":http://github.com/elasticsearch/elasticsearch/issues/issue/371)
