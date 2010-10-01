@@ -12,11 +12,12 @@ h2. Breaking changes:
 
 h2. New features:
 
+* Mapper: Dynamic Template Support. ("#397":http://github.com/elasticsearch/elasticsearch/issues/issue/397)
+
 h2. Enhancements:
 
 * CouchDB River: Support couchdb filter query parameters. ("#389":http://github.com/elasticsearch/elasticsearch/issues/issue/389) (fix in "#394":http://github.com/elasticsearch/elasticsearch/issues/issue/394)
 * Support http auth in couchdb river plugin. ("#390":http://github.com/elasticsearch/elasticsearch/issues/issue/390)
-* Mapper: Dynamic Template Support. ("#397":http://github.com/elasticsearch/elasticsearch/issues/issue/397)
 
 h2. Bug fixes:
 
