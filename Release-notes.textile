@@ -16,8 +16,9 @@ h2. New features:
 
 h2. Enhancements:
 
-* CouchDB River: Support couchdb filter query parameters. ("#389":http://github.com/elasticsearch/elasticsearch/issues/issue/389) (fix in "#394":http://github.com/elasticsearch/elasticsearch/issues/issue/394)
-* Support http auth in couchdb river plugin. ("#390":http://github.com/elasticsearch/elasticsearch/issues/issue/390)
+* CouchDB River
+** Support couchdb filter query parameters. ("#389":http://github.com/elasticsearch/elasticsearch/issues/issue/389) (fix in "#394":http://github.com/elasticsearch/elasticsearch/issues/issue/394)
+** Support http auth. ("#390":http://github.com/elasticsearch/elasticsearch/issues/issue/390)
 
 h2. Bug fixes:
 
