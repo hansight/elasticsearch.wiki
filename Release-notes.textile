@@ -13,6 +13,7 @@ h2. Breaking changes:
 h2. New features:
 
 * Mapper: Dynamic Template Support. ("#397":http://github.com/elasticsearch/elasticsearch/issues/issue/397)
+* Groovy Plugin: Allow to run groovy code as scripts (@custom_score@, @script_fields@, and in different facets implementations). ("#398":http://github.com/elasticsearch/elasticsearch/issues/issue/398)
 
 h2. Enhancements:
 
@@ -23,6 +24,10 @@ h2. Enhancements:
 h2. Bug fixes:
 
 * @/_cluster/nodes/stats@ is broken. ("#391":http://github.com/elasticsearch/elasticsearch/issues/issue/391#issue/391)
+
+h2. Internal:
+
+* upgrade to groovy 1.7.5
 
 <h2 id="older">Release notes for other versions:</h2>
 * [[0.11.0|Release notes-0.11.0]]
