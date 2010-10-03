@@ -9,3 +9,5 @@ complex nested documents.
 48Upper is the first Social Collaborative IT Management solution to fully embrace social networking and the power of the community directly within the processes that run IT. 
 * "Biocompare":http://www.biocompare.com
 We are a search engine for lab equipment, antibodies, assays, and biomolecules (amongst other things).  Almost anything that a life sciences company needs to find can be found here.  We plan to go live with ElasticSearch by October 15.
+* "Perl Jobs":http://jobs.perl.org/
+Our old search was based on MySQL, which with just a few tens of thousands of postings worked fine.  However, ElasticSearch made it easy to add new and better search features.  The "out-of-box" experience is amazing for such a powerful system.  So easy to get started with ElasticSearch and "ElasticSearch.pm":http://search.cpan.org/dist/ElasticSearch/
