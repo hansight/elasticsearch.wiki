@@ -7,5 +7,5 @@ each.  Future plans call for multiple indices each with 4-5 million
 complex nested documents. 
 * "48Upper":http://www.48upper.com
 48Upper is the first Social Collaborative IT Management solution to fully embrace social networking and the power of the community directly within the processes that run IT. 
-* "Biocompare":www.biocompare.com
+* "Biocompare":http://www.biocompare.com
 We are a search engine for lab equipment, antibodies, assays, and biomolecules (amongst other things).  Almost anything that a life sciences company needs to find can be found here.  We plan to go live with ElasticSearch by October 15.
