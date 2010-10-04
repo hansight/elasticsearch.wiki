@@ -150,6 +150,7 @@ is being investigated.
 
 # Frequently Asked Questions
 * **What happens when CouchDB restarts ?**
+    * The Elasticsearch river keeps retrying to connect to CouchDB (with an interval of 5 seconds)
 * **What happens when the entire ElasticSearch cluster is restarted ?**
     * One of the ElasticSearch nodes will pick up the job of indexing the data.
 * **What happens when the ElasticSearch node having the indexer crashes ?**
