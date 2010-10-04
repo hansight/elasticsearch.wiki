@@ -52,10 +52,19 @@ If the node fails, this functionality is taken up by another node.
 ```http://elasticsearch-host:9200/my_couch_db/my_couch_db```
 
 # Detailed Setup
+Having gone through the basic setup, let us have a look what makes this work and how this can be customized further.
 ## CouchDB
-### Features
+### Change Notifications
+CouchDB supports a feature wherein all changes to a database can be notified to external interested systems. 
+This is possible by making an HTTP connection to `http://couchdb-host:5984/my_couch_db/_changes`.
+
+Features supported by _changes are:
+* Obtain a list (in JSON) of all changes in the database since it's creation
+* Sequence id for changes. This also allows a client to request for changes from a particular sequence id
+* Continuous mode - a client can be connected to the HTTP interface indefinitely waiting for changes.
+
 ### Filters
-### _changes interface
+
 ## CouchDB River
 ### Configuration
 ### Data Mapping
