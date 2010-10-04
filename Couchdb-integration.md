@@ -49,7 +49,7 @@ If the node fails, this functionality is taken up by another node.
 ```http://elasticsearch-host:9200/my_couch_db/my_couch_db```
 
 # Detailed Setup
-Having gone through the basic setup, let us have a look what makes this work and how this can be customized further.
+Having gone through the basic setup, let us look at how this works and how we can customize this further.
 ## CouchDB
 ### Change Notifications
 CouchDB supports a feature wherein all changes to a database can be notified to external interested systems. 
