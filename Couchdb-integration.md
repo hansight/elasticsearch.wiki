@@ -72,9 +72,9 @@ couchdb.
 
 More documentation on this is available at:
 
-* http://guide.couchdb.org/draft/notifications.html
-* http://wiki.apache.org/couchdb/HTTP_database_API#Changes
-* http://blog.couchone.com/post/468392274/whats-new-in-apache-couchdb-0-11-part-three-new
+* [[http://guide.couchdb.org/draft/notifications.html]]
+* [[http://wiki.apache.org/couchdb/HTTP_database_API#Changes]]
+* [[http://blog.couchone.com/post/468392274/whats-new-in-apache-couchdb-0-11-part-three-new]]
 
 ## CouchDB River
 
@@ -83,7 +83,7 @@ to keep itself synchronized with the couchdb database.
 
 ### Configuration
 
-Detailed documentation is available at : http://www.elasticsearch.com/docs/elasticsearch/river/couchdb/
+Detailed documentation is available at : [[http://www.elasticsearch.com/docs/elasticsearch/river/couchdb/]]
 
 In the quick how-to, we saw the creation of a simple river. For setting up a river, we will need the following
 
@@ -94,6 +94,24 @@ In the quick how-to, we saw the creation of a simple river. For setting up a riv
 
 * An ElasticSearch instance
 * An index and a type for indexing the couchdb documents ( eg: my_es_idx and my_es_type )
+
+You can configure the CouchDB river as follows
+
+    curl -XPUT 'localhost:9200/_river/my_db/_meta' -d '{
+        "type" : "couchdb",
+        "couchdb" : {
+            "host" : "localhost",
+            "port" : 5984,
+            "db" : "my_db",
+            "filter" : null
+        },
+        "index" : {
+            "index" : "my_db",
+            "type" : "my_db",
+            "bulk_size" : "100",
+            "bulk_timeout" : "10ms"
+        }
+    }'
 
 ### Data Mapping
 
