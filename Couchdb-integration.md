@@ -65,7 +65,7 @@ If the node fails, this functionality is taken up by another node.
 * **What happens when the update of a document fails ?**
 * **How can I provide auth parameters to CouchDB _changes ?**
 
-This feature will be added in ElasticSearch 0.12. Or else, you can try the latest development version
+ * This feature will be added in ElasticSearch 0.12. Or else, you can try the latest development version
 
 * **How can I provide additional arguments to the CouchDB filter ?**
 
