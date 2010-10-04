@@ -12,7 +12,7 @@ ElasticSearch can be made to index data in CouchDB just be adding a configuratio
 * [[Setup ElasticSearch|Setting up ElasticSearch]]
 * [[Setup CouchDB|http://wiki.apache.org/couchdb/Installation]]
 
-# Details of the Setup
+# Detailed Setup
 ## CouchDB
 ### Features
 ### Filters
