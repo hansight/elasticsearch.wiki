@@ -27,7 +27,7 @@ ElasticSearch can be made to index data in CouchDB just be adding a configuratio
 
 * Configure ElasticSearch to start indexing
 
-```bash
+-
     curl -XPUT 'http://elasticsearch-host:9200/_river/my_es_idx/_meta' -d '{
         "type" : "couchdb",
         "couchdb" : {
@@ -136,9 +136,9 @@ to specify mappings on an index before indexing the data from couchdb
 * First create the index `curl -XPUT http://elasticsearch-host:9200/my_es_idx`
 * Create the type and upload the mapping
 
-
+-
     curl -XPUT 'elasticsearch-host:9200/my_es_idx/my_es_type/_mapping' -d '{
-        "type" : "couchdb",
+        ...
     }'
 
 * Configure the river plug-in
