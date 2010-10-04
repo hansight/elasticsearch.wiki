@@ -20,6 +20,7 @@ ElasticSearch can be made to index data in CouchDB just be adding a configuratio
 * Enable the couchd-river plugin in ElasticSearch
 
     `cd /path/to/elasticsearch/`
+
     `./bin/plugin -install river-couchdb`
 
 * Configure ElasticSearch to start indexing
