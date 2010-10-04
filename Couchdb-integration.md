@@ -5,10 +5,9 @@ in CouchDB and make it search-able. ElasticSearch 0.11 introduced a feature name
 allows it to connect to external systems and listen for documents updates.
 On receiving a notification, Elasticsearch indexes the data and makes it available for search.
 
-Using the Rivers feature, it becomes easy to integrate various systems (content stores) with ElasticSearch.
+Using this feature, it becomes easy to integrate various content stores with ElasticSearch.
 
-The Rivers feature supports different plug-ins (for CouchDB, RabbitMQ etc.). By using the CouchDB plugin,
-ElasticSearch can be made to index data in CouchDB just be adding a configuration.
+ElasticSearch supports different plug-ins for a River (CouchDB, RabbitMQ etc.). The CouchDB river plugin makes it extremely simple to integrate with CouchDB. (Yes, it is just a simple configuration).
 
 # Quick Steps
 * [[Setup ElasticSearch|Setting up ElasticSearch]]
