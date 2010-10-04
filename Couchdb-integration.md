@@ -59,14 +59,42 @@ CouchDB supports a feature wherein all changes to a database can be notified to 
 This is possible by making an HTTP connection to `http://couchdb-host:5984/my_couch_db/_changes`.
 
 Features supported by _changes are:
+
 * Obtain a list (in JSON) of all changes in the database since it's creation
 * Sequence id for changes. This also allows a client to request for changes from a particular sequence id
 * Continuous mode - a client can be connected to the HTTP interface indefinitely waiting for changes.
 
 ### Filters
 
+By default, the _changes interface sends all the changes that are happening to a database. It is also 
+possible to filter out the changes that the client is interested in. For this a filter has to be created in
+couchdb.
+
+More documentation on this is available at:
+
+* http://guide.couchdb.org/draft/notifications.html
+* http://wiki.apache.org/couchdb/HTTP_database_API#Changes
+* http://blog.couchone.com/post/468392274/whats-new-in-apache-couchdb-0-11-part-three-new
+
 ## CouchDB River
+
+The ElasticSearch CouchDB river plugin makes use of the change notification interface of couchdb to
+to keep itself synchronized with the couchdb database.
+
 ### Configuration
+
+Detailed documentation is available at : http://www.elasticsearch.com/docs/elasticsearch/river/couchdb/
+
+In the quick how-to, we saw the creation of a simple river. For setting up a river, we will need the following
+
+* A couchdb database - (eg: my_couch_db)
+* A couchdb database filter (optional) - (eg: _design/my_design/my_filter - where my_design is a design document)
+* HTTP auth parameters for accessing CouchDB (supported in ElasticSearch >= 0.12)
+* Optional filter parameters (supported in ElasticSearch >= 0.12)
+
+* An ElasticSearch instance
+* An index and a type for indexing the couchdb documents ( eg: my_es_idx and my_es_type )
+
 ### Data Mapping
 
 # Known Issues
