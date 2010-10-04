@@ -19,8 +19,7 @@ ElasticSearch can be made to index data in CouchDB just be adding a configuratio
 
 * Configure ElasticSearch to start indexing
 
-```
-     curl -XPUT 'http://elasticsearch-host:9200/_river/my_es_idx/_meta' -d '{
+```curl -XPUT 'http://elasticsearch-host:9200/_river/my_es_idx/_meta' -d '{
         "type" : "couchdb",
         "couchdb" : {
             "host" : "couchdb-host",
