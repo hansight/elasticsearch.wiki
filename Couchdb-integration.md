@@ -1,3 +1,5 @@
+# Beware!! Work in Progress....
+
 This tutorial explains the process of setting up ElasticSearch to automatically index data 
 in CouchDB and make it search-able. ElasticSearch 0.11 added a feature called Rivers, which
 allow it to connect to external systems and keep listening for changes in documents or messages.
@@ -11,7 +13,10 @@ ElasticSearch can be made to index data in CouchDB just be adding a configuratio
 # Quick Steps
 * [[Setup ElasticSearch|Setting up ElasticSearch]]
 * [[Setup CouchDB|http://wiki.apache.org/couchdb/Installation]]
-* Create a CouchDB database for indexing (or use an existing one)
+* Create a CouchDB database (named mydb) for indexing (or use an existing one)
+```bash
+   curl -XPUT 'http://couchdb-host:5984/mydb'
+   ```
 * Configure ElasticSearch to start indexing
 
 # Detailed Setup
