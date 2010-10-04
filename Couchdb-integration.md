@@ -16,7 +16,7 @@ ElasticSearch supports different plug-ins for a River (CouchDB, RabbitMQ etc.). 
 
     `curl -XPUT 'http://couchdb-host:5984/my_couch_db'`
 
-* Enable the couchd-river plugin in ElasticSearch
+* Enable the couchdb-river plugin in ElasticSearch
 
     `cd /path/to/elasticsearch/`
 
