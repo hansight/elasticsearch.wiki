@@ -55,16 +55,16 @@ Having gone through the basic setup, let us look at how this works and how we ca
 CouchDB supports a feature through which all changes to a database can be notified to external interested systems. 
 This is possible by making an HTTP connection to `http://couchdb-host:5984/my_couch_db/_changes`.
 
-Features supported by _changes are:
+Features supported by `_changes` are:
 
-* Obtain a list (in JSON) of all changes in the database since it's creation
+* Obtain a list (JSON format) of all changes in the database since it's creation
 * Sequence id for changes. This also allows a client to request for changes from a particular sequence id
 * Continuous mode - a client can be connected to the HTTP interface indefinitely waiting for changes.
 
 ### Filters
 
-By default, the _changes interface sends all the changes that are happening to a database. It is also 
-possible to filter out the changes that the client is interested in. For this a filter has to be created in
+By default, the `_changes` interface notifies about all changes to the database. However, it is
+possible to filter out the changes that are send out to clients. For this a `filter` has to be created in
 couchdb.
 
 More documentation on this is available at:
