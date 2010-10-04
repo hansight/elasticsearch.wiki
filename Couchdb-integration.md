@@ -94,20 +94,31 @@ In the quick how-to, we saw the creation of a simple river. For setting up a riv
 
 * An ElasticSearch instance
 * An index and a type for indexing the couchdb documents ( eg: my_es_idx and my_es_type )
+    * This is what you will be querying against.
+* An internal Elasticsearch index name (eg: my_es_int_idx)
+    * This is just for internal Elasticsearch mapping and is not to be used for querying or searching.
 
 You can configure the CouchDB river as follows
 
-    curl -XPUT 'localhost:9200/_river/my_db/_meta' -d '{
-        "type" : "couchdb",
-        "couchdb" : {
-            "host" : "localhost",
+    curl -XPUT 'elasticsearch-host:9200/_river/my_es_int_idx/_meta' -d '{
+        "type" : "couchdb",                                                       # The plugin type
+        "couchdb" : {                                                                 # Couchdb specific configuration
+            "host" : "couchdb-host", 
             "port" : 5984,
-            "db" : "my_db",
-            "filter" : null
+            "user" : "admin",                                                       # ES version 0.12 and above
+            "password" : "admin",                                              # ES version 0.12 and above
+            "db" : "my_couch_db", 
+            "filter" : "my_design/my_filter",                               # Ignore the '_design' part
+            "filter_params" :  {                                                     # key value pairs (in ES version 0.12 and above)
+                   "param1" : "value1",
+                   "param2" : "value2"
+            }
         },
+    
+       # Elasticsearch index options
         "index" : {
-            "index" : "my_db",
-            "type" : "my_db",
+            "index" : "my_es_idx",
+            "type" : "my_es_type",
             "bulk_size" : "100",
             "bulk_timeout" : "10ms"
         }
