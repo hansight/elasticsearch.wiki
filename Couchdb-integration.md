@@ -136,6 +136,7 @@ to specify mappings on an index before indexing the data from couchdb
 * First create the index `curl -XPUT http://elasticsearch-host:9200/my_es_idx`
 * Create the type and upload the mapping
 
+
     curl -XPUT 'elasticsearch-host:9200/my_es_idx/my_es_type/_mapping' -d '{
         "type" : "couchdb",
     }'
