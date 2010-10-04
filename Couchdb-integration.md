@@ -18,7 +18,7 @@ ElasticSearch can be made to index data in CouchDB just be adding a configuratio
 ## CouchDB
 ### Features
 ### Filters
-### _changes interfaces
+### _changes interface
 ## CouchDB River
 ### Configuration
 ### Data Mapping
