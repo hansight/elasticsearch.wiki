@@ -38,7 +38,7 @@ ElasticSearch supports different plug-ins for a River (CouchDB, RabbitMQ etc.). 
 **Note** : The 'elasticsearch' river index that you are creating (named **my_es_idx**) can be named anything. 
 It is only for internal use by ElasticSearch.
 
-That sort of finishes it up. At this point, what we have is:
+That's it. We are ready to go. At this point, what we have is:
 
 * An ElasticSearch configuration that indexes all data from the CouchDB database - **my_couch_db**
 * ElasticSearch makes use of dynamic mapping for the documents it receives from CouchDB
