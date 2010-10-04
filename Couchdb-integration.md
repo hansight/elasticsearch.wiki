@@ -52,7 +52,7 @@ If the node fails, this functionality is taken up by another node.
 Having gone through the basic setup, let us look at how this works and how we can customize this further.
 ## CouchDB
 ### Change Notifications
-CouchDB supports a feature wherein all changes to a database can be notified to external interested systems. 
+CouchDB supports a feature through which all changes to a database can be notified to external interested systems. 
 This is possible by making an HTTP connection to `http://couchdb-host:5984/my_couch_db/_changes`.
 
 Features supported by _changes are:
