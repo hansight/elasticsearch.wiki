@@ -142,8 +142,8 @@ to specify mappings on an index before indexing the data from couchdb
 * Configure the river plug-in
 
 # Known Issues
-## Design documents created with [[couchapp|http://github.com/jchris/couchapp]], indexing of this may fail
-with ElasticSearch. This can be avoided with a suitable filter, since it is pointless to index design documents
+## Design documents created with [[couchapp|http://github.com/jchris/couchapp]],
+Indexing of this may fail with ElasticSearch. This can be avoided with a suitable filter, since it is pointless to index design documents
 ## Auth support for _changes
 There seems to be some issue with CouchDB in accessing _changes using a username / password. This
 is being investigated.
