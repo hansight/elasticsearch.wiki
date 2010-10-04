@@ -101,21 +101,20 @@ In the quick how-to, we saw the creation of a simple river. For setting up a riv
 You can configure the CouchDB river as follows
 
     curl -XPUT 'elasticsearch-host:9200/_river/my_es_int_idx/_meta' -d '{
-        "type" : "couchdb",                                                       # The plugin type
-        "couchdb" : {                                                                 # Couchdb specific configuration
+        "type" : "couchdb",
+
+        "couchdb" : {
             "host" : "couchdb-host", 
             "port" : 5984,
-            "user" : "admin",                                                       # ES version 0.12 and above
-            "password" : "admin",                                              # ES version 0.12 and above
+            "user" : "admin",
+            "password" : "admin",
             "db" : "my_couch_db", 
-            "filter" : "my_design/my_filter",                               # Ignore the '_design' part
-            "filter_params" :  {                                                     # key value pairs (in ES version 0.12 and above)
+            "filter" : "my_design/my_filter",
+            "filter_params" :  {
                    "param1" : "value1",
                    "param2" : "value2"
             }
         },
-    
-       # Elasticsearch index options
         "index" : {
             "index" : "my_es_idx",
             "type" : "my_es_type",
