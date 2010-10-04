@@ -59,11 +59,14 @@ If the node fails, this functionality is taken up by another node.
 ## Index update status
 
 # Frequently Asked Questions
-* What happens when CouchDB restarts ?
-* What happens when the entire ElasticSearch cluster is restarted ?
-* What happens when the ElasticSearch node having the indexer is restarted ?
-* What happens when the update of a document fails ?
-* How can I provide auth parameters to CouchDB _changes ?
+* **What happens when CouchDB restarts ?**
+* **What happens when the entire ElasticSearch cluster is restarted ?**
+* **What happens when the ElasticSearch node having the indexer is restarted ?**
+* **What happens when the update of a document fails ?**
+* **How can I provide auth parameters to CouchDB _changes ?**
+
 This feature will be added in ElasticSearch 0.12. Or else, you can try the latest development version
-* How can I provide additional arguments to the CouchDB filter ?
+
+* **How can I provide additional arguments to the CouchDB filter ?**
+
 This feature will be added in ElasticSearch 0.12. Or else, you can try the latest development version
