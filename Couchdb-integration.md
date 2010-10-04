@@ -11,6 +11,8 @@ ElasticSearch can be made to index data in CouchDB just be adding a configuratio
 # Quick Steps
 * [[Setup ElasticSearch|Setting up ElasticSearch]]
 * [[Setup CouchDB|http://wiki.apache.org/couchdb/Installation]]
+* Create a CouchDB database for indexing (or use an existing one)
+* Configure ElasticSearch to start indexing
 
 # Detailed Setup
 ## CouchDB
@@ -20,3 +22,5 @@ ElasticSearch can be made to index data in CouchDB just be adding a configuratio
 ## CouchDB River
 ### Configuration
 ### Data Mapping
+
+# Frequently Asked Questions
