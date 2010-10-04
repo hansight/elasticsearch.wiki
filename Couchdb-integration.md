@@ -17,6 +17,11 @@ ElasticSearch can be made to index data in CouchDB just be adding a configuratio
 
     `curl -XPUT 'http://couchdb-host:5984/my_couch_db'`
 
+* Enable the couchd-river plugin in ElasticSearch
+
+    `cd /path/to/elasticsearch/`
+    `./bin/plugin -install river-couchdb
+
 * Configure ElasticSearch to start indexing
 
 ```bash
@@ -61,7 +66,9 @@ If the node fails, this functionality is taken up by another node.
 # Frequently Asked Questions
 * **What happens when CouchDB restarts ?**
 * **What happens when the entire ElasticSearch cluster is restarted ?**
-* **What happens when the ElasticSearch node having the indexer is restarted ?**
+    * One of the ElasticSearch nodes will pick up the job of indexing the data.
+* **What happens when the ElasticSearch node having the indexer crashes ?**
+    * Some other ElasticSearch node in the cluster will pick up the job of indexing
 * **What happens when the update of a document fails ?**
 * **How can I provide auth parameters to CouchDB _changes ?**
     * This feature will be added in ElasticSearch 0.12. Alternately, you can try the latest development version
