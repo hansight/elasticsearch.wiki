@@ -2,7 +2,7 @@
 
 This tutorial explains the process of setting up ElasticSearch to automatically index data 
 in CouchDB and make it search-able. ElasticSearch 0.11 introduced a feature named [[The River|http://www.elasticsearch.com/blog/2010/09/28/the_river.html]], which
-allows it to connect to external systems and keep listening for changes in documents or messages.
+allows it to connect to external systems and listen for documents updates.
 On being notified about these changes, Elasticsearch indexes the data and makes it ready for search.
 
 Using the Rivers feature, it becomes easy to integrate various systems (content stores) with ElasticSearch.
