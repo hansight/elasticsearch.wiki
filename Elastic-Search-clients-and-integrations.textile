@@ -12,6 +12,7 @@ h3. Integrated With
 The following is a list of projects which had been reported to be integrated with Elastic Search:
 
 * "Terrastore Search integration":http://code.google.com/p/terrastore/wiki/Search_Integration
+* "[[CouchDB Integration]]
 * _...coming soon..._ :-)
 
 Read blog post "NoSQL, Yes Search":http://www.elasticsearch.com/blog/2010/02/25/nosql_yessearch.html about why integration of Elastic Search makes sense.
