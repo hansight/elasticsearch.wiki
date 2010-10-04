@@ -20,16 +20,27 @@ ElasticSearch can be made to index data in CouchDB just be adding a configuratio
 * Configure ElasticSearch to start indexing
 
 ```
-     curl -XPUT 'http://elasticsearc-host:9200/_river/my_es_idx/_meta' -d '{
+     curl -XPUT 'http://elasticsearch-host:9200/_river/**my_es_idx**/_meta' -d '{
         "type" : "couchdb",
         "couchdb" : {
             "host" : "couchdb-host",
             "port" : 5984,
-            "db" : "my_couch_db",
+            "db" : "**my_couch_db**",
             "filter" : null
         }
-    }'```
-  
+    }'
+
+**Note** : The 'elasticsearch' river index that you are creating (named **my_es_idx**) can be named anything. 
+It is only for internal use by ElasticSearch.
+
+That sort of finishes it up. What you have now is:
+* An ElasticSearch configuration that indexes all data from the CouchDB database - **my_couch_db**
+* ElasticSearch makes use of dynamic mapping for the documents it receives from CouchDB
+* Any changes to CouchDB documents are automatically updated in ElasticSearch
+* The (continuous) indexing will keep happening on any one node of the ElasticSearch cluster. 
+If the node fails, this functionality is taken up by another node.
+* You can query ElasticSearch for the couchdb data at
+```http://elasticsearch-host:9200/my_couch_db/my_couch_db```
 
 # Detailed Setup
 ## CouchDB
