@@ -123,7 +123,25 @@ You can configure the CouchDB river as follows
         }
     }'
 
+**Notes:**
+
+* The username, password feature is available only in ElasticSearch 0.12 and above
+* The filter_params feature is available only in ElasticSearch 0.12 and above
+* The data must be searched against `http://elasticsearch-host:9200/my_es_idx/my_es_type` and not against `http://elasticsearch-host:9200/_river/my_es_int_type`
+
 ### Data Mapping
+By default ElasticSearch uses dynamic mapping on the data that is being indexed from CouchDB. However, it is possible
+to specify mappings on an index before indexing the data from couchdb
+
+* First create the index `curl -XPUT http://elasticsearch-host:9200/my_es_idx`
+* Create the type and upload the mapping
+
+    curl -XPUT http://elasticsearch-host:9200/my_es_idx/my_es_type/_mapping -d '{
+          ...
+          ...
+    }'
+
+* Configure the river plug-in
 
 # Known Issues
 ## With design documents
