@@ -1,7 +1,5 @@
 # CouchDB Integration
 
-## Beware!! Work in Progress....
-
 This tutorial explains the process of setting up ElasticSearch to automatically index data 
 in CouchDB and make it search-able. ElasticSearch 0.11 added a feature called Rivers, which
 allow it to connect to external systems and keep listening for changes in documents or messages.
