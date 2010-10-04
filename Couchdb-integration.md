@@ -14,9 +14,11 @@ ElasticSearch can be made to index data in CouchDB just be adding a configuratio
 * [[Setup ElasticSearch|Setting up ElasticSearch]]
 * [[Setup CouchDB|http://wiki.apache.org/couchdb/Installation]]
 * Create a CouchDB database (named mydb) for indexing (or use an existing one)
+
 ```bash
-...curl -XPUT 'http://couchdb-host:5984/mydb'
-...```
+   curl -XPUT 'http://couchdb-host:5984/mydb'
+   ```
+
 * Configure ElasticSearch to start indexing
 
 # Detailed Setup
