@@ -52,4 +52,14 @@ If the node fails, this functionality is taken up by another node.
 ### Configuration
 ### Data Mapping
 
+# Known Issues
+## With design documents
+## With couchapp
+## Auth support for _changes
+## Index update status
+
 # Frequently Asked Questions
+* What happens when CouchDB restarts ?
+* What happens when the entire ElasticSearch cluster is restarted ?
+* What happens when the ElasticSearch node having the indexer is restarted ?
+* What happens when the update of a document fails ?
