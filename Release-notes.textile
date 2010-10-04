@@ -2,7 +2,7 @@ h1. Release notes: @elasticsearch-0.12.0-SNAPSHOT@
 
 p. *PLEASE NOTE - These release notes still need to be reviewed.* 
 
-p. Changes made to @HEAD@ since the release of the version 0.11.0, updated on *2010-10-01*
+p. Changes made to @HEAD@ since the release of the version 0.11.0, updated on *2010-10-04*
 
 <a href="#older">Release notes for older versions</a>
 
@@ -12,14 +12,18 @@ h2. Breaking changes:
 
 h2. New features:
 
-* Mapper: Dynamic Template Support. ("#397":http://github.com/elasticsearch/elasticsearch/issues/issue/397)
+* Mapper: Dynamic Template Support. ("#397":http://github.com/elasticsearch/elasticsearch/issues/issue/397) (improvement in "commit":http://github.com/elasticsearch/elasticsearch/commit/c737b36df72dbb8a39a526805f98784434b38968)
 * Groovy Plugin: Allow to run groovy code as scripts (@custom_score@, @script_fields@, and in different facets implementations). ("#398":http://github.com/elasticsearch/elasticsearch/issues/issue/398)
+* JavaScript Plugin: Allow to use javascript for scripts. ("#401":http://github.com/elasticsearch/elasticsearch/issues/issue/401)
+* Scripts: Allow to access @_fields@ providing access to stored fields. ("#402":http://github.com/elasticsearch/elasticsearch/issues/issue/402)
+* Wikipedia River: A river to index wikipedia. ("#403":http://github.com/elasticsearch/elasticsearch/issues/issue/403)
 
 h2. Enhancements:
 
 * CouchDB River
 ** Support couchdb filter query parameters. ("#389":http://github.com/elasticsearch/elasticsearch/issues/issue/389) (fix in "#394":http://github.com/elasticsearch/elasticsearch/issues/issue/394)
 ** Support http auth. ("#390":http://github.com/elasticsearch/elasticsearch/issues/issue/390)
+* Gateway: Add @gateway.expected_nodes@ for state recovery. ("#404":http://github.com/elasticsearch/elasticsearch/issues/issue/404)
 
 h2. Bug fixes:
 
