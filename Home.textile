@@ -8,6 +8,7 @@ h1. Welcome to the elasticsearch wiki!
 ** [[Setting up ElasticSearch]]
 ** [[Running ElasticSearch as a non-root user]]
 ** [[Getting started with the source code]]
+** [[CouchDB Integration]]
 
 * [[Powered by]]
 
