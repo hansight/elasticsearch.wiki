@@ -1,4 +1,6 @@
-# Beware!! Work in Progress....
+# CouchDB Integration
+
+## Beware!! Work in Progress....
 
 This tutorial explains the process of setting up ElasticSearch to automatically index data 
 in CouchDB and make it search-able. ElasticSearch 0.11 added a feature called Rivers, which
