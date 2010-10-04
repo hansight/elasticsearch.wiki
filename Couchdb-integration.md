@@ -1,8 +1,7 @@
 This tutorial explains the process of setting up ElasticSearch to automatically index data in CouchDB and make it search-able.
 
-== Quick Steps ==
-
+# Quick Steps
 * [[Setting up ElasticSearch|Setup ElasticSearch]]
-* [[http://wiki.apache.org/couchdb/Installation|Setup CouchDB]]
+* [[Setup CouchDB|http://wiki.apache.org/couchdb/Installation]]
 
-== Mundane Details ==
+# Mundane Details
