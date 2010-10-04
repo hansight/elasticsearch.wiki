@@ -88,12 +88,11 @@ For setting up a river, we will need the following
 
 * A couchdb database - (eg: **my_couch_db**)
 * A couchdb database filter (optional) - (eg: **_design/my_design/my_filter** - where my_design is a design document)
-* HTTP auth parameters for accessing CouchDB (supported in ElasticSearch >= 0.12)
-* Optional filter parameters (supported in ElasticSearch >= 0.12)
-
+* HTTP auth parameters (optional) for accessing CouchDB (supported in ElasticSearch >= 0.12)
+* Filter parameters (optional) (supported in ElasticSearch >= 0.12)
 * An ElasticSearch instance
 * An index and a type for indexing the couchdb documents ( eg: **my_es_idx** and **my_es_type** )
-    * This is what you will be querying against.
+    * This is what users will be querying against.
 * An internal Elasticsearch index name (eg: **my_es_int_idx**)
     * This is just for internal Elasticsearch mapping and is not to be used for querying or searching.
 
