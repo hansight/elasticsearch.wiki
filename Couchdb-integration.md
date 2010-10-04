@@ -82,10 +82,12 @@ to keep itself synchronized with the couchdb database.
 
 Detailed documentation is available at : [[http://www.elasticsearch.com/docs/elasticsearch/river/couchdb/]]
 
-In the quick how-to, we saw the creation of a simple river. For setting up a river, we will need the following
+In the quick how-to, we created a simple river. Let us see what those config parameters mean.
 
-* A couchdb database - (eg: my_couch_db)
-* A couchdb database filter (optional) - (eg: _design/my_design/my_filter - where my_design is a design document)
+For setting up a river, we will need the following
+
+* A couchdb database - (eg: **my_couch_db**)
+* A couchdb database filter (optional) - (eg: **_design/my_design/my_filter** - where my_design is a design document)
 * HTTP auth parameters for accessing CouchDB (supported in ElasticSearch >= 0.12)
 * Optional filter parameters (supported in ElasticSearch >= 0.12)
 
