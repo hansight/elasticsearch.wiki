@@ -92,9 +92,9 @@ For setting up a river, we will need the following
 * Optional filter parameters (supported in ElasticSearch >= 0.12)
 
 * An ElasticSearch instance
-* An index and a type for indexing the couchdb documents ( eg: my_es_idx and my_es_type )
+* An index and a type for indexing the couchdb documents ( eg: **my_es_idx** and **my_es_type** )
     * This is what you will be querying against.
-* An internal Elasticsearch index name (eg: my_es_int_idx)
+* An internal Elasticsearch index name (eg: **my_es_int_idx**)
     * This is just for internal Elasticsearch mapping and is not to be used for querying or searching.
 
 You can configure the CouchDB river as follows
