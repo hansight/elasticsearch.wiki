@@ -34,6 +34,7 @@ ElasticSearch can be made to index data in CouchDB just be adding a configuratio
 It is only for internal use by ElasticSearch.
 
 That sort of finishes it up. What you have now is:
+
 * An ElasticSearch configuration that indexes all data from the CouchDB database - **my_couch_db**
 * ElasticSearch makes use of dynamic mapping for the documents it receives from CouchDB
 * Any changes to CouchDB documents are automatically updated in ElasticSearch
