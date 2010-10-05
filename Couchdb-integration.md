@@ -143,7 +143,7 @@ to specify mappings on an index before indexing the data from couchdb
 
 # Known Issues
 ## Design documents created with [[couchapp|http://github.com/jchris/couchapp]],
-Indexing of this may fail with ElasticSearch. This can be avoided with a suitable filter, since it is pointless to index design documents
+Indexing of this may fail with ElasticSearch. This can be avoided with a suitable filter, since it is pointless to index design documents. There is a fix added for this #406. This will be fixed in ElasticSearch 0.12
 ## Auth support for _changes
 There seems to be some issue with CouchDB in accessing _changes using a username / password. This
 is being investigated.
@@ -156,8 +156,8 @@ is being investigated.
 * **What happens when the ElasticSearch node having the indexer crashes ?**
     * Some other ElasticSearch node in the cluster will pick up the job of indexing
 * **What happens when the update of a document fails ?**
+    * As of now, nothing. There are plans for sending out notifications etc. This is being discussed in the ElasticSearch mailing list. Join in and give your feedback.
 * **How can I provide auth parameters to CouchDB _changes ?**
     * This feature will be added in ElasticSearch 0.12. Alternately, you can try the latest development version
-
 * **How can I provide additional arguments to the CouchDB filter ?**
     * This feature will be added in ElasticSearch 0.12. Alternately, you can try the latest development version
