@@ -103,8 +103,6 @@ cluster:
 network:
    host:   _eth0_
 
-gateway:
-   type:   fs
 ```
 
 
