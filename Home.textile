@@ -6,6 +6,7 @@ h1. Welcome to the elasticsearch wiki!
 
 * Tutorials
 ** [[Setting up ElasticSearch]]
+** [[Setting up Elasticsearch on Debian]]
 ** [[Running ElasticSearch as a non-root user]]
 ** [[Getting started with the source code]]
 ** [[CouchDB Integration]]
