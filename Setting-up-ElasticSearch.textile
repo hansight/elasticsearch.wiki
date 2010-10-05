@@ -7,9 +7,9 @@ Check "http://www.elasticsearch.com/download/":http://www.elasticsearch.com/down
 Install it as follows:
 
 <pre>
-wget http://cloud.github.com/downloads/elasticsearch/elasticsearch/elasticsearch-0.10.0.zip
-unzip elasticsearch-0.10.0.zip
-mv elasticsearch-0.10.0 elasticsearch    # rename dir to ./elasticsearch
+wget http://cloud.github.com/downloads/elasticsearch/elasticsearch/elasticsearch-0.11.0.zip
+unzip elasticsearch-0.11.0.zip
+mv elasticsearch-0.11.0 elasticsearch    # rename dir to ./elasticsearch
 rm elasticsearch*.zip                   # tidy up
 </pre>
 
@@ -65,19 +65,6 @@ network:
 </pre>
 
 See "Node network settings":http://www.elasticsearch.com/docs/elasticsearch/modules/node/network/ for more.
-
-h3. Configure your gateway
-
-ElasticSearch needs to know where to store your data permanently - your <code>gateway</code>. Typically this would be a shared filesystem (eg using NFS) which can be accessed by all of your nodes. Your gateway could also be in "hadoop":http://www.elasticsearch.com/docs/elasticsearch/modules/gateway/hadoop or in the "cloud":http://www.elasticsearch.com/docs/elasticsearch/cloud/ (such as in Amazon's S3). 
-
-<pre>
-gateway:                
-    type:               fs
-    fs: 
-        location:       /opt/es_data/  # shared dir, eg NFS 
-</pre>
-
-See "Gateway Module":http://www.elasticsearch.com/docs/elasticsearch/modules/gateway/ for more.
 
 h2. Configuring service wrapper
 
