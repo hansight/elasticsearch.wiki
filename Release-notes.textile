@@ -2,7 +2,7 @@ h1. Release notes: @elasticsearch-0.12.0-SNAPSHOT@
 
 p. *PLEASE NOTE - These release notes still need to be reviewed.* 
 
-p. Changes made to @HEAD@ since the release of the version 0.11.0, updated on *2010-10-04*
+p. Changes made to @HEAD@ since the release of the version 0.11.0, updated on *2010-10-05*
 
 <a href="#older">Release notes for older versions</a>
 
@@ -23,11 +23,13 @@ h2. Enhancements:
 * CouchDB River
 ** Support couchdb filter query parameters. ("#389":http://github.com/elasticsearch/elasticsearch/issues/issue/389) (fix in "#394":http://github.com/elasticsearch/elasticsearch/issues/issue/394)
 ** Support http auth. ("#390":http://github.com/elasticsearch/elasticsearch/issues/issue/390)
+** Ignore @_design/@ documents. ("commit":http://github.com/elasticsearch/elasticsearch/commit/a0d48487c1f2e45df696bc0d7b0005de6322cf83)
 * Gateway: Add @gateway.expected_nodes@ for state recovery. ("#404":http://github.com/elasticsearch/elasticsearch/issues/issue/404)
 
 h2. Bug fixes:
 
 * @/_cluster/nodes/stats@ is broken. ("#391":http://github.com/elasticsearch/elasticsearch/issues/issue/391#issue/391)
+* Local Gateway: Possible failure to allocate shards to nodes when more than one index exists in the cluster (on full cluster restart). ("#409":http://github.com/elasticsearch/elasticsearch/issues/issue/409)
 
 h2. Internal:
 
