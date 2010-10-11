@@ -2,7 +2,7 @@ h1. Release notes: @elasticsearch-0.12.0-SNAPSHOT@
 
 p. *PLEASE NOTE - These release notes still need to be reviewed.* 
 
-p. Changes made to @HEAD@ since the release of the version 0.11.0, updated on *2010-10-09*
+p. Changes made to @HEAD@ since the release of the version 0.11.0, updated on *2010-10-10*
 
 <a href="#older">Release notes for older versions</a>
 
@@ -10,6 +10,7 @@ h2. Breaking changes:
 
 * thrift definition @params@ is conflict with c#'s keyword, rename to @parameters@. ("#392":http://github.com/elasticsearch/elasticsearch/issues/issue/392)
 * Geo Overhaul (work with multiple locations). ("#414":http://github.com/elasticsearch/elasticsearch/issues/issue/414)
+* Bulk API: Rename @index@ to @_index@, @type@ to @_type@ and @id@ to @_id@. ("#421":http://github.com/elasticsearch/elasticsearch/issues/issue/421)
 
 h2. New features:
 
