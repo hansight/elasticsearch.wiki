@@ -2,7 +2,7 @@ h1. Release notes: @elasticsearch-0.12.0-SNAPSHOT@
 
 p. *PLEASE NOTE - These release notes still need to be reviewed.* 
 
-p. Changes made to @HEAD@ since the release of the version 0.11.0, updated on *2010-10-10*
+p. Changes made to @HEAD@ since the release of the version 0.11.0, updated on *2010-10-11*
 
 <a href="#older">Release notes for older versions</a>
 
@@ -23,6 +23,7 @@ h2. New features:
 ** Use a script that provides the facets to index. ("#410":http://github.com/elasticsearch/elasticsearch/issues/issue/410)
 ** Allow to execute term facet on more than one field. ("commit":http://github.com/elasticsearch/elasticsearch/commit/22ed71e2e63ac69a32c755929298ca10ce131dc2)
 * Python Plugin: Allow to use python for scripts. ("#418":http://github.com/elasticsearch/elasticsearch/issues/issue/418)
+* Use Base64 encoding for UUID generation (auto generated doc ids, and node ids). ("#422":http://github.com/elasticsearch/elasticsearch/issues/issue/422)
 
 h2. Enhancements:
 
