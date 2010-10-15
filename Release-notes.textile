@@ -2,7 +2,7 @@ h1. Release notes: @elasticsearch-0.12.0-SNAPSHOT@
 
 p. *PLEASE NOTE - These release notes still need to be reviewed.* 
 
-p. Changes made to @HEAD@ since the release of the version 0.11.0, updated on *2010-10-11*
+p. Changes made to @HEAD@ since the release of the version 0.11.0, updated on *2010-10-14*
 
 <a href="#older">Release notes for older versions</a>
 
@@ -14,7 +14,7 @@ h2. Breaking changes:
 
 h2. New features:
 
-* Mapper: Dynamic Template Support. ("#397":http://github.com/elasticsearch/elasticsearch/issues/issue/397) (improvement in "commit":http://github.com/elasticsearch/elasticsearch/commit/c737b36df72dbb8a39a526805f98784434b38968)
+* Mapper: Dynamic Template Support. ("#397":http://github.com/elasticsearch/elasticsearch/issues/issue/397)
 * Groovy Plugin: Allow to run groovy code as scripts (@custom_score@, @script_fields@, and in different facets implementations). ("#398":http://github.com/elasticsearch/elasticsearch/issues/issue/398)
 * JavaScript Plugin: Allow to use javascript for scripts. ("#401":http://github.com/elasticsearch/elasticsearch/issues/issue/401)
 * Scripts: Allow to access @_fields@ providing access to stored fields. ("#402":http://github.com/elasticsearch/elasticsearch/issues/issue/402)
@@ -31,9 +31,14 @@ h2. Enhancements:
 ** Support couchdb filter query parameters. ("#389":http://github.com/elasticsearch/elasticsearch/issues/issue/389) (fix in "#394":http://github.com/elasticsearch/elasticsearch/issues/issue/394)
 ** Support http auth. ("#390":http://github.com/elasticsearch/elasticsearch/issues/issue/390)
 ** Ignore @_design/@ documents. ("commit":http://github.com/elasticsearch/elasticsearch/commit/a0d48487c1f2e45df696bc0d7b0005de6322cf83)
+** Allow to define a javascript that can munge the changes stream. ("#431":http://github.com/elasticsearch/elasticsearch/issues/issue/431)
 * Gateway: Add @gateway.expected_nodes@ for state recovery. ("#404":http://github.com/elasticsearch/elasticsearch/issues/issue/404)
-* Query DSL: @query_string@ / @field@ to use the optimized @match_all@ query when using * (or :). ("#413":http://github.com/elasticsearch/elasticsearch/issues/issue/413)
+* Query DSL:
+** @query_string@ / @field@ to use the optimized @match_all@ query when using * (or :). ("#413":http://github.com/elasticsearch/elasticsearch/issues/issue/413)
+** Fine grained filter caching control with sensible defaults. ("#424":http://github.com/elasticsearch/elasticsearch/issues/issue/424)
 * Twitter River: Support filter stream. ("#416":http://github.com/elasticsearch/elasticsearch/issues/issue/416)
+* Plugins: Allow to place "extracted" plugins under the plugins directory. ("#428":http://github.com/elasticsearch/elasticsearch/issues/issue/428)
+* Scripting: Allow to define scripts within @config/scripts@, automatically compiled and can be referenced by name. ("#429":http://github.com/elasticsearch/elasticsearch/issues/issue/429)
 
 h2. Bug fixes:
 
