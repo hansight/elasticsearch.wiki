@@ -2,7 +2,7 @@ h1. Release notes: @elasticsearch-0.12.0-SNAPSHOT@
 
 p. *PLEASE NOTE - These release notes still need to be reviewed.* 
 
-p. Changes made to @HEAD@ since the release of the version 0.11.0, updated on *2010-10-14*
+p. Changes made to @HEAD@ since the release of the version 0.11.0, updated on *2010-10-16*
 
 <a href="#older">Release notes for older versions</a>
 
@@ -24,6 +24,7 @@ h2. New features:
 ** Allow to execute term facet on more than one field. ("commit":http://github.com/elasticsearch/elasticsearch/commit/22ed71e2e63ac69a32c755929298ca10ce131dc2)
 * Python Plugin: Allow to use python for scripts. ("#418":http://github.com/elasticsearch/elasticsearch/issues/issue/418)
 * Use Base64 encoding for UUID generation (auto generated doc ids, and node ids). ("#422":http://github.com/elasticsearch/elasticsearch/issues/issue/422)
+* Query DSL: Numeric Range Filter - A filter that uses the field data cache to perform numeric tests. ("#435":http://github.com/elasticsearch/elasticsearch/issues/issue/435)
 
 h2. Enhancements:
 
@@ -39,6 +40,7 @@ h2. Enhancements:
 * Twitter River: Support filter stream. ("#416":http://github.com/elasticsearch/elasticsearch/issues/issue/416)
 * Plugins: Allow to place "extracted" plugins under the plugins directory. ("#428":http://github.com/elasticsearch/elasticsearch/issues/issue/428)
 * Scripting: Allow to define scripts within @config/scripts@, automatically compiled and can be referenced by name. ("#429":http://github.com/elasticsearch/elasticsearch/issues/issue/429)
+* Local Gateway: Don't block meta operations (delete index) on an index that is not recovered due to not all shards being available. ("#433":http://github.com/elasticsearch/elasticsearch/issues/issue/433)
 
 h2. Bug fixes:
 
@@ -51,6 +53,7 @@ h2. Internal:
 * upgrade to groovy 1.7.5
 * upgrade to aws sdk 1.0.11
 * upgrade to Jackson 1.6.1
+* Add the ability to run check index @index.shard.check_index@ before starting a shard, used for internal testing (as it has a large overhead). ("commit":http://github.com/elasticsearch/elasticsearch/commit/bbb05a57e0127afefad0914deb8831bd6819bad1)
 
 <h2 id="older">Release notes for other versions:</h2>
 * [[0.11.0|Release notes-0.11.0]]
