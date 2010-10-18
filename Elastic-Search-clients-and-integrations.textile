@@ -4,7 +4,7 @@ h3. Elastic Search Clients
 * Perl: "ElasticSearch.pm":http://github.com/clintongormley/ElasticSearch.pm
 * Erlang: "erlastic_search":http://github.com/kungfooguru/erlastic_search
 * Ruby: "rubberband":http://github.com/grantr/rubberband, "ruby_elasticsearch":http://github.com/adrpac/elasticsearch
-* Python: "pyelasticsearch":http://github.com/rhec/pyelasticsearch
+* Python: "pyelasticsearch":http://github.com/rhec/pyelasticsearch , "pyes":http://github.com/aparo/pyes
 * PHP: Example how to use Elastic Search in PHP can be found "here":http://hublog.hubmed.org/archives/001907.html
 
 h3. Integrated With
