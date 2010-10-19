@@ -2,7 +2,7 @@ h1. Release notes: @elasticsearch-0.12.0-SNAPSHOT@
 
 p. *PLEASE NOTE - These release notes still need to be reviewed.* 
 
-p. Changes made to @HEAD@ since the release of the version 0.11.0, updated on *2010-10-16*
+p. Changes made to @HEAD@ since the release of the version 0.11.0, updated on *2010-10-1**
 
 <a href="#older">Release notes for older versions</a>
 
@@ -11,6 +11,7 @@ h2. Breaking changes:
 * thrift definition @params@ is conflict with c#'s keyword, rename to @parameters@. ("#392":http://github.com/elasticsearch/elasticsearch/issues/issue/392)
 * Geo Overhaul (work with multiple locations). ("#414":http://github.com/elasticsearch/elasticsearch/issues/issue/414)
 * Bulk API: Rename @index@ to @_index@, @type@ to @_type@ and @id@ to @_id@. ("#421":http://github.com/elasticsearch/elasticsearch/issues/issue/421)
+* Mapper: Allow to configure @date_formats@ only on the root object mapper. ("#437":http://github.com/elasticsearch/elasticsearch/issues/issue/437)
 
 h2. New features:
 
@@ -37,10 +38,15 @@ h2. Enhancements:
 * Query DSL:
 ** @query_string@ / @field@ to use the optimized @match_all@ query when using * (or :). ("#413":http://github.com/elasticsearch/elasticsearch/issues/issue/413)
 ** Fine grained filter caching control with sensible defaults. ("#424":http://github.com/elasticsearch/elasticsearch/issues/issue/424)
+** Statistical Facet: Allow to compute statistical facets on more than one field. ("#436":http://github.com/elasticsearch/elasticsearch/issues/issue/436)
 * Twitter River: Support filter stream. ("#416":http://github.com/elasticsearch/elasticsearch/issues/issue/416)
-* Plugins: Allow to place "extracted" plugins under the plugins directory. ("#428":http://github.com/elasticsearch/elasticsearch/issues/issue/428)
+* Plugins:
+** Allow to place "extracted" plugins under the plugins directory. ("#428":http://github.com/elasticsearch/elasticsearch/issues/issue/428)
+** plugins should now be in extracted format under @ES_HOME/plugins@. ("#438":http://github.com/elasticsearch/elasticsearch/issues/issue/438)
 * Scripting: Allow to define scripts within @config/scripts@, automatically compiled and can be referenced by name. ("#429":http://github.com/elasticsearch/elasticsearch/issues/issue/429)
 * Local Gateway: Don't block meta operations (delete index) on an index that is not recovered due to not all shards being available. ("#433":http://github.com/elasticsearch/elasticsearch/issues/issue/433)
+* Cluster Admin API: add @cluster_name@ to cluster health response. ("commit":http://github.com/elasticsearch/elasticsearch/commit/648da2e6ff7f955ee777f499986335953792a2d8)
+* Improve automatic publish network address logic. ("#439":http://github.com/elasticsearch/elasticsearch/issues/issue/439)
 
 h2. Bug fixes:
 
