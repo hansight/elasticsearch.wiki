@@ -2,15 +2,15 @@ These instructions work on linux, but can be easily adapated for other operating
 
 h2. Install the latest version of ElasticSearch
 
-Check "http://www.elasticsearch.com/download/":http://www.elasticsearch.com/download/ for the latest version of ElasticSearch. (Currently version 0.10.0)
+Check "http://www.elasticsearch.com/download/":http://www.elasticsearch.com/download/ for the latest version of ElasticSearch. (Currently version 0.12.0)
 
 Install it as follows:
 
 <pre>
-wget http://cloud.github.com/downloads/elasticsearch/elasticsearch/elasticsearch-0.11.0.zip
-unzip elasticsearch-0.11.0.zip
-mv elasticsearch-0.11.0 elasticsearch    # rename dir to ./elasticsearch
-rm elasticsearch*.zip                   # tidy up
+wget http://cloud.github.com/downloads/elasticsearch/elasticsearch/elasticsearch-0.12.0.zip
+unzip elasticsearch-0.12.0.zip
+mv elasticsearch-0.12.0 elasticsearch    # rename dir to ./elasticsearch
+rm elasticsearch*.zip                    # tidy up
 </pre>
 
 h2. Optionally install the service wrapper
