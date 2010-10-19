@@ -1,8 +1,8 @@
 h1. Release notes: @elasticsearch-0.12.0@
 
-p. *PLEASE NOTE - These release notes still need to be reviewed.* 
-
 p. Changes made to @HEAD@ since the release of the version 0.11.0
+
+[[Back to Release notes index|Release notes]]
 
 h2. Breaking changes:
 
