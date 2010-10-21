@@ -2,7 +2,7 @@ h1. Release notes: @elasticsearch-0.13.0-SNAPSHOT@
 
 p. *PLEASE NOTE - These release notes still need to be reviewed.* 
 
-p. Changes made to @HEAD@ since the release of the version 0.12.0, updated on *2010-10-18*
+p. Changes made to @HEAD@ since the release of the version 0.12.0, updated on *2010-10-21*
 
 <a href="#older">Release notes for older versions</a>
 
@@ -11,6 +11,7 @@ h2. Breaking changes:
 h2. New features:
 
 h2. Enhancements:
+ * Reduce multiple indices overhead, don't create Indices data on nodes that don't hold any shard for an index ("#441":http://github.com/elasticsearch/elasticsearch/issues/issue/441)
 
 h2. Bug fixes:
 
