@@ -10,12 +10,20 @@ h2. Breaking changes:
 
 h2. New features:
 
+* Write Consistency Level for index/delete/delete_by_query/bulk with @one@/@quorum@/@all@. Defaults to @quorum@. ("#444":http://github.com/elasticsearch/elasticsearch/issues/issue/444)
+
 h2. Enhancements:
+
  * Reduce multiple indices overhead, don't create Indices data on nodes that don't hold any shard for an index ("#441":http://github.com/elasticsearch/elasticsearch/issues/issue/441)
+* Query DSL:
+** Add @exists@ and @missing@ filters to filter documents where a field either has a value or not in them. ("#445":http://github.com/elasticsearch/elasticsearch/issues/issue/445)
+** Query String \_missing\_ and \_exists\_ syntax. ("#446":http://github.com/elasticsearch/elasticsearch/issues/issue/446)
 
 h2. Bug fixes:
 
 h2. Internal:
+
+* upgrade to guava.r07
 
 <h2 id="older">Release notes for other versions:</h2>
 * [[0.12.0|Release notes-0.12.0]]
