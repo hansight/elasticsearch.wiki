@@ -17,7 +17,7 @@ h2. Enhancements:
  * Reduce multiple indices overhead, don't create Indices data on nodes that don't hold any shard for an index ("#441":http://github.com/elasticsearch/elasticsearch/issues/issue/441)
 * Query DSL:
 ** Add @exists@ and @missing@ filters to filter documents where a field either has a value or not in them. ("#445":http://github.com/elasticsearch/elasticsearch/issues/issue/445)
-** Query String __missing__ and __exists__ syntax. ("#446":http://github.com/elasticsearch/elasticsearch/issues/issue/446)
+** Query String @_missing_@ and @_exists_@ syntax. ("#446":http://github.com/elasticsearch/elasticsearch/issues/issue/446)
 
 h2. Bug fixes:
 
