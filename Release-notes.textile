@@ -40,6 +40,7 @@ h2. Enhancements:
  * Improve performance when searching across multiple types ("#478":https://github.com/elasticsearch/elasticsearch/issues/issue/478)
  * Add an option to display @max_open_files@, by setting -Des.max-open-files to @true@ ("#483":https://github.com/elasticsearch/elasticsearch/issues/issue/483)
  * Fs Gateway: Add (native) file lock to ensure two nodes in a split brain are not updating same gateway ("#481":https://github.com/elasticsearch/elasticsearch/issues/issue/481)
+* Cluster Health API: add number of data nodes ("commit":https://github.com/elasticsearch/elasticsearch/commit/e7fdf16402d023abacb9ec47ff1f17ea14810e7f)
 
 
 h2. Bug fixes:
@@ -55,6 +56,8 @@ h2. Internal:
 
 * upgrade to guava.r07
 * upgrade to netty 3.2.3
+* upgrade to aws 1.0.14
+* upgrade to gradle 0.9 rc2
 
 <h2 id="older">Release notes for other versions:</h2>
 * [[0.12.0|Release notes-0.12.0]]
