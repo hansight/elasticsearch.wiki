@@ -2,7 +2,7 @@ h1. Release notes: @elasticsearch-0.13.0-SNAPSHOT@
 
 p. *PLEASE NOTE - These release notes still need to be reviewed.* 
 
-p. Changes made to @HEAD@ since the release of the version 0.12.0, updated on *2010-11-03*
+p. Changes made to @HEAD@ since the release of the version 0.12.0, updated on *2010-11-06*
 
 <a href="#older">Release notes for older versions</a>
 
@@ -16,7 +16,9 @@ h2. New features:
  * When on linux, force it not to swap elasticsearch process (jvm) ("#464":http://github.com/elasticsearch/elasticsearch/issues/issue/464)
  * API: Allow to control document shard routing, and search shard routing ("#470":http://github.com/elasticsearch/elasticsearch/issues/issue/470)
  * Indices API: Add open and close index ("#447":http://github.com/elasticsearch/elasticsearch/issues/issue/447)
- * Mapper: Ip Type Support (ipv4), auto detection with dynamic mapping ("#461":http://github.com/elasticsearch/elasticsearch/issues/issue/461)
+ * Mapper:
+ ** Ip Type Support (ipv4), auto detection with dynamic mapping ("#461":http://github.com/elasticsearch/elasticsearch/issues/issue/461)
+ ** Add @path_match@ for full object navigation path matching ("#476":https://github.com/elasticsearch/elasticsearch/issues/issue/476)
  * Transport Thrift: Upgrade to thrift 0.5.0 ("#457":http://github.com/elasticsearch/elasticsearch/issues/issue/457)
 
 
@@ -32,8 +34,12 @@ h2. Enhancements:
  ** @term@ filter to have @_cache@ set to @true@ by default ("#453":http://github.com/elasticsearch/elasticsearch/issues/issue/453)
  ** Revert back and have range, terms, and prefix filter _cache set to true ("#456":http://github.com/elasticsearch/elasticsearch/issues/issue/456)
  ** Add @field_masking_span@ query ("#471":http://github.com/elasticsearch/elasticsearch/issues/issue/471)
+ ** Allow to control (globally) the max clause count for @bool@ query (defaults to 1024) via @index.query.bool.max_clause_count@ ("#482":https://github.com/elasticsearch/elasticsearch/issues/issue/482)
  * Rivers: Add a _status doc for each river ("#468":http://github.com/elasticsearch/elasticsearch/issues/issue/468)
  * Search: Change default operation threading to @thread_per_shard@ from @single_thread@ ("#455":http://github.com/elasticsearch/elasticsearch/issues/issue/455)
+ * Improve performance when searching across multiple types ("#478":https://github.com/elasticsearch/elasticsearch/issues/issue/478)
+ * Add an option to display @max_open_files@, by setting -Des.max-open-files to @true@ ("#483":https://github.com/elasticsearch/elasticsearch/issues/issue/483)
+ * Fs Gateway: Add (native) file lock to ensure two nodes in a split brain are not updating same gateway ("#481":https://github.com/elasticsearch/elasticsearch/issues/issue/481)
 
 
 h2. Bug fixes:
@@ -42,6 +48,8 @@ h2. Bug fixes:
  * Possible (rare) shard index corruption / different doc count on recovery (gateway / shard) ("#466":http://github.com/elasticsearch/elasticsearch/issues/issue/466)
  * Query: match_all query (also in query_string: *:*) is very slow ("#451":http://github.com/elasticsearch/elasticsearch/issues/issue/451)
  * Thrift: Response might get corrupted with extra data ("#452":http://github.com/elasticsearch/elasticsearch/issues/issue/452)
+ * @constant_score@ query might apply deletes wrongly ("#477":https://github.com/elasticsearch/elasticsearch/issues/issue/477)
+ * (?) fix expected setting, had an additional @_@ by mistake ("commit":https://github.com/elasticsearch/elasticsearch/commit/9385476340fbd7c21799d182ba5fd6c0e0879c44)
 
 h2. Internal:
 
