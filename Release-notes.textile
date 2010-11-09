@@ -25,7 +25,7 @@ h2. New features:
 h2. Enhancements:
  * Reduce multiple indices overhead, don't create Indices data on nodes that don't hold any shard for an index ("#441":http://github.com/elasticsearch/elasticsearch/issues/issue/441)
  * Index: Move compound format setting to @index.compound_format@ (old setting still supported) ("#463":http://github.com/elasticsearch/elasticsearch/issues/issue/463)
- * Index Merge: Change default @index.merge.scheduler.max_thread_count@ from @ to be adaptive based on processor count ("#469":http://github.com/elasticsearch/elasticsearch/issues/issue/469)
+ * Index Merge: Change default @index.merge.scheduler.max_thread_count@ from @1@ to be adaptive based on processor count ("#469":http://github.com/elasticsearch/elasticsearch/issues/issue/469)
  * Query DSL:
  ** Add @exists@ and @missing@ filters to filter documents where a field either has a value or not in them. ("#445":http://github.com/elasticsearch/elasticsearch/issues/issue/445)
  ** Query String _missing_ and _exists_ syntax ("#446":http://github.com/elasticsearch/elasticsearch/issues/issue/446)
