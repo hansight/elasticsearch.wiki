@@ -1,6 +1,8 @@
 h1. Release notes: @elasticsearch-0.12.1@
 
-p. Changes made to @HEAD@ since the release of the previous version, updated on *2010-11-17*
+p. Changes made to @HEAD@ since the release of the version, 0.12.0
+
+[[Back to Release notes index|Release notes]]
 
 h2. Enhancements:
  * Query DSL:
