@@ -2,17 +2,23 @@ h1. Release notes: @elasticsearch-0.14.0-SNAPSHOT@
 
 p. *PLEASE NOTE - These release notes still need to be reviewed.* 
 
-p. Changes made to @HEAD@ since the release of the version 0.13.0, updated on *2010-11-18*
+p. Changes made to @HEAD@ since the release of the previous version, updated on *2010-11-23*
 
 <a href="#older">Release notes for older versions</a>
 
 h2. Breaking changes:
 
 h2. New features:
+ * Analyze API: An API to analyzer custom text based on an optional analyzer ("#529":http://github.com/elasticsearch/elasticsearch/issues/issue/529)
+
 
 h2. Enhancements:
+ * Support date and ip types for @numeric_range@ filter ("#530":http://github.com/elasticsearch/elasticsearch/issues/issue/530)
+
 
 h2. Bug fixes:
+ * Highlighting bug where fragments are broken when number_of_fragments is 0 ("#479":http://github.com/elasticsearch/elasticsearch/issues/issue/479)
+ * log4j syslog appender don't load ("#527":http://github.com/elasticsearch/elasticsearch/issues/issue/527)
 
 h2. Internal:
 
