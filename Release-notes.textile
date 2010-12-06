@@ -2,27 +2,40 @@ h1. Release notes: @elasticsearch-0.14.0-SNAPSHOT@
 
 p. *PLEASE NOTE - These release notes still need to be reviewed.* 
 
-p. Changes made to @HEAD@ since the release of the previous version, updated on *2010-11-23*
+p. Changes made to @HEAD@ since the release of the previous version, updated on *2010-12-06*
 
 <a href="#older">Release notes for older versions</a>
 
 h2. Breaking changes:
 
 h2. New features:
+ * Index Templates ("#540":http://github.com/elasticsearch/elasticsearch/issues/issue/540)
  * Analyze API: An API to analyzer custom text based on an optional analyzer ("#529":http://github.com/elasticsearch/elasticsearch/issues/issue/529)
-
+ * Index / Index Template: Allow to define @_default_@ mapping ("#542":http://github.com/elasticsearch/elasticsearch/issues/issue/542)
 
 h2. Enhancements:
  * Support date and ip types for @numeric_range@ filter ("#530":http://github.com/elasticsearch/elasticsearch/issues/issue/530)
-
+ * Reduce the number of concurrent recoveries per node to 2 from number_of_processors ("#543":http://github.com/elasticsearch/elasticsearch/issues/issue/543)
+ * Upgrade to Lucene 3.0.3 ("#549":http://github.com/elasticsearch/elasticsearch/issues/issue/549)
+ * Bulk API: Add refresh flag ("#535":http://github.com/elasticsearch/elasticsearch/issues/issue/535)
+ * Create Index API: Allow to provide mappings ("#541":http://github.com/elasticsearch/elasticsearch/issues/issue/541)
+ * Index Setting: Add @index.refresh_interval@ to simplify setting instead of "index.engine.robin.refresh_interval@ (still works) ("#546":http://github.com/elasticsearch/elasticsearch/issues/issue/546)
+ * Search API:
+ ** Add how long the search took (in milliseconds) ("#536":http://github.com/elasticsearch/elasticsearch/issues/issue/536)
+ ** Optimize single shard search to @QUERY_AND_FETCH@ from any other search type ("#547":http://github.com/elasticsearch/elasticsearch/issues/issue/547)
+ * Search Scroll API: Allow to provide the scroll id as the body of the scroll request ("#545":http://github.com/elasticsearch/elasticsearch/issues/issue/545)
 
 h2. Bug fixes:
  * Highlighting bug where fragments are broken when number_of_fragments is 0 ("#479":http://github.com/elasticsearch/elasticsearch/issues/issue/479)
+ * Scrolling issues ("#136":http://github.com/elasticsearch/elasticsearch/issues/issue/136)
  * log4j syslog appender don't load ("#527":http://github.com/elasticsearch/elasticsearch/issues/issue/527)
+ * Delete Mapping API: Wrongly deleting existing mapping information ("#531":http://github.com/elasticsearch/elasticsearch/issues/issue/531)
+ * Query Cache: Invalidate the query cache when mappings change ("#532":http://github.com/elasticsearch/elasticsearch/issues/issue/532)
 
 h2. Internal:
 
 <h2 id="older">Release notes for other versions:</h2>
+* [[0.13.1|Release notes-0.13.1]]
 * [[0.13.0|Release notes-0.13.0]]
 * [[0.12.1|Release notes-0.12.1]]
 * [[0.12.0|Release notes-0.12.0]]
