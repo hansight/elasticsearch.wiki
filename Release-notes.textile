@@ -22,7 +22,7 @@ h2. Enhancements:
  * Upgrade to Lucene 3.0.3 ("#549":http://github.com/elasticsearch/elasticsearch/issues/issue/549)
  * Bulk API: Add refresh flag ("#535":http://github.com/elasticsearch/elasticsearch/issues/issue/535)
  * Create Index API: Allow to provide mappings ("#541":http://github.com/elasticsearch/elasticsearch/issues/issue/541)
- * Index Setting: Add @index.refresh_interval@ to simplify setting instead of "index.engine.robin.refresh_interval@ (still works) ("#546":http://github.com/elasticsearch/elasticsearch/issues/issue/546)
+ * Index Setting: Add @index.refresh_interval@ to simplify setting instead of @index.engine.robin.refresh_interval@ (still works) ("#546":http://github.com/elasticsearch/elasticsearch/issues/issue/546)
  * Search API:
  ** Add how long the search took (in milliseconds) ("#536":http://github.com/elasticsearch/elasticsearch/issues/issue/536)
  ** Optimize single shard search to @QUERY_AND_FETCH@ from any other search type ("#547":http://github.com/elasticsearch/elasticsearch/issues/issue/547)
