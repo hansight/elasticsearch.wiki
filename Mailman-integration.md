@@ -7,7 +7,7 @@ This tutorial explains how to configure [[Mailman|http://www.gnu.org/software/ma
 * Install pyes Client
 * Install Custom Mailman Archiver
 * Configure Mailman External Archivers
-* You'r done!
+* You're done!
 
 ### Install Pyes Client
 
@@ -62,7 +62,7 @@ Then restart Mailman.
 
 (Note that you may need to recompile `mm_cfg.py` file on some systems first. Check `mm_cfg.py` or Mailman documentation for more details. In my case it was enough to execute `/usr/bin/mailman-update-cfg`)
 
-### You'r done!
+### You're done!
 
 Yes, you are done. Now all messages received by Mailman are indexed by ElasticSearch as well.
 
