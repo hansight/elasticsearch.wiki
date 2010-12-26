@@ -2,7 +2,7 @@ h1. Release notes: @elasticsearch-0.14.0-SNAPSHOT@
 
 p. *PLEASE NOTE - These release notes still need to be reviewed.* 
 
-p. Changes made to @HEAD@ since the release of the previous version, updated on *2010-12-19*
+p. Changes made to @HEAD@ since the release of the previous version, updated on *2010-12-21*
 
 <a href="#older">Release notes for older versions</a>
 
@@ -26,6 +26,7 @@ h2. Enhancements:
  * Search API:
  ** Add how long the search took (in milliseconds) ("#536":http://github.com/elasticsearch/elasticsearch/issues/issue/536)
  ** Optimize single shard search to @QUERY_AND_FETCH@ from any other search type ("#547":http://github.com/elasticsearch/elasticsearch/issues/issue/547)
+ ** Allow to pass @&fields=@ without any fields to cause only id and type to be returned ("#572":https://github.com/elasticsearch/elasticsearch/issues/issue/572)
  * Search Scroll API: Allow to provide the scroll id as the body of the scroll request ("#545":http://github.com/elasticsearch/elasticsearch/issues/issue/545)
  * Search Fields: If a field is not stored, automatically extract it from @_source@ (without the need for @_source@ prefix) ("#562":http://github.com/elasticsearch/elasticsearch/issues/issue/562)
  * Tcp Transport: Connection pool between nodes and different connection types ("#564":https://github.com/elasticsearch/elasticsearch/issues/issue/564)
@@ -42,6 +43,7 @@ h2. Bug fixes:
  * Aliased analyzers cause index deletion / cleanup failure ("#555":http://github.com/elasticsearch/elasticsearch/issues/issue/555)
  * Geo search fails to find some docs when wrapping over IDL ("#559":https://github.com/elasticsearch/elasticsearch/issues/issue/559)
  * Close API might cause index data to be wiped ("#560":https://github.com/elasticsearch/elasticsearch/issues/issue/560)
+ * Java Search API: Passing a the query as json fails ("#568":https://github.com/elasticsearch/elasticsearch/issues/issue/568)
 
 h2. Internal:
  * upgrade to mvel 2.0.19
