@@ -59,7 +59,8 @@ h2. Internal:
  * upgrade twitter4j to 2.1.7
  * upgrade to gradle 0.9
 
-<a name="#older"/>
+<a name="#older"></a>
+
 h2. Release notes for other versions:
 * [[0.13.1|Release notes-0.13.1]]
 * [[0.13.0|Release notes-0.13.0]]
