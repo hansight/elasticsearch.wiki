@@ -2,11 +2,12 @@ h1. Release notes: @elasticsearch-0.14.0-SNAPSHOT@
 
 p. *PLEASE NOTE - These release notes still need to be reviewed.* 
 
-p. Changes made to @HEAD@ since the release of the previous version, updated on *2010-12-21*
+p. Changes made to @HEAD@ since the release of the previous version, updated on *2010-12-23*
 
 <a href="#older">Release notes for older versions</a>
 
 h2. Breaking changes:
+ * Cloud AWS: Change endpoint parameters to distinguish between ec2 and s3 ("#574":https://github.com/elasticsearch/elasticsearch/issues/issue/574)
 
 h2. New features:
  * Index Templates ("#540":http://github.com/elasticsearch/elasticsearch/issues/issue/540)
@@ -15,6 +16,7 @@ h2. New features:
  * Parent / Child Support ("#553":http://github.com/elasticsearch/elasticsearch/issues/issue/553)
  * Add terms/in query, alias terms filter to be in filter as well ("#557":http://github.com/elasticsearch/elasticsearch/issues/issue/557)
  * Highlighting: Automatically use the field values extracted from @_source@ if not stored explicitly in the mapping ("#561":http://github.com/elasticsearch/elasticsearch/issues/issue/561)
+ * Memory Index Store: Separate to two buffer size types, and fix bugs ("#577":https://github.com/elasticsearch/elasticsearch/issues/issue/577)
 
 h2. Enhancements:
  * Support date and ip types for @numeric_range@ filter ("#530":http://github.com/elasticsearch/elasticsearch/issues/issue/530)
@@ -33,6 +35,7 @@ h2. Enhancements:
  * EC2 Discover: Support filtering instances by tags ("#551":https://github.com/elasticsearch/elasticsearch/issues/issue/551)
  * Java TransportClient: By default, don't sniff other nodes and use addresses provided as is ("#565":https://github.com/elasticsearch/elasticsearch/issues/issue/565) 
  * Disable calling mlockall by default, can be enabled by setting bootstrap.mlockall to @true@ ("#567":https://github.com/elasticsearch/elasticsearch/issues/issue/567)
+ * Transport: Increase the default transport.tcp.connect_timeout from 1s to 30s, also, add @network.tcp.connect_timeout@ to conform with other common network settings ("#576":https://github.com/elasticsearch/elasticsearch/issues/issue/576)
 
 h2. Bug fixes:
  * Highlighting bug where fragments are broken when number_of_fragments is 0 ("#479":http://github.com/elasticsearch/elasticsearch/issues/issue/479)
@@ -44,6 +47,8 @@ h2. Bug fixes:
  * Geo search fails to find some docs when wrapping over IDL ("#559":https://github.com/elasticsearch/elasticsearch/issues/issue/559)
  * Close API might cause index data to be wiped ("#560":https://github.com/elasticsearch/elasticsearch/issues/issue/560)
  * Java Search API: Passing a the query as json fails ("#568":https://github.com/elasticsearch/elasticsearch/issues/issue/568)
+ * Excessive mapping parsing when cluster state changes ("#575":https://github.com/elasticsearch/elasticsearch/issues/issue/575)
+ * Memory Index Store: Separate to two buffer size types, and fix bugs ("#577":https://github.com/elasticsearch/elasticsearch/issues/issue/577)
 
 h2. Internal:
  * upgrade to mvel 2.0.19
