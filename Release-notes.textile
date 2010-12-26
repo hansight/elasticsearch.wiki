@@ -2,7 +2,7 @@ h1. Release notes: @elasticsearch-0.14.0-SNAPSHOT@
 
 p. *PLEASE NOTE - These release notes still need to be reviewed.* 
 
-p. Changes made to @HEAD@ since the release of the previous version, updated on *2010-12-13*
+p. Changes made to @HEAD@ since the release of the previous version, updated on *2010-12-19*
 
 <a href="#older">Release notes for older versions</a>
 
@@ -28,6 +28,10 @@ h2. Enhancements:
  ** Optimize single shard search to @QUERY_AND_FETCH@ from any other search type ("#547":http://github.com/elasticsearch/elasticsearch/issues/issue/547)
  * Search Scroll API: Allow to provide the scroll id as the body of the scroll request ("#545":http://github.com/elasticsearch/elasticsearch/issues/issue/545)
  * Search Fields: If a field is not stored, automatically extract it from @_source@ (without the need for @_source@ prefix) ("#562":http://github.com/elasticsearch/elasticsearch/issues/issue/562)
+ * Tcp Transport: Connection pool between nodes and different connection types ("#564":https://github.com/elasticsearch/elasticsearch/issues/issue/564)
+ * EC2 Discover: Support filtering instances by tags ("#551":https://github.com/elasticsearch/elasticsearch/issues/issue/551)
+ * Java TransportClient: By default, don't sniff other nodes and use addresses provided as is ("#565":https://github.com/elasticsearch/elasticsearch/issues/issue/565) 
+ * Disable calling mlockall by default, can be enabled by setting bootstrap.mlockall to @true@ ("#567":https://github.com/elasticsearch/elasticsearch/issues/issue/567)
 
 h2. Bug fixes:
  * Highlighting bug where fragments are broken when number_of_fragments is 0 ("#479":http://github.com/elasticsearch/elasticsearch/issues/issue/479)
@@ -46,6 +50,7 @@ h2. Internal:
  * upgrade to jackson 1.6.3
  * upgrade to aws java sdk 1.1.1
  * upgrade twitter4j to 2.1.7
+ * upgrade to gradle 0.9
 
 <h2 id="older">Release notes for other versions:</h2>
 * [[0.13.1|Release notes-0.13.1]]
