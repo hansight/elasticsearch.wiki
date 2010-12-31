@@ -2,9 +2,25 @@ h1. Release notes: @elasticsearch-0.15.0-SNAPSHOT@
 
 p. *PLEASE NOTE - These release notes still need to be reviewed.* 
 
-p. Changes made to @HEAD@ since the release of the previous version, updated on *2010-12-29*
+p. Changes made to @HEAD@ since the release of the previous version, updated on *2010-12-31*
 
 <a href="#older">Release notes for older versions</a>
+
+h2. Breaking changes:
+
+h2. New features:
+ * Highlighting: Allow to highlight on fields without term vectors ("#585":http://github.com/elasticsearch/elasticsearch/issues/issue/585)
+
+h2. Enhancements:
+ * Terms Facet: Performance and memory improvements when faceting numeric fields ("#583":http://github.com/elasticsearch/elasticsearch/issues/issue/583)
+
+h2. Bug fixes:
+ * REST Create Index: Not taking JSON index settings into account unless wrapped in settings. ("#578":http://github.com/elasticsearch/elasticsearch/issues/issue/578)
+ * Non-data master nodes and non-master data nodes fail to store data ("#579":http://github.com/elasticsearch/elasticsearch/issues/issue/579)
+ * Delete By Query: Types are not serialized over network, causing them to be ignored ("#580":http://github.com/elasticsearch/elasticsearch/issues/issue/580)
+ * Groovy Plugin not loaded (groovy not enabled as pluggable script provider) ("#581":http://github.com/elasticsearch/elasticsearch/issues/issue/581)
+
+h2. Internal:
 
 <a name="older"></a>
 
