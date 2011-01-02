@@ -1,0 +1,52 @@
+h2. Introduction
+
+There are two main topics to consider with respect to scaling ElasticSearch;
+
+* scaling for load - how to handle with large numbers of reads or writes
+* scaling for data - how to deal with large data sets
+
+Related to these topics is availability - keeping index available for queries, without interruption or data loss.
+
+h3. Nodes, Indexes, Shards and Replicas
+
+The fundamental approach adopted by ElasticSearch is to scale horizontally using a cluster of nodes which share the workload. Nodes communicate using the [[Zen Discovery Module|http://www.elasticsearch.com/docs/elasticsearch/modules/discovery/zen/]] and take care of master node election automatically. The master node is responsible for taking decisions as changes happen within the cluster, such as the addition of a new node. Each node can serve multiple indexes, the underlying principle of ElasticSearch being multi-tenancy.
+
+An ElasticSearch index is divided into multiple shards ( five by default ). Each shard will have multiple replicas ( one by default ), the replica being located on a seperate node to the shard it replicates. Data for replication is transfered between nodes via the [[transport module|http://www.elasticsearch.com/docs/elasticsearch/modules/transport/]].
+
+In practice, ElasticSearch treats shards and replicas as being essentially the same, the key difference being shards can have requests for indexing documents (writes) [[routed|http://www.elasticsearch.com/docs/elasticsearch/rest_api/search/#Routing]] to them _directly_, while replicas only receive writes _indirectly_ over the transport module. Queries (reads) are made against both shards and replicas. When looking at the [_status|http://www.elasticsearch.com/docs/elasticsearch/rest_api/admin/indices/status/] of an index, shards have their "primary" attribute set to "true" while replicas are "false".
+
+h2. Availability
+
+ElasticSearch is designed to provide high availability using two stategies.
+
+h3. Short Term Availability
+
+Short term availability implies the ability of an ElasticSearch cluster to handle loss of individual nodes or shards within an index. ElasticSearch uses _replicas_ to address availability in the short term; individual index shards are replicated to other nodes, so the failure of an given node should not effect the availability the shards residing on that node. The default number of replicas for a shard is one. This number can be increased by using the index [[_settings API|http://www.elasticsearch.com/docs/elasticsearch/rest_api/admin/indices/update_settings/]], at the cost of needing more capacity in the cluster to store replicas. [[GFS|http://en.wikipedia.org/wiki/Google_File_System]], by way of contrast to another distributed system, uses a minimum of three replicas for any stored block.
+
+h3. Long Term Availability
+
+Long term availability relies on the [[cluster gateway|http://www.elasticsearch.com/docs/elasticsearch/modules/gateway/]] and the [[index gateway|http://www.elasticsearch.com/docs/elasticsearch/index_modules/gateway/]] modules to store "write behind" snapshots of state to long term storage such as the filesystem, HDFS or Amazon S3.
+
+The cluster gateway stores cluster related metadata, such as created indexes, their settings and mappings, so as to allow full cluster restarts. Changes to the cluster metadata, such as adding a new index, result in the cluster gateway storing a snapshot.
+
+The index gateway takes care of persisting shards to long term persistence. By default it takes snapshots every 10 seconds, controlled by the [[snapshot interval|http://www.elasticsearch.com/docs/elasticsearch/index_modules/gateway/#snapshot_interval]]. In addition an [[API exists|http://www.elasticsearch.com/docs/elasticsearch/rest_api/admin/indices/gateway_snapshot/]] to trigger a snapshot explicity.
+
+h2. Scaling for Load
+
+ElasticSearch allows scaling for increasing query loads (reads) and indexing load (writes).
+
+Scaling for increasing number of _reads_ depends on two primary factors; the number of nodes and the number of replicas. A [[reverse proxy|http://en.wikipedia.org/wiki/Reverse_proxy] can be used to share requests equally across all nodes without the client needing to know the underlying topology. If a node receives a search request, it must be broadcasted to all shards in the index; replicas also play a role here in sharing load. Broadcasting in this manner can be avoided for known queries by using [[routing|http://www.elasticsearch.com/docs/elasticsearch/rest_api/search/#Routing]] at indexing time.
+
+Scaling for increased numbers of writes also depends on two factors; number of nodes and number of shards. Increasing both allows greater distribution of indexing load.
+
+h2. Scaling for Data
+
+Scaling for large datasets requires being able to increase overall storage capacity without significantly degrading read and write throughput.
+
+The limiting factor on _index_ size is the number of shards. Each shard can reside on a seperate node so the maximum index size depends on the capacity of those machines. The problem here is re-indexing is expensive so changing the total number of shards may require cluster downtime. One solution to this is ElasticSearch supports queries across [[multiple indices|http://www.elasticsearch.com/docs/elasticsearch/rest_api/search/indices_types/]] allowing applications to partition data appropriately; for example an application dealing with time-series data such as logs might use seperate indices for different time windows.
+
+h1. Further Reading
+
+* [[ElasticSearch - In a Nutshell - Distributed|http://vimeo.com/8969103]] for more details on how requests are distributed across an ElasticSearch cluster.
+* [[Choosing Shards and Replica's configuration values|http://elasticsearch-users.115913.n3.nabble.com/Choosing-Shards-and-Replica-s-configuration-values-td1593807.html]] - useful insight into which factors come into play when choosing numbers of shards and replicas.
+* [[Search Performance|http://elasticsearch-users.115913.n3.nabble.com/Search-performance-td1317855.html]], [[performance with SSD|http://elasticsearch-users.115913.n3.nabble.com/performance-with-SSD-td2127861.html]] and [[Poll: Indexing speed?|http://elasticsearch-users.115913.n3.nabble.com/Poll-Indexing-speed-td1210554.html]] - some notes on ElasticSearch throughput in live environments
