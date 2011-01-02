@@ -11,6 +11,7 @@ h1. Welcome to the elasticsearch wiki!
 ** [[Getting started with the source code]]
 ** [[CouchDB Integration]]
 ** [[Mailman Integration]]
+** [[Scaling ElasticSearch]]
 
 * [[Powered by]]
 
