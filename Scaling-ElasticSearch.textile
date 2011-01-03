@@ -13,7 +13,7 @@ The fundamental approach adopted by ElasticSearch is to scale horizontally using
 
 An ElasticSearch index is divided into multiple shards ( five by default ). Each shard will have multiple replicas ( one by default ), the replica being located on a seperate node to the shard it replicates. Data for replication is transfered between nodes via the [[transport module|http://www.elasticsearch.com/docs/elasticsearch/modules/transport/]].
 
-In practice, ElasticSearch treats shards and replicas as being essentially the same, the key difference being shards can have requests for indexing documents (writes) [[routed|http://www.elasticsearch.com/docs/elasticsearch/rest_api/search/#Routing]] to them _directly_, while replicas only receive writes _indirectly_ over the transport module. Queries (reads) are made against both shards and replicas. When looking at the [_status|http://www.elasticsearch.com/docs/elasticsearch/rest_api/admin/indices/status/] of an index, shards have their "primary" attribute set to "true" while replicas are "false".
+In practice, ElasticSearch treats shards and replicas as being essentially the same, the key difference being shards can have requests for indexing documents (writes) [[routed|http://www.elasticsearch.com/docs/elasticsearch/rest_api/search/#Routing]] to them _directly_, while replicas only receive writes _indirectly_ over the transport module. Queries (reads) are made against both shards and replicas. When looking at the [[_status|http://www.elasticsearch.com/docs/elasticsearch/rest_api/admin/indices/status/]] of an index, shards have their "primary" attribute set to "true" while replicas are "false".
 
 h2. Availability
 
