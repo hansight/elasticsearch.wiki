@@ -2,17 +2,20 @@ h1. Release notes: @elasticsearch-0.15.0-SNAPSHOT@
 
 p. *PLEASE NOTE - These release notes still need to be reviewed.* 
 
-p. Changes made to @HEAD@ since the release of the previous version, updated on *2010-12-31*
+p. Changes made to @HEAD@ since the release of the previous version, updated on *2011-01-02*
 
 <a href="#older">Release notes for older versions</a>
 
 h2. Breaking changes:
+ * Histogram Facet: Improve perf / memory by defaulting to just providing counts with no totals ("#587":http://github.com/elasticsearch/elasticsearch/issues/issue/587)
 
 h2. New features:
  * Highlighting: Allow to highlight on fields without term vectors ("#585":http://github.com/elasticsearch/elasticsearch/issues/issue/585)
+ * Search: Date Histogram Facet ("#591":http://github.com/elasticsearch/elasticsearch/issues/issue/591)
 
 h2. Enhancements:
  * Terms Facet: Performance and memory improvements when faceting numeric fields ("#583":http://github.com/elasticsearch/elasticsearch/issues/issue/583)
+ * Histogram Facet: Improve perf / memory by defaulting to just providing counts with no totals ("#587":http://github.com/elasticsearch/elasticsearch/issues/issue/587)
 
 h2. Bug fixes:
  * REST Create Index: Not taking JSON index settings into account unless wrapped in settings. ("#578":http://github.com/elasticsearch/elasticsearch/issues/issue/578)
