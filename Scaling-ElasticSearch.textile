@@ -45,7 +45,7 @@ h2. Scaling for Data
 
 Scaling for large datasets requires being able to increase overall storage capacity without significantly degrading read and write throughput.
 
-The limiting factor on _index_ size is the number of shards. Each shard can reside on a seperate node so the maximum index size depends on the capacity of those machines. The problem here is re-indexing is expensive so changing the total number of shards may require cluster downtime. One solution to this is ElasticSearch supports queries across [[multiple indices|http://www.elasticsearch.com/docs/elasticsearch/rest_api/search/indices_types/]] allowing applications to partition data appropriately; for example an application dealing with time-series data such as logs might use seperate indices for different time windows.
+The limiting factor on _index_ size is the number of shards. Each shard can reside on a seperate node so the maximum index size depends on the capacity of those machines. The problem here is re-indexing is expensive so changing the total number of shards may require cluster downtime. One solution to this is ElasticSearch supports queries across [[multiple indices|http://www.elasticsearch.com/docs/elasticsearch/rest_api/search/indices_types/]] allowing applications to partition data appropriately; for example an application dealing with time-series data such as logs might use seperate indices for different time windows. [[Index aliases|http://www.elasticsearch.com/docs/elasticsearch/rest_api/admin/indices/aliases/]] can be used to provide a single name for multiple indices, avoiding the need for the client to track this.
 
 h1. Further Reading
 
