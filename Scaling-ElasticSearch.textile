@@ -37,7 +37,7 @@ h2. Scaling for Load
 
 ElasticSearch allows scaling for increasing query loads (reads) and indexing load (writes).
 
-Scaling for increasing number of _reads_ depends on two primary factors; the number of nodes and the number of replicas. A [[reverse proxy|http://en.wikipedia.org/wiki/Reverse_proxy] can be used to share requests equally across all nodes without the client needing to know the underlying topology. If a node receives a search request, it must be broadcasted to all shards in the index; replicas also play a role here in sharing load. Broadcasting in this manner can be avoided for known queries by using [[routing|http://www.elasticsearch.com/docs/elasticsearch/rest_api/search/#Routing]] at indexing time.
+Scaling for increasing number of _reads_ depends on two primary factors; the number of nodes and the number of replicas. A [[reverse proxy|http://en.wikipedia.org/wiki/Reverse_proxy]] can be used to share requests equally across all nodes without the client needing to know the underlying topology. If a node receives a search request, it must be broadcasted to all shards in the index; replicas also play a role here in sharing load. Broadcasting in this manner can be avoided for known queries by using [[routing|http://www.elasticsearch.com/docs/elasticsearch/rest_api/search/#Routing]] at indexing time.
 
 Scaling for increased numbers of writes also depends on two factors; number of nodes and number of shards. Increasing both allows greater distribution of indexing load.
 
