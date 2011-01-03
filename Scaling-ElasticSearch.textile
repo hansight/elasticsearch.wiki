@@ -25,11 +25,13 @@ Short term availability implies the ability of an ElasticSearch cluster to handl
 
 h3. Long Term Availability
 
-Long term availability relies on the [[cluster gateway|http://www.elasticsearch.com/docs/elasticsearch/modules/gateway/]] and the [[index gateway|http://www.elasticsearch.com/docs/elasticsearch/index_modules/gateway/]] modules to store "write behind" snapshots of state to long term storage such as the filesystem, HDFS or Amazon S3.
+Long term availability relies on the [[cluster gateway|http://www.elasticsearch.com/docs/elasticsearch/modules/gateway/]] and the [[index gateway|http://www.elasticsearch.com/docs/elasticsearch/index_modules/gateway/]] modules
+
+There are two types of methods to do long term persistency. The first is the local gateway, which allows to restore the full cluster state from the local storage of each node, and the other is the shared gateway, which uses "write behind" to store the state in a shared storage such as a shared fs (NFS), HDFS, or Amazon S3. The local gateway is the default.
 
 The cluster gateway stores cluster related metadata, such as created indexes, their settings and mappings, so as to allow full cluster restarts. Changes to the cluster metadata, such as adding a new index, result in the cluster gateway storing a snapshot.
 
-The index gateway takes care of persisting shards to long term persistence. By default it takes snapshots every 10 seconds, controlled by the [[snapshot interval|http://www.elasticsearch.com/docs/elasticsearch/index_modules/gateway/#snapshot_interval]]. In addition an [[API exists|http://www.elasticsearch.com/docs/elasticsearch/rest_api/admin/indices/gateway_snapshot/]] to trigger a snapshot explicity.
+The index gateway takes care of persisting shards to long term persistence. When using shared gateway, it takes snapshots every 10 seconds, controlled by the [[snapshot interval|http://www.elasticsearch.com/docs/elasticsearch/index_modules/gateway/#snapshot_interval]]. In addition an [[API exists|http://www.elasticsearch.com/docs/elasticsearch/rest_api/admin/indices/gateway_snapshot/]] to trigger a snapshot explicity.
 
 h2. Scaling for Load
 
