@@ -2,20 +2,24 @@ h1. Release notes: @elasticsearch-0.15.0-SNAPSHOT@
 
 p. *PLEASE NOTE - These release notes still need to be reviewed.* 
 
-p. Changes made to @HEAD@ since the release of the previous version, updated on *2011-01-02*
+p. Changes made to @HEAD@ since the release of the previous version, updated on *2011-01-04*
 
 <a href="#older">Release notes for older versions</a>
 
 h2. Breaking changes:
  * Histogram Facet: Improve perf / memory by defaulting to just providing counts with no totals ("#587":http://github.com/elasticsearch/elasticsearch/issues/issue/587)
+ * -Des.config=/path/to/config/file doesn't replace $ES_HOME/elasticsearch.conf, just appends to it ("#588":http://github.com/elasticsearch/elasticsearch/issues/issue/588)
 
 h2. New features:
  * Highlighting: Allow to highlight on fields without term vectors ("#585":http://github.com/elasticsearch/elasticsearch/issues/issue/585)
  * Search: Date Histogram Facet ("#591":http://github.com/elasticsearch/elasticsearch/issues/issue/591)
+ * Versioning ("#594":http://github.com/elasticsearch/elasticsearch/issues/issue/594)
 
 h2. Enhancements:
  * Terms Facet: Performance and memory improvements when faceting numeric fields ("#583":http://github.com/elasticsearch/elasticsearch/issues/issue/583)
  * Histogram Facet: Improve perf / memory by defaulting to just providing counts with no totals ("#587":http://github.com/elasticsearch/elasticsearch/issues/issue/587)
+ * -Des.config=/path/to/config/file doesn't replace $ES_HOME/elasticsearch.conf, just appends to it ("#588":http://github.com/elasticsearch/elasticsearch/issues/issue/588)
+ * Search: Add a @timed_out@ element indicating if the search request timed out ("#592":http://github.com/elasticsearch/elasticsearch/issues/issue/592)
 
 h2. Bug fixes:
  * REST Create Index: Not taking JSON index settings into account unless wrapped in settings. ("#578":http://github.com/elasticsearch/elasticsearch/issues/issue/578)
@@ -24,6 +28,7 @@ h2. Bug fixes:
  * Groovy Plugin not loaded (groovy not enabled as pluggable script provider) ("#581":http://github.com/elasticsearch/elasticsearch/issues/issue/581)
 
 h2. Internal:
+ * upgrade to gradle 0.9.1
 
 <a name="older"></a>
 
