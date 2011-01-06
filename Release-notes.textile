@@ -33,6 +33,7 @@ h2. Internal:
 <a name="older"></a>
 
 h2. Release notes for other versions:
+* [[0.14.2|Release notes-0.14.2]]
 * [[0.14.1|Release notes-0.14.1]]
 * [[0.14.0|Release notes-0.14.0]]
 * [[0.13.1|Release notes-0.13.1]]
