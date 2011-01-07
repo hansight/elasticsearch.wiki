@@ -8,6 +8,7 @@ h2. New features:
  * Highlighting: Allow to highlight on fields without term ("#585":http://github.com/elasticsearch/elasticsearch/issues/issue/585)
 
 h2. Enhancements:
+
  * Add @resident@ field cache type ("#602":http://github.com/elasticsearch/elasticsearch/issues/issue/602)
  * Add to node stats the number of times field cache was evicted due to memory constraints ("#603":http://github.com/elasticsearch/elasticsearch/issues/issues/603)
 
