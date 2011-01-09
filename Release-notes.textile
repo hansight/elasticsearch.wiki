@@ -34,8 +34,9 @@ h2. Bug fixes:
  * Non-data master nodes and non-master data nodes fail to store data ("#579":http://github.com/elasticsearch/elasticsearch/issues/issue/579)
  * Delete By Query: Types are not serialized over network, causing them to be ignored ("#580":http://github.com/elasticsearch/elasticsearch/issues/issue/580)
  * Groovy Plugin not loaded (groovy not enabled as pluggable script provider) ("#581":http://github.com/elasticsearch/elasticsearch/issues/issue/581)
- * Highlighting: The result of highlighting for a hit can contain data from another document ("#600":http://github.com/elasticsearch/elasticsearch/issues/issue/600)
- * Highlighting: Sometimes highlighting returns empty fragments even thought there should be ("#613":http://github.com/elasticsearch/elasticsearch/issues/issue/613)
+ * Highlighting:
+ ** The result of highlighting for a hit can contain data from another document ("#600":http://github.com/elasticsearch/elasticsearch/issues/issue/600)
+ ** Sometimes highlighting returns empty fragments even thought there should be ("#613":http://github.com/elasticsearch/elasticsearch/issues/issue/613)
 
 h2. Internal:
  * upgrade to gradle 0.9.1
