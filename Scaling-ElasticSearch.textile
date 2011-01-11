@@ -50,5 +50,6 @@ The limiting factor on _index_ size is the number of shards. Each shard can resi
 h1. Further Reading
 
 * [[ElasticSearch - In a Nutshell - Distributed|http://vimeo.com/8969103]] for more details on how requests are distributed across an ElasticSearch cluster.
+* [[How the cluster works|http://clintongormley.github.com/ElasticSearch.pm/ElasticSearch_YAPC-EU_2010/#slide14] - slides from Clinton's talk at YAPC
 * [[Choosing Shards and Replica's configuration values|http://elasticsearch-users.115913.n3.nabble.com/Choosing-Shards-and-Replica-s-configuration-values-td1593807.html]] - useful insight into which factors come into play when choosing numbers of shards and replicas.
 * [[Search Performance|http://elasticsearch-users.115913.n3.nabble.com/Search-performance-td1317855.html]], [[performance with SSD|http://elasticsearch-users.115913.n3.nabble.com/performance-with-SSD-td2127861.html]] and [[Poll: Indexing speed?|http://elasticsearch-users.115913.n3.nabble.com/Poll-Indexing-speed-td1210554.html]] - some notes on ElasticSearch throughput in live environments
