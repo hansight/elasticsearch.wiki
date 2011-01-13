@@ -2,7 +2,7 @@ h1. Release notes: @elasticsearch-0.15.0-SNAPSHOT@
 
 p. *PLEASE NOTE - These release notes still need to be reviewed.* 
 
-p. Changes made to @HEAD@ since the release of the previous version, updated on *2011-01-07*
+p. Changes made to @HEAD@ since the release of the previous version, updated on *2011-01-12*
 
 <a href="#older">Release notes for older versions</a>
 
@@ -17,6 +17,7 @@ h2. New features:
  * Versioning ("#594":http://github.com/elasticsearch/elasticsearch/issues/issue/594)
  * Add Snowball stemmer as analyzer and filter ("#606":http://github.com/elasticsearch/elasticsearch/issues/issue/606)
  * Allow ./bin/plugin to install plugins from the local filesystem / custom url ("#595":http://github.com/elasticsearch/elasticsearch/issues/issue/595)
+ * A setting to auto expand the number of replicas of an index (based on data nodes) ("#623":http://github.com/elasticsearch/elasticsearch/issues/issue/623)
 
 h2. Enhancements:
  * Terms Facet: Performance and memory improvements when faceting numeric fields ("#583":http://github.com/elasticsearch/elasticsearch/issues/issue/583)
@@ -28,6 +29,8 @@ h2. Enhancements:
  * Add to node stats the number of times field cache was evicted due to memory constraints ("#603":http://github.com/elasticsearch/elasticsearch/issues/issue/603)
  * Geo-distance in scripts (like custom_score) ("#607":http://github.com/elasticsearch/elasticsearch/issues/issue/607)
  * NPE for when passing null date to content builder ("#610":http://github.com/elasticsearch/elasticsearch/issues/issue/610)
+ * Mapper: Add @byte@ type (8bit signed) ("#620":http://github.com/elasticsearch/elasticsearch/issues/issue/620)
+ * Shared Gateway: Allow to set the number of concurrent streams doing snapshot operations ("#621":http://github.com/elasticsearch/elasticsearch/issues/issue/621)
 
 h2. Bug fixes:
  * REST Create Index: Not taking JSON index settings into account unless wrapped in settings. ("#578":http://github.com/elasticsearch/elasticsearch/issues/issue/578)
@@ -37,10 +40,14 @@ h2. Bug fixes:
  * Highlighting:
  ** The result of highlighting for a hit can contain data from another document ("#600":http://github.com/elasticsearch/elasticsearch/issues/issue/600)
  ** Sometimes highlighting returns empty fragments even thought there should be ("#613":http://github.com/elasticsearch/elasticsearch/issues/issue/613)
+ * @refresh@ param to bulk not working ("#614":http://github.com/elasticsearch/elasticsearch/issues/issue/614)
+ * /_open is not recovering indices correctly ("#615":http://github.com/elasticsearch/elasticsearch/issues/issue/615)
+ * If the cluster does not contain any indices then index templates do not survive cluster restart ("#617":http://github.com/elasticsearch/elasticsearch/issues/issue/617)
 
 h2. Internal:
  * upgrade to gradle 0.9.1
  * upgrade to jackson 1.7
+ * upgrade to guice 3.0 rc2
 
 <a name="older"></a>
 
