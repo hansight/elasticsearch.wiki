@@ -19,7 +19,6 @@ h2. New features:
  * Highlighting: Allow to highlight on fields without term vectors ("#585":http://github.com/elasticsearch/elasticsearch/issues/issue/585)
  * Search: Date Histogram Facet ("#591":http://github.com/elasticsearch/elasticsearch/issues/issue/591)
  * Versioning ("#594":http://github.com/elasticsearch/elasticsearch/issues/issue/594)
- * Add Snowball stemmer as analyzer and filter ("#606":http://github.com/elasticsearch/elasticsearch/issues/issue/606)
  * Allow ./bin/plugin to install plugins from the local filesystem / custom url ("#595":http://github.com/elasticsearch/elasticsearch/issues/issue/595)
  * A setting to auto expand the number of replicas of an index (based on data nodes) ("#623":http://github.com/elasticsearch/elasticsearch/issues/issue/623)
 
@@ -40,6 +39,7 @@ h2. Enhancements:
  * Twitter updates have broken Twitter River, Update to latest version of Twitter4J ("#627":http://github.com/elasticsearch/elasticsearch/issues/issue/627)
  * Terms Facet: Add option include counts where term is missing ("#632":http://github.com/elasticsearch/elasticsearch/issues/issue/632)
  * Analysis:
+ ** Add Snowball stemmer as analyzer and filter ("#606":http://github.com/elasticsearch/elasticsearch/issues/issue/606)
  ** Add czech stemmer ("#635":http://github.com/elasticsearch/elasticsearch/issues/issue/635) 
  ** Add stemming to czech analyser ("#642":http://github.com/elasticsearch/elasticsearch/issues/issue/642)
  ** Add phonetic token filter (metaphone, soundex, ...) ("#644":http://github.com/elasticsearch/elasticsearch/issues/issue/644)
