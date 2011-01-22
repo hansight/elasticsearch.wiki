@@ -2,7 +2,7 @@ h1. Release notes: @elasticsearch-0.15.0-SNAPSHOT@
 
 p. *PLEASE NOTE - These release notes still need to be reviewed.* 
 
-p. Changes made to @HEAD@ since the release of the previous version, updated on *2011-01-12*
+p. Changes made to @HEAD@ since the release of the previous version, updated on *2011-01-20*
 
 <a href="#older">Release notes for older versions</a>
 
@@ -10,8 +10,12 @@ h2. Breaking changes:
  * Histogram Facet: Improve perf / memory by defaulting to just providing counts with no totals ("#587":http://github.com/elasticsearch/elasticsearch/issues/issue/587)
  * -Des.config=/path/to/config/file doesn't replace $ES_HOME/elasticsearch.conf, just appends to it ("#588":http://github.com/elasticsearch/elasticsearch/issues/issue/588)
  * Allow ./bin/plugin to install plugins from the local filesystem / custom url ("#595":http://github.com/elasticsearch/elasticsearch/issues/issue/595)
+ * Twitter updates have broken Twitter River, Update to latest version of Twitter4J ("#627":http://github.com/elasticsearch/elasticsearch/issues/issue/627)
+ * Remove -XX:+AggressiveOpts flag that is turned on by default in startup script ("#638":http://github.com/elasticsearch/elasticsearch/issues/issue/638)
 
 h2. New features:
+ * Percolator ("#624":http://github.com/elasticsearch/elasticsearch/issues/issue/624)
+ * Percolate on Index and Bulk ("#636":http://github.com/elasticsearch/elasticsearch/issues/issue/636)
  * Highlighting: Allow to highlight on fields without term vectors ("#585":http://github.com/elasticsearch/elasticsearch/issues/issue/585)
  * Search: Date Histogram Facet ("#591":http://github.com/elasticsearch/elasticsearch/issues/issue/591)
  * Versioning ("#594":http://github.com/elasticsearch/elasticsearch/issues/issue/594)
@@ -31,6 +35,14 @@ h2. Enhancements:
  * NPE for when passing null date to content builder ("#610":http://github.com/elasticsearch/elasticsearch/issues/issue/610)
  * Mapper: Add @byte@ type (8bit signed) ("#620":http://github.com/elasticsearch/elasticsearch/issues/issue/620)
  * Shared Gateway: Allow to set the number of concurrent streams doing snapshot operations ("#621":http://github.com/elasticsearch/elasticsearch/issues/issue/621)
+ * Add @prefer_local@ flag to analyze and percolate request ("#625":http://github.com/elasticsearch/elasticsearch/issues/issue/625)
+ * Node Stats: Process / Network / Os should only refresh every 5 seconds (refresh_interval to set it) ("#626":http://github.com/elasticsearch/elasticsearch/issues/issue/626)
+ * Twitter updates have broken Twitter River, Update to latest version of Twitter4J ("#627":http://github.com/elasticsearch/elasticsearch/issues/issue/627)
+ * Terms Facet: Add option include counts where term is missing ("#632":http://github.com/elasticsearch/elasticsearch/issues/issue/632)
+ * Analysis:
+ ** Add czech stemmer ("#635":http://github.com/elasticsearch/elasticsearch/issues/issue/635) 
+ ** Add stemming to czech analyser ("#642":http://github.com/elasticsearch/elasticsearch/issues/issue/642)
+ ** Add phonetic token filter (metaphone, soundex, ...) ("#644":http://github.com/elasticsearch/elasticsearch/issues/issue/644)
 
 h2. Bug fixes:
  * REST Create Index: Not taking JSON index settings into account unless wrapped in settings. ("#578":http://github.com/elasticsearch/elasticsearch/issues/issue/578)
@@ -43,11 +55,14 @@ h2. Bug fixes:
  * @refresh@ param to bulk not working ("#614":http://github.com/elasticsearch/elasticsearch/issues/issue/614)
  * /_open is not recovering indices correctly ("#615":http://github.com/elasticsearch/elasticsearch/issues/issue/615)
  * If the cluster does not contain any indices then index templates do not survive cluster restart ("#617":http://github.com/elasticsearch/elasticsearch/issues/issue/617)
+ * ES hangs connection when parent is not specified in bulk index ("#641":http://github.com/elasticsearch/elasticsearch/issues/issue/641)
+ * No cluster name filtering when sniffing is not enabled ("#637":http://github.com/elasticsearch/elasticsearch/issues/issue/637)
 
 h2. Internal:
  * upgrade to gradle 0.9.1
- * upgrade to jackson 1.7
+ * upgrade to jackson 1.7.1
  * upgrade to guice 3.0 rc2
+ * upgrade to sigar 1.6.4 
 
 <a name="older"></a>
 
