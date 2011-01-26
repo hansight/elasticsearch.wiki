@@ -1,6 +1,6 @@
 h1. Release notes: @elasticsearch-0.15.0-SNAPSHOT@
 
-p. Changes made to @HEAD@ since the release of the previous version, updated on *2011-01-20*
+p. Changes made to @HEAD@ since the release of the previous version, updated on *2011-01-24*
 
 <a href="#older">Release notes for older versions</a>
 
@@ -21,7 +21,9 @@ h2. New features:
  * A setting to auto expand the number of replicas of an index (based on data nodes) ("#623":http://github.com/elasticsearch/elasticsearch/issues/issue/623)
 
 h2. Enhancements:
- * Terms Facet: Performance and memory improvements when faceting numeric fields ("#583":http://github.com/elasticsearch/elasticsearch/issues/issue/583)
+ * Terms Facet:
+ ** Performance and memory improvements when faceting numeric fields ("#583":http://github.com/elasticsearch/elasticsearch/issues/issue/583)
+ ** Allow to get @all_terms@ back (possibly with count 0) ("#647":http://github.com/elasticsearch/elasticsearch/issues/issue/647)
  * Histogram Facet: Improve perf / memory by defaulting to just providing counts with no totals ("#587":http://github.com/elasticsearch/elasticsearch/issues/issue/587)
  * -Des.config=/path/to/config/file doesn't replace $ES_HOME/elasticsearch.conf, just appends to it ("#588":http://github.com/elasticsearch/elasticsearch/issues/issue/588)
  * Search: Add a @timed_out@ element indicating if the search request timed out ("#592":http://github.com/elasticsearch/elasticsearch/issues/issue/592)
@@ -41,6 +43,7 @@ h2. Enhancements:
  ** Add czech stemmer ("#635":http://github.com/elasticsearch/elasticsearch/issues/issue/635) 
  ** Add stemming to czech analyser ("#642":http://github.com/elasticsearch/elasticsearch/issues/issue/642)
  ** Add phonetic token filter (metaphone, soundex, ...) ("#644":http://github.com/elasticsearch/elasticsearch/issues/issue/644)
+ * Strict dynamic setting: Refuse to index a document with fields not present in the mapping definition ("#643":http://github.com/elasticsearch/elasticsearch/issues/issue/643)
 
 h2. Bug fixes:
  * REST Create Index: Not taking JSON index settings into account unless wrapped in settings. ("#578":http://github.com/elasticsearch/elasticsearch/issues/issue/578)
