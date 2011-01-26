@@ -24,6 +24,7 @@ h2. Enhancements:
  * Terms Facet:
  ** Performance and memory improvements when faceting numeric fields ("#583":http://github.com/elasticsearch/elasticsearch/issues/issue/583)
  ** Allow to get @all_terms@ back (possibly with count 0) ("#647":http://github.com/elasticsearch/elasticsearch/issues/issue/647)
+ ** Add option include counts where term is missing ("#632":http://github.com/elasticsearch/elasticsearch/issues/issue/632)
  * Histogram Facet: Improve perf / memory by defaulting to just providing counts with no totals ("#587":http://github.com/elasticsearch/elasticsearch/issues/issue/587)
  * -Des.config=/path/to/config/file doesn't replace $ES_HOME/elasticsearch.conf, just appends to it ("#588":http://github.com/elasticsearch/elasticsearch/issues/issue/588)
  * Search: Add a @timed_out@ element indicating if the search request timed out ("#592":http://github.com/elasticsearch/elasticsearch/issues/issue/592)
@@ -37,7 +38,6 @@ h2. Enhancements:
  * Add @prefer_local@ flag to analyze and percolate request ("#625":http://github.com/elasticsearch/elasticsearch/issues/issue/625)
  * Node Stats: Process / Network / Os should only refresh every 5 seconds (refresh_interval to set it) ("#626":http://github.com/elasticsearch/elasticsearch/issues/issue/626)
  * Twitter updates have broken Twitter River, Update to latest version of Twitter4J ("#627":http://github.com/elasticsearch/elasticsearch/issues/issue/627)
- * Terms Facet: Add option include counts where term is missing ("#632":http://github.com/elasticsearch/elasticsearch/issues/issue/632)
  * Analysis:
  ** Add Snowball stemmer as analyzer and filter ("#606":http://github.com/elasticsearch/elasticsearch/issues/issue/606)
  ** Add czech stemmer ("#635":http://github.com/elasticsearch/elasticsearch/issues/issue/635) 
