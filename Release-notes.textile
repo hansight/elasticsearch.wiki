@@ -1,63 +1,73 @@
 h1. Release notes: @elasticsearch-0.15.0-SNAPSHOT@
 
-p. Changes made to @HEAD@ since the release of the previous version, updated on *2011-01-24*
+p. *PLEASE NOTE - These release notes still need to be reviewed.*
 
-<a href="#older">Release notes for older versions</a>
+p. Changes made to @HEAD@ since the release of the previous version, updated on *2011-01-31*
 
 h2. Breaking changes:
- * Histogram Facet: Improve perf / memory by defaulting to just providing counts with no totals ("#587":http://github.com/elasticsearch/elasticsearch/issues/issue/587)
  * -Des.config=/path/to/config/file doesn't replace $ES_HOME/elasticsearch.conf, just appends to it ("#588":http://github.com/elasticsearch/elasticsearch/issues/issue/588)
  * Allow ./bin/plugin to install plugins from the local filesystem / custom url ("#595":http://github.com/elasticsearch/elasticsearch/issues/issue/595)
  * Twitter updates have broken Twitter River, Update to latest version of Twitter4J ("#627":http://github.com/elasticsearch/elasticsearch/issues/issue/627)
  * Remove -XX:+AggressiveOpts flag that is turned on by default in startup script ("#638":http://github.com/elasticsearch/elasticsearch/issues/issue/638)
+ * Facets: Remove redundant data returned as part of facet response (for example, the field name being faceted) ("#655":http://github.com/elasticsearch/elasticsearch/issues/issue/655)
+ * Histogram Facet: Improve perf / memory by defaulting to just providing counts with no totals ("#587":http://github.com/elasticsearch/elasticsearch/issues/issue/587)
+
 
 h2. New features:
+ * Versioning ("#594":http://github.com/elasticsearch/elasticsearch/issues/issue/594)
+ * A setting to auto expand the number of replicas of an index (based on data nodes) ("#623":http://github.com/elasticsearch/elasticsearch/issues/issue/623)
  * Percolator ("#624":http://github.com/elasticsearch/elasticsearch/issues/issue/624)
  * Percolate on Index and Bulk ("#636":http://github.com/elasticsearch/elasticsearch/issues/issue/636)
  * Highlighting: Allow to highlight on fields without term vectors ("#585":http://github.com/elasticsearch/elasticsearch/issues/issue/585)
- * Search: Date Histogram Facet ("#591":http://github.com/elasticsearch/elasticsearch/issues/issue/591)
- * Versioning ("#594":http://github.com/elasticsearch/elasticsearch/issues/issue/594)
- * Allow ./bin/plugin to install plugins from the local filesystem / custom url ("#595":http://github.com/elasticsearch/elasticsearch/issues/issue/595)
- * A setting to auto expand the number of replicas of an index (based on data nodes) ("#623":http://github.com/elasticsearch/elasticsearch/issues/issue/623)
+ * Search:
+ ** Date Histogram Facet ("#591":http://github.com/elasticsearch/elasticsearch/issues/issue/591)
+ ** Allow to pass a search filter, applying only on the query (and not on facets for example) ("#650":http://github.com/elasticsearch/elasticsearch/issues/issue/650)
+
 
 h2. Enhancements:
- * Terms Facet:
- ** Performance and memory improvements when faceting numeric fields ("#583":http://github.com/elasticsearch/elasticsearch/issues/issue/583)
- ** Allow to get @all_terms@ back (possibly with count 0) ("#647":http://github.com/elasticsearch/elasticsearch/issues/issue/647)
- ** Add option include counts where term is missing ("#632":http://github.com/elasticsearch/elasticsearch/issues/issue/632)
- * Histogram Facet: Improve perf / memory by defaulting to just providing counts with no totals ("#587":http://github.com/elasticsearch/elasticsearch/issues/issue/587)
- * -Des.config=/path/to/config/file doesn't replace $ES_HOME/elasticsearch.conf, just appends to it ("#588":http://github.com/elasticsearch/elasticsearch/issues/issue/588)
- * Search: Add a @timed_out@ element indicating if the search request timed out ("#592":http://github.com/elasticsearch/elasticsearch/issues/issue/592)
- * Bulk API: Add how long the bulk API took (in milliseconds) to the response ("#599":http://github.com/elasticsearch/elasticsearch/issues/issue/599)
+ * Master based operations (create index, delete index) to automatically retry on retryable cluster blocks (like recovery from gateway) ("#584":http://github.com/elasticsearch/elasticsearch/issues/issue/584)
  * Add @resident@ field cache type ("#602":http://github.com/elasticsearch/elasticsearch/issues/issue/602)
  * Add to node stats the number of times field cache was evicted due to memory constraints ("#603":http://github.com/elasticsearch/elasticsearch/issues/issue/603)
+ * Make URI query decoding more robust ("#608":http://github.com/elasticsearch/elasticsearch/issues/issue/608)
  * Geo-distance in scripts (like custom_score) ("#607":http://github.com/elasticsearch/elasticsearch/issues/issue/607)
  * NPE for when passing null date to content builder ("#610":http://github.com/elasticsearch/elasticsearch/issues/issue/610)
- * Mapper: Add @byte@ type (8bit signed) ("#620":http://github.com/elasticsearch/elasticsearch/issues/issue/620)
- * Shared Gateway: Allow to set the number of concurrent streams doing snapshot operations ("#621":http://github.com/elasticsearch/elasticsearch/issues/issue/621)
  * Add @prefer_local@ flag to analyze and percolate request ("#625":http://github.com/elasticsearch/elasticsearch/issues/issue/625)
- * Node Stats: Process / Network / Os should only refresh every 5 seconds (refresh_interval to set it) ("#626":http://github.com/elasticsearch/elasticsearch/issues/issue/626)
- * Twitter updates have broken Twitter River, Update to latest version of Twitter4J ("#627":http://github.com/elasticsearch/elasticsearch/issues/issue/627)
+ * backporting Czech Stemmer ("#639":http://github.com/elasticsearch/elasticsearch/issues/issue/639)
+ * Java Client - Allow to set facets in binary format ("#442":http://github.com/elasticsearch/elasticsearch/issues/issue/442)
  * Analysis:
- ** Add Snowball stemmer as analyzer and filter ("#606":http://github.com/elasticsearch/elasticsearch/issues/issue/606)
- ** Add czech stemmer ("#635":http://github.com/elasticsearch/elasticsearch/issues/issue/635) 
- ** Add stemming to czech analyser ("#642":http://github.com/elasticsearch/elasticsearch/issues/issue/642)
+ ** Add stemming to czech analyzer ("#642":http://github.com/elasticsearch/elasticsearch/issues/issue/642)
  ** Add phonetic token filter (metaphone, soundex, ...) ("#644":http://github.com/elasticsearch/elasticsearch/issues/issue/644)
+ * Bulk API: Add how long the bulk API took (in milliseconds) to the response ("#599":http://github.com/elasticsearch/elasticsearch/issues/issue/599)
+ * Index Merge: Improve internal (segment) merging by not initiating it on doc operations ("#653":http://github.com/elasticsearch/elasticsearch/issues/issue/653)
+ * Mapper: Add @byte@ type (8bit signed) ("#620":http://github.com/elasticsearch/elasticsearch/issues/issue/620)
+ * Node Stats: Process / Network / Os should only refresh every 5 seconds (refresh_interval to set it) ("#626":http://github.com/elasticsearch/elasticsearch/issues/issue/626)
+ * Search: Add a @timed_out@ element indicating if the search request timed out ("#592":http://github.com/elasticsearch/elasticsearch/issues/issue/592)
+ * Shared Gateway: Allow to set the number of concurrent streams doing snapshot operations ("#621":http://github.com/elasticsearch/elasticsearch/issues/issue/621)
  * Strict dynamic setting: Refuse to index a document with fields not present in the mapping definition ("#643":http://github.com/elasticsearch/elasticsearch/issues/issue/643)
+ * Terms Facet:
+ ** Performance and memory improvements when faceting numeric fields ("#583":http://github.com/elasticsearch/elasticsearch/issues/issue/583)
+ ** Add option include counts where term is missing ("#632":http://github.com/elasticsearch/elasticsearch/issues/issue/632)
+ * Terms Facets: Allow to get @all_terms@ back (possibly with count 0) ("#647":http://github.com/elasticsearch/elasticsearch/issues/issue/647)
+ * Thread Pool: Increase the keep alive time of threads from 60 seconds to 60 minutes ("#657":http://github.com/elasticsearch/elasticsearch/issues/issue/657)
+ * Translog Flushing: Improve logic, flush not just by operations in the translog ("#656":http://github.com/elasticsearch/elasticsearch/issues/issue/656)
+
 
 h2. Bug fixes:
- * REST Create Index: Not taking JSON index settings into account unless wrapped in settings. ("#578":http://github.com/elasticsearch/elasticsearch/issues/issue/578)
- * Non-data master nodes and non-master data nodes fail to store data ("#579":http://github.com/elasticsearch/elasticsearch/issues/issue/579)
- * Delete By Query: Types are not serialized over network, causing them to be ignored ("#580":http://github.com/elasticsearch/elasticsearch/issues/issue/580)
  * Groovy Plugin not loaded (groovy not enabled as pluggable script provider) ("#581":http://github.com/elasticsearch/elasticsearch/issues/issue/581)
+ * Non-data master nodes and non-master data nodes fail to store data ("#579":http://github.com/elasticsearch/elasticsearch/issues/issue/579)
+ * refresh param to bulk not working ("#614":http://github.com/elasticsearch/elasticsearch/issues/issue/614)
+ * /_open is not recovering indices correctly ("#615":http://github.com/elasticsearch/elasticsearch/issues/issue/615)
+ * If the cluster does not contain any indices then index templates do not survive cluster restart. ("#617":http://github.com/elasticsearch/elasticsearch/issues/issue/617)
+ * Starting a node with existing data and killing it before its finished it cluster joining / initialization can cause data loss ("#633":http://github.com/elasticsearch/elasticsearch/issues/issue/633)
+ * ES hangs connection when parent is not specified in bulk index ("#641":http://github.com/elasticsearch/elasticsearch/issues/issue/641)
+ * No cluster name filtering when sniffing is not enabled ("#637":http://github.com/elasticsearch/elasticsearch/issues/issue/637)
+ * Delete By Query: Types are not serialized over network, causing them to be ignored ("#580":http://github.com/elasticsearch/elasticsearch/issues/issue/580)
  * Highlighting:
  ** The result of highlighting for a hit can contain data from another document ("#600":http://github.com/elasticsearch/elasticsearch/issues/issue/600)
  ** Sometimes highlighting returns empty fragments even thought there should be ("#613":http://github.com/elasticsearch/elasticsearch/issues/issue/613)
- * @refresh@ param to bulk not working ("#614":http://github.com/elasticsearch/elasticsearch/issues/issue/614)
- * /_open is not recovering indices correctly ("#615":http://github.com/elasticsearch/elasticsearch/issues/issue/615)
- * If the cluster does not contain any indices then index templates do not survive cluster restart ("#617":http://github.com/elasticsearch/elasticsearch/issues/issue/617)
- * ES hangs connection when parent is not specified in bulk index ("#641":http://github.com/elasticsearch/elasticsearch/issues/issue/641)
- * No cluster name filtering when sniffing is not enabled ("#637":http://github.com/elasticsearch/elasticsearch/issues/issue/637)
+ * Nodes Stats: return no nodes info ("#629":http://github.com/elasticsearch/elasticsearch/issues/issue/629)
+ * REST Create Index: Not taking JSON index settings into account unless wrapped in settings. ("#578":http://github.com/elasticsearch/elasticsearch/issues/issue/578)
+ * Search: When fetching _parent, only the _id should be returned, and not type#id ("#658":http://github.com/elasticsearch/elasticsearch/issues/issue/658)
 
 h2. Internal:
  * upgrade to gradle 0.9.1
