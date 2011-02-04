@@ -1,3 +1,3 @@
-[[Index|Index-API]]
-[[Count|Count-API]]
-[[Bulk|Bulk-API]]
+* [[Index|Index-API]]
+* [[Count|Count-API]]
+* [[Bulk|Bulk-API]]
