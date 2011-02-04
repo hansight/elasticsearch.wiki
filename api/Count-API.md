@@ -24,7 +24,7 @@ Both examples above end up doing the same thing, which is count the number of tw
 
 # Multiple Indices and Types
 
-The count API can be applied to multiple types within an index, and across multiple indices. For example, we can count all documents across all types that match a @user@ field with value @kimchy@:
+The count API can be applied to multiple types within an index, and across multiple indices. For example, we can count all documents across all types that match a `user` field with value `kimchy`:
 
 ```sh
 $ curl -XGET 'http://localhost:9200/_count?q=user:kimchy'
@@ -50,15 +50,15 @@ $ curl -XGET 'http://localhost:9200/_count?q=tag:wow'
 
 # Request Parameters
 
-When executing count using the query parameter @q@, the query passed is a query string using Lucene query parser. There are additional parameters that can be passed:
+When executing count using the query parameter `q`, the query passed is a query string using Lucene query parser. There are additional parameters that can be passed:
 
-* `df`: The default field to use when no field prefix is defined within the query. |
-* `analyzer`: The analyzer name to be used when analyzing the query string. |
-* `default_operator`: The default operator to be used, can be `AND` or `OR`. Defaults to `OR`. |
+* `df`: The default field to use when no field prefix is defined within the query.
+* `analyzer`: The analyzer name to be used when analyzing the query string.
+* `default_operator`: The default operator to be used, can be `AND` or `OR`. Defaults to `OR`.
 
 # Request Body
 
-The count can use the "Query DSL":../query_dsl within its body in order to express the query that should be executed. The body content can also be passed as a REST parameter named @source@.
+The count can use the "Query DSL":../query_dsl within its body in order to express the query that should be executed. The body content can also be passed as a REST parameter named `source`.
 
 Both HTTP GET and HTTP POST can be used to execute count with body. Since not all clients support GET with body, POST is allowed as well.
 
