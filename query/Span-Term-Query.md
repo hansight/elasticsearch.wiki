@@ -1,4 +1,4 @@
-Matches spans containing a term. The span term query maps to Lucene @SpanTermQuery@. Here is an example:
+Matches spans containing a term. The span term query maps to Lucene `SpanTermQuery`. Here is an example:
 
 ```javascript
 {
