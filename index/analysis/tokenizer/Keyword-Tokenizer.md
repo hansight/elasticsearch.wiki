@@ -1,0 +1,5 @@
+A tokenizer of type `keyoword` that emits the entire input as a single input.
+
+The following are settings that can be set for a `keyword` tokenizer type:
+
+* `buffer_size`: The term buffer size. Defaults to `256`.

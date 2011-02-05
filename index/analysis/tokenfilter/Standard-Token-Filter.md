@@ -1,0 +1,1 @@
+A token filter of type `standard` that normalizes tokens extracted with the [[Standard Tokenizer]].
