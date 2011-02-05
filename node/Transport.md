@@ -12,7 +12,7 @@ The TCP transport is an implementation of the transport module using TCP. It all
 
 It also shares the uses the common [[Network]] settings.
 
-h2. Local Transport
+# Local Transport
 
-p. This is a handy transport to use when running integration tests within the JVM. It is automatically enabled when using `NodeBuilder#local(true)`.
+This is a handy transport to use when running integration tests within the JVM. It is automatically enabled when using `NodeBuilder#local(true)`.
 

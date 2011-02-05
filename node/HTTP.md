@@ -15,4 +15,4 @@ It also shares the uses the common [[Network]] settings.
 
 # Disable HTTP
 
-The http module can be completely disabled and not started by setting `http.enabled` to `false`. This make sense when creating non [[Date Node]] which accept HTTP requests, and communicate with data nodes using the internal [[Transport]].
+The http module can be completely disabled and not started by setting `http.enabled` to `false`. This make sense when creating non date [[Node]] which accept HTTP requests, and communicate with data nodes using the internal [[Transport]].

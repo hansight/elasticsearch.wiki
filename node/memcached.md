@@ -24,7 +24,7 @@ The memcached `DELETE` command maps to a REST `DELETE`. The key used is the URI 
 
 The memcached `QUIT` command is supported and disconnects the client.
 
-## Settings
+# Settings
 
 The following are the settings the can be configured for memcached:
 
