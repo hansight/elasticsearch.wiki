@@ -1,0 +1,1 @@
+A shard is flushed to local disk based on number of operations accumulated in translog. It can be controlled using the `index.translog.flush_threshold` setting (defaults to `5000`).
