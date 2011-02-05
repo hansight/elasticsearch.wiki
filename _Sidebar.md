@@ -13,6 +13,11 @@
 * [[Index]]
 * [[River]]
 
+## JVM APIs
+
+* [[Java API]]
+* [[Groovy API]]
+
 ## Misc
 
 * [[Glossary]]
