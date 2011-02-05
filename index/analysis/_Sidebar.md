@@ -1,5 +1,5 @@
-[[Home]]
-[[Index]]
+* [[Home]]
+* [[Index]]
 
 ## Analyzers
 

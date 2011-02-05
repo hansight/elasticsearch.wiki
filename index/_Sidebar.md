@@ -1,4 +1,4 @@
-[[Home]]
+* [[Home]]
 
 ## Index Modules
 
