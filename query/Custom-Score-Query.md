@@ -1,4 +1,4 @@
-@custom_score@ query allows to wrap another query and customize the scoring of it optionally with a computation derived from other field values in the doc (numeric ones) using "script expression":../../../modules/scripting. Here is a simple sample:
+`custom_score` query allows to wrap another query and customize the scoring of it optionally with a computation derived from other field values in the doc (numeric ones) using "script expression":../../../modules/scripting. Here is a simple sample:
 
 ```javascript
 "custom_score" : {
@@ -9,7 +9,7 @@
 }
 ```
 
-On top of the different scripting field values and expression, the @_score@ script parameter can be used to retrieve the score based on the wrapped query.
+On top of the different scripting field values and expression, the `_score` script parameter can be used to retrieve the score based on the wrapped query.
 
 # Script Parameters
 

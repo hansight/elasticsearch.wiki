@@ -2,7 +2,7 @@ The search API allows to execute a search query and get back search hits that ma
 
 # Routing
 
-When executing a search, it will be broadcasted to all the index/indices shards (round robin between replicas). Which shards will be searched on can be controlled by providing the @routing@ parameter. For example, when indexing tweets, the routing value can be the user name:  
+When executing a search, it will be broadcasted to all the index/indices shards (round robin between replicas). Which shards will be searched on can be controlled by providing the `routing` parameter. For example, when indexing tweets, the routing value can be the user name:  
 
 ```sh
 $ curl -XPOST 'http://localhost:9200/twitter/tweet?routing=kimchy' -d '{

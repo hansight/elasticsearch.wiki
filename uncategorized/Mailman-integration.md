@@ -73,4 +73,4 @@ You should also modify the `archive_and_index.py` script and change default ES c
 This integration is built on top of the following resources:
 
 * [[How do I invoke some process on messages as they are added to the pipermail archive|http://wiki.list.org/display/DOC/4.87+How+do+I+invoke+some+process+on+messages+as+they+are+added+to+the+pipermail+archive]]
-* [[Indexing mail right after delivery|http://www.mail-archive.com/mailman-users@python.org/msg56679.html]]
+* [[Indexing mail right after delivery|http://www.mail-archive.com/mailman-users`python.org/msg56679.html]]
