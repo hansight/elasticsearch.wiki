@@ -1,4 +1,7 @@
+[[Home]]
+
 # Queries
+
 * [[bool|Bool-Filter]] 
 * [[constant_score|Constant-Score-Query]]
 * [[custom_score|Custom-Score-Query]]
@@ -26,6 +29,7 @@
 * [[wildcard|Wildcard-Query]]
 
 # Filters
+
 * [[and|And-Filter]]
 * [[bool|Bool-Filter]]
 * [[exists|Exists-Filter]]
