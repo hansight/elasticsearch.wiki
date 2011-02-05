@@ -1,6 +1,6 @@
 [[Home]]
 
-# Queries
+## Queries
 
 * [[bool|Bool-Filter]] 
 * [[constant_score|Constant-Score-Query]]
@@ -28,7 +28,7 @@
 * [[top_children|Top-Children-Query]]
 * [[wildcard|Wildcard-Query]]
 
-# Filters
+## Filters
 
 * [[and|And-Filter]]
 * [[bool|Bool-Filter]]

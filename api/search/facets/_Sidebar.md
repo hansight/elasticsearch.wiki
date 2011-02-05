@@ -1,6 +1,7 @@
+* [[API]]
 * [[Search|Search-API]]
 
-# Facets
+## Facets
 
 * [[filter|Search-API-Filter-Facet]]
 * [[geo_distance|Search-API-Geo-Distance-Facet]]
