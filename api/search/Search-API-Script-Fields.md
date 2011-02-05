@@ -1,4 +1,4 @@
-Allows to return a "script evaluation":../../../modules/scripting (based on different fields) for each hit, for example:
+Allows to return a [[script|Scripting]] evaluation (based on different fields) for each hit, for example:
 
 ```javascript
 {

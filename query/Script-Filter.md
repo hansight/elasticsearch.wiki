@@ -1,4 +1,4 @@
-A filter allowing to define "scripts":../../../modules/scripting as filters. For example:
+A filter allowing to define [[scripts|Scripting]] as filters. For example:
 
 ```javascript
 "filtered" : {
