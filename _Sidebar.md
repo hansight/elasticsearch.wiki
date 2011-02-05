@@ -12,8 +12,8 @@
 
 ## Modules
 
-* [[Node Modules]]
-* [[Index Modules]]
+* [[Node]]
+* [[Index]]
 
 ## Misc
 
