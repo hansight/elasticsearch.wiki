@@ -15,6 +15,8 @@
 
 ## Concepts
 
+* [[Glossary]]
+
 ## JVM APIs
 
 * [[Java API]]
@@ -23,5 +25,6 @@
 ## Misc
 
 * [[Release notes]]
-* [[Glossary]]
+* [[Powered By]]
+* [[Clients And Integrations]]
 * [[Tutorials]]
