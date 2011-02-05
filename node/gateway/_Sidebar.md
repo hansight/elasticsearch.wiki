@@ -6,4 +6,4 @@
 * [[Local|Local Gateway]]
 * [[FS|FS Gateway]]
 * [[Hadoop|Hadoop Gateway]]
-* [[AWS S3|Cloud AWS S3 Gateway]]
+* [[S3|S3 Cloud Gateway]]
