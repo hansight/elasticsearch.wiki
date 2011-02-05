@@ -2,7 +2,7 @@
 
 * [[Installation]]
 * [[Configuration]]
-* [[Directly Layout]]
+* [[Directory Layout]]
 
 ## General
 
