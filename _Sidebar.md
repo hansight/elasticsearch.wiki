@@ -9,11 +9,9 @@
 * [[API]]
 * [[Query DSL]]
 * [[Mapping]]
-
-## Modules
-
 * [[Node]]
 * [[Index]]
+* [[River]]
 
 ## Misc
 
