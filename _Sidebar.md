@@ -22,5 +22,6 @@
 
 ## Misc
 
+* [[Release notes]]
 * [[Glossary]]
 * [[Tutorials]]
