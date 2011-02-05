@@ -1,4 +1,4 @@
-ElasticSearch configuration files can be found under `ES_HOME/config` folder. The folder comes with two files, the `elasticsearch.yml` for configuring ElasticSearch different "modules":../../modules, and `logging.yml` for configuring the ElasticSearch logging.
+ElasticSearch configuration files can be found under `ES_HOME/config` folder. The folder comes with two files, the `elasticsearch.yml` for configuring a [[Node]], and `logging.yml` for logging configuration.
 
 # Settings
 
