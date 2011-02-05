@@ -4,5 +4,5 @@ The Groovy API is a wrapper on top of the [[Java API]] exposing it in a groovier
 
 # Maven Repository
 
-p. The maven repository is hosted on [Sonatype|http://www.sonatype.org/], with both a [releases repo|http://oss.sonatype.org/content/repositories/releases/] and a [snapshots repo|http://oss.sonatype.org/content/repositories/snapshots].
+p. The maven repository is hosted on [[Sonatype|http://www.sonatype.org/]], with both a [[releases repo|http://oss.sonatype.org/content/repositories/releases/]] and a [[snapshots repo|http://oss.sonatype.org/content/repositories/snapshots]].
 
