@@ -72,6 +72,7 @@ h2. Bug fixes:
  * Highlighting:
  ** The result of highlighting for a hit can contain data from another document ("#600":http://github.com/elasticsearch/elasticsearch/issues/issue/600)
  ** Sometimes highlighting returns empty fragments even thought there should be ("#613":http://github.com/elasticsearch/elasticsearch/issues/issue/613)
+ ** Only add highlighted fragments that have a score > 0 (fixed as a part of "#645":http://github.com/elasticsearch/elasticsearch/issues/issue/645)
  * Nodes Stats: return no nodes info ("#629":http://github.com/elasticsearch/elasticsearch/issues/issue/629)
  * REST Create Index: Not taking JSON index settings into account unless wrapped in settings. ("#578":http://github.com/elasticsearch/elasticsearch/issues/issue/578)
  * Search:
